@@ -41,7 +41,35 @@
     <link rel="icon" type="image/png" sizes="192x192" href="/android-chrome-192x192.png" />
     <link rel="icon" type="image/png" sizes="512x512" href="/android-chrome-512x512.png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <meta name="theme-color" content="#050C14" />
+    <meta name="theme-color" content="#07111F" />
+    <script>
+      (function () {
+        var KEY = "prostuti-theme";
+        var mode = "dark";
+        try {
+          var saved = localStorage.getItem(KEY);
+          if (saved === "light" || saved === "dark" || saved === "system") {
+            mode = saved;
+          }
+        } catch (e) {}
+        var resolved = mode;
+        if (mode === "system") {
+          try {
+            resolved = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+          } catch (e) {
+            resolved = "dark";
+          }
+        }
+        var root = document.documentElement;
+        root.classList.remove("light", "dark");
+        root.classList.add(resolved);
+        root.style.colorScheme = resolved;
+        var meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) {
+          meta.setAttribute("content", resolved === "light" ? "#F5F8F7" : "#07111F");
+        }
+      })();
+    </script>
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     
@@ -109,10 +137,10 @@
     <!-- Google AdSense -->
     <meta name="google-adsense-account" content="ca-pub-2866629348676696">
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2866629348676696" crossorigin="anonymous"></script>
-    <script type="module" crossorigin src="/assets/index-BqIULqdE.js"></script>
+    <script type="module" crossorigin src="/assets/index-CrNi4PVM.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/react-core-V40oIvII.js">
-    <link rel="modulepreload" crossorigin href="/assets/ui-icons-Bk_Ka-oF.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-C3OdxtZK.css">
+    <link rel="modulepreload" crossorigin href="/assets/ui-icons-YSU5nO1H.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-rhj72zO6.css">
   </head>
   <body>
     <noscript>

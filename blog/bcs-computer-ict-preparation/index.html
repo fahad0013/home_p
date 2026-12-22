@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="bn" class="dark">
+<html lang="bn">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -41,7 +41,35 @@
     <link rel="icon" type="image/png" sizes="192x192" href="/android-chrome-192x192.png" />
     <link rel="icon" type="image/png" sizes="512x512" href="/android-chrome-512x512.png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <meta name="theme-color" content="#050C14" />
+    <meta name="theme-color" content="#07111F" />
+    <script>
+      (function () {
+        var KEY = "prostuti-theme";
+        var mode = "dark";
+        try {
+          var saved = localStorage.getItem(KEY);
+          if (saved === "light" || saved === "dark" || saved === "system") {
+            mode = saved;
+          }
+        } catch (e) {}
+        var resolved = mode;
+        if (mode === "system") {
+          try {
+            resolved = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+          } catch (e) {
+            resolved = "dark";
+          }
+        }
+        var root = document.documentElement;
+        root.classList.remove("light", "dark");
+        root.classList.add(resolved);
+        root.style.colorScheme = resolved;
+        var meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) {
+          meta.setAttribute("content", resolved === "light" ? "#F5F8F7" : "#07111F");
+        }
+      })();
+    </script>
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     
@@ -152,10 +180,10 @@
     <!-- Google AdSense -->
     <meta name="google-adsense-account" content="ca-pub-2866629348676696">
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2866629348676696" crossorigin="anonymous"></script>
-    <script type="module" crossorigin src="/assets/index-BqIULqdE.js"></script>
+    <script type="module" crossorigin src="/assets/index-CrNi4PVM.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/react-core-V40oIvII.js">
-    <link rel="modulepreload" crossorigin href="/assets/ui-icons-Bk_Ka-oF.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-C3OdxtZK.css">
+    <link rel="modulepreload" crossorigin href="/assets/ui-icons-YSU5nO1H.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-rhj72zO6.css">
   
     <script type="application/ld+json">
     {"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://www.prostutii.com/blog/bcs-computer-ict-preparation/#article","headline":"বিসিএস কম্পিউটার ও আইসিটি প্রস্তুতি: সম্পূর্ণ সিলেবাস গাইড ২০২৬","description":"বিসিএস প্রিলির কম্পিউটার ও আইসিটি (১৫ নম্বর) অংশে হার্ডওয়্যার-সফটওয়্যার, নেটওয়ার্কিং, সাইবার নিরাপত্তা ও সংক্ষিপ্ত রূপের গুরুত্বপূর্ণ টপিক গাইড।","image":["https://www.prostutii.com/og-image.png"],"datePublished":"2026-07-22","dateModified":"2026-07-22","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.prostutii.com/blog/bcs-computer-ict-preparation/"},"author":{"@type":"Person","name":"মুনতাসীর মাহ্দী","url":"https://www.facebook.com/muntasir.mahdi.404"},"publisher":{"@type":"Organization","name":"প্রস্তুতি (Prostuti)","url":"https://www.prostutii.com","logo":{"@type":"ImageObject","url":"https://www.prostutii.com/logo.png"}}},{"@type":"BreadcrumbList","@id":"https://www.prostutii.com/blog/bcs-computer-ict-preparation/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"হোম","item":"https://www.prostutii.com"},{"@type":"ListItem","position":2,"name":"ব্লগ","item":"https://www.prostutii.com/blog"},{"@type":"ListItem","position":3,"name":"বিসিএস কম্পিউটার ও আইসিটি প্রস্তুতি: সম্পূর্ণ সিলেবাস গাইড ২০২৬","item":"https://www.prostutii.com/blog/bcs-computer-ict-preparation/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"BCS প্রিলিতে কম্পিউটার ও আইসিটি অংশে কত নম্বর থাকে?","acceptedAnswer":{"@type":"Answer","text":"সাধারণত ১৫ নম্বর বরাদ্দ থাকে, যা হার্ডওয়্যার-সফটওয়্যার, নেটওয়ার্কিং ও ইন্টারনেট, সাইবার নিরাপত্তা এবং সংক্ষিপ্ত রূপ — এই কয়েকটি ভাগে বিভক্ত। প্রকৃত নম্বর বণ্টন সিলেবাস সংস্করণ অনুযায়ী সামান্য ভিন্ন হতে পারে।"}},{"@type":"Question","name":"কম্পিউটার অংশে সবচেয়ে সহজে নম্বর পাওয়ার উপায় কী?","acceptedAnswer":{"@type":"Answer","text":"সংক্ষিপ্ত রূপ (Abbreviation) থেকে সবচেয়ে সহজে নম্বর পাওয়া যায়, কারণ এগুলো নির্দিষ্ট ও মুখস্থনির্ভর প্রশ্ন। CPU, RAM, USB, GPS-এর মতো সাধারণ সংক্ষিপ্ত রূপ ভালোভাবে মুখস্থ রাখলে দ্রুত নম্বর তোলা যায়।"}},{"@type":"Question","name":"RAM ও ROM-এর মধ্যে পার্থক্য কী?","acceptedAnswer":{"@type":"Answer","text":"RAM একটি অস্থায়ী (Volatile) মেমরি, যা কম্পিউটার বন্ধ হলে ডেটা হারায়। ROM একটি স্থায়ী (Non-volatile) মেমরি, যেখানে কম্পিউটার বন্ধ হলেও ডেটা সংরক্ষিত থাকে।"}},{"@type":"Question","name":"কম্পিউটার ভাইরাস ও ওয়ার্মের মধ্যে পার্থক্য কী?","acceptedAnswer":{"@type":"Answer","text":"ভাইরাস অন্য প্রোগ্রামের সাথে যুক্ত হয়ে ছড়ায় এবং নিজে নিজে ছড়াতে পারে না, কিন্তু ওয়ার্ম (Worm) স্বাধীনভাবে নিজে নিজেই এক সিস্টেম থেকে অন্য সিস্টেমে ছড়িয়ে পড়তে পারে।"}},{"@type":"Question","name":"গভীর টেকনিক্যাল জ্ঞান ছাড়া কি এই অংশে ভালো করা যায়?","acceptedAnswer":{"@type":"Answer","text":"হ্যাঁ। BCS প্রিলিতে কম্পিউটার ও আইসিটি অংশে মৌলিক ও ব্যবহারিক ধারণাভিত্তিক প্রশ্নই বেশি আসে, তাই দৈনন্দিন ব্যবহৃত ডিভাইস ও অ্যাপ্লিকেশনের সাথে সংযোগ করে পড়লে গভীর টেকনিক্যাল জ্ঞান ছাড়াও ভালো নম্বর তোলা সম্ভব।"}}]}]}

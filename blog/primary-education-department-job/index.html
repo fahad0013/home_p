@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="bn" class="dark">
+<html lang="bn">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -41,7 +41,35 @@
     <link rel="icon" type="image/png" sizes="192x192" href="/android-chrome-192x192.png" />
     <link rel="icon" type="image/png" sizes="512x512" href="/android-chrome-512x512.png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <meta name="theme-color" content="#050C14" />
+    <meta name="theme-color" content="#07111F" />
+    <script>
+      (function () {
+        var KEY = "prostuti-theme";
+        var mode = "dark";
+        try {
+          var saved = localStorage.getItem(KEY);
+          if (saved === "light" || saved === "dark" || saved === "system") {
+            mode = saved;
+          }
+        } catch (e) {}
+        var resolved = mode;
+        if (mode === "system") {
+          try {
+            resolved = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+          } catch (e) {
+            resolved = "dark";
+          }
+        }
+        var root = document.documentElement;
+        root.classList.remove("light", "dark");
+        root.classList.add(resolved);
+        root.style.colorScheme = resolved;
+        var meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) {
+          meta.setAttribute("content", resolved === "light" ? "#F5F8F7" : "#07111F");
+        }
+      })();
+    </script>
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     
@@ -152,10 +180,10 @@
     <!-- Google AdSense -->
     <meta name="google-adsense-account" content="ca-pub-2866629348676696">
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2866629348676696" crossorigin="anonymous"></script>
-    <script type="module" crossorigin src="/assets/index-BqIULqdE.js"></script>
+    <script type="module" crossorigin src="/assets/index-CrNi4PVM.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/react-core-V40oIvII.js">
-    <link rel="modulepreload" crossorigin href="/assets/ui-icons-Bk_Ka-oF.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-C3OdxtZK.css">
+    <link rel="modulepreload" crossorigin href="/assets/ui-icons-YSU5nO1H.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-rhj72zO6.css">
   
     <script type="application/ld+json">
     {"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://www.prostutii.com/blog/primary-education-department-job/#article","headline":"প্রাথমিক শিক্ষা অধিদপ্তর নিয়োগ (DPE): সিলেবাস ও প্রস্তুতি","description":"প্রাথমিক শিক্ষা অধিদপ্তরের (DPE) সহকারী উপজেলা শিক্ষা অফিসার (ATEO), অফিস সহকারী ও ইন্সট্রাক্টর পদের সম্পূর্ণ সিলেবাস, ১০০ মার্কের মানবণ্টন ও প্রস্তুতি গাইড।","image":["https://www.prostutii.com/og-image.png"],"datePublished":"2026-07-29","dateModified":"2026-07-29","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.prostutii.com/blog/primary-education-department-job/"},"author":{"@type":"Person","name":"মুনতাসীর মাহ্দী","url":"https://www.facebook.com/muntasir.mahdi.404"},"publisher":{"@type":"Organization","name":"প্রস্তুতি (Prostuti)","url":"https://www.prostutii.com","logo":{"@type":"ImageObject","url":"https://www.prostutii.com/logo.png"}}},{"@type":"BreadcrumbList","@id":"https://www.prostutii.com/blog/primary-education-department-job/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"হোম","item":"https://www.prostutii.com"},{"@type":"ListItem","position":2,"name":"ব্লগ","item":"https://www.prostutii.com/blog"},{"@type":"ListItem","position":3,"name":"প্রাথমিক শিক্ষা অধিদপ্তর নিয়োগ (DPE): সিলেবাস ও প্রস্তুতি","item":"https://www.prostutii.com/blog/primary-education-department-job/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"সহকারী উপজেলা শিক্ষা অফিসার (ATEO) পদের শিক্ষাগত যোগ্যতা কী?","acceptedAnswer":{"@type":"Answer","text":"সহকারী উপজেলা শিক্ষা অফিসার (ATEO - ১০ম গ্রেড) পদের জন্য যেকোনো স্বীকৃত বিশ্ববিদ্যালয় থেকে ন্যূনতম ২য় শ্রেণীর স্নাতক (Degree/Honours) বা স্নাতকোত্তর ডিগ্রি থাকতে হয়।"}},{"@type":"Question","name":"ATEO পদে বিভাগীয় প্রাথমিক শিক্ষকদের কোটা কত শতাংশ?","acceptedAnswer":{"@type":"Answer","text":"ATEO নিয়োগ বিজ্ঞপ্তির মোট পদের ৫০% পদে উন্মুক্ত সরাসরি নিয়োগ দেওয়া হয় এবং বাকি ৫০% পদে সরকারি প্রাথমিক বিদ্যালয়ের সহকারী শিক্ষকদের বিভাগীয় পদোন্নতি/পরীক্ষার মাধ্যমে নিয়োগ দেওয়া হয়।"}},{"@type":"Question","name":"প্রাথমিক শিক্ষা অধিদপ্তরের (DPE) নিয়োগ পরীক্ষার মানবণ্টন কেমন?","acceptedAnswer":{"@type":"Answer","text":"DPE এর ১০০ নম্বরের এমসিকিউ বা লিখিত পরীক্ষার মানবণ্টন সাধারণত: বাংলা-২৫, ইংরেজি-২৫, গণিত ও মানসিক দক্ষতা-২৫ এবং সাধারণ জ্ঞান (বাংলাদেশ, আন্তর্জাতিক ও প্রাথমিক শিক্ষা স্পেশাল)-২৫ নম্বর।"}},{"@type":"Question","name":"বাধ্যতামূলক প্রাথমিক শিক্ষা আইন কবে সারা দেশে চালু হয়?","acceptedAnswer":{"@type":"Answer","text":"১৯৯০ সালে পাস হওয়া বাধ্যতামূলক প্রাথমিক শিক্ষা আইন ১ জানুয়ারি ১৯৯২ সালে ৬৮টি উপজেলায় এবং ১ জানুয়ারি ১৯৯৩ সালে সারা দেশে একযোগে কার্যকর হয়।"}},{"@type":"Question","name":"বিভাগীয় প্রার্থীরা ATEO পদে কত বছর বয়স পর্যন্ত আবেদন করতে পারেন?","acceptedAnswer":{"@type":"Answer","text":"সরকারি প্রাথমিক বিদ্যালয়ে কর্মরত সহকারী শিক্ষকগণ বিভাগীয় প্রার্থী হিসেবে সর্বোচ্চ ৪৫ বছর বয়স পর্যন্ত ATEO পদে আবেদন করার সুযোগ পান।"}},{"@type":"Question","name":"প্রস্তুতি (Prostuti) অ্যাপে DPE ও ATEO পরীক্ষার প্রস্তুতি কীভাবে নেব?","acceptedAnswer":{"@type":"Answer","text":"প্রস্তুতি অ্যাপে \"Job Specific Practice\" অংশে গিয়ে \"DPE / ATEO\" সিলেক্ট করুন। সেখানে আপনি ATEO ও DPE প্রশাসনিক পদের বিগত সালের সকল প্রশ্ন, শিক্ষা স্পেশাল জিকে এবং ১০০ নম্বরের পূর্ণাঙ্গ মডেল টেস্ট পেয়ে যাবেন।"}}]}]}

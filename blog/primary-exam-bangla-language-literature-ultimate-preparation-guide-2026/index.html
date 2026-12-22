@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="bn" class="dark">
+<html lang="bn">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -41,7 +41,35 @@
     <link rel="icon" type="image/png" sizes="192x192" href="/android-chrome-192x192.png" />
     <link rel="icon" type="image/png" sizes="512x512" href="/android-chrome-512x512.png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <meta name="theme-color" content="#050C14" />
+    <meta name="theme-color" content="#07111F" />
+    <script>
+      (function () {
+        var KEY = "prostuti-theme";
+        var mode = "dark";
+        try {
+          var saved = localStorage.getItem(KEY);
+          if (saved === "light" || saved === "dark" || saved === "system") {
+            mode = saved;
+          }
+        } catch (e) {}
+        var resolved = mode;
+        if (mode === "system") {
+          try {
+            resolved = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+          } catch (e) {
+            resolved = "dark";
+          }
+        }
+        var root = document.documentElement;
+        root.classList.remove("light", "dark");
+        root.classList.add(resolved);
+        root.style.colorScheme = resolved;
+        var meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) {
+          meta.setAttribute("content", resolved === "light" ? "#F5F8F7" : "#07111F");
+        }
+      })();
+    </script>
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     
@@ -152,10 +180,10 @@
     <!-- Google AdSense -->
     <meta name="google-adsense-account" content="ca-pub-2866629348676696">
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2866629348676696" crossorigin="anonymous"></script>
-    <script type="module" crossorigin src="/assets/index-BqIULqdE.js"></script>
+    <script type="module" crossorigin src="/assets/index-CrNi4PVM.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/react-core-V40oIvII.js">
-    <link rel="modulepreload" crossorigin href="/assets/ui-icons-Bk_Ka-oF.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-C3OdxtZK.css">
+    <link rel="modulepreload" crossorigin href="/assets/ui-icons-YSU5nO1H.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-rhj72zO6.css">
   
     <script type="application/ld+json">
     {"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://www.prostutii.com/blog/primary-exam-bangla-language-literature-ultimate-preparation-guide-2026/#article","headline":"প্রাথমিক পরীক্ষায় বাংলা ভাষা ও সাহিত্য প্রস্তুতি গাইড ২০২৬","description":"প্রাইমারি সহকারী শিক্ষক নিয়োগ পরীক্ষায় বাংলায় ২০ এ ১৮+ পাওয়ার মাস্টার গাইড। সন্ধি, সমাস, কারক, শুদ্ধ বানান এবং রবীন্দ্রনাথ ও নজরুলের শর্টকাট সাজেশন।","image":["https://www.prostutii.com/og-image.png"],"datePublished":"2026-08-07","dateModified":"2026-08-07","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.prostutii.com/blog/primary-exam-bangla-language-literature-ultimate-preparation-guide-2026/"},"author":{"@type":"Person","name":"মুনতাসীর মাহ্দী","url":"https://www.facebook.com/muntasir.mahdi.404"},"publisher":{"@type":"Organization","name":"প্রস্তুতি (Prostuti)","url":"https://www.prostutii.com","logo":{"@type":"ImageObject","url":"https://www.prostutii.com/logo.png"}}},{"@type":"BreadcrumbList","@id":"https://www.prostutii.com/blog/primary-exam-bangla-language-literature-ultimate-preparation-guide-2026/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"হোম","item":"https://www.prostutii.com"},{"@type":"ListItem","position":2,"name":"ব্লগ","item":"https://www.prostutii.com/blog"},{"@type":"ListItem","position":3,"name":"প্রাথমিক পরীক্ষায় বাংলা ভাষা ও সাহিত্য প্রস্তুতি গাইড ২০২৬","item":"https://www.prostutii.com/blog/primary-exam-bangla-language-literature-ultimate-preparation-guide-2026/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"প্রাথমিক সহকারী শিক্ষক নিয়োগ পরীক্ষায় বাংলা থেকে কত নম্বরের প্রশ্ন আসে?","acceptedAnswer":{"@type":"Answer","text":"প্রাথমিক শিক্ষক নিয়োগের লিখিত (MCQ) পরীক্ষায় বাংলা অংশ থেকে মোট ২০ নম্বরের প্রশ্ন আসে। এর মধ্যে ব্যাকরণ থেকে ১৭-১৯টি এবং সাহিত্য থেকে বড়জোর ১-৩টি প্রশ্ন আসে।"}},{"@type":"Question","name":"বাংলা ব্যাকরণের জন্য কোন বইটি পড়া সবচেয়ে বেশি জরুরি?","acceptedAnswer":{"@type":"Answer","text":"বাংলা ব্যাকরণের জন্য নবম-দশম শ্রেণির পুরোনো বোর্ড ব্যাকরণ বইটি (মুনীর চৌধুরী ও মোফাজ্জল হায়দার চৌধুরী রচিত) পড়া সবচেয়ে বেশি জরুরি। প্রাথমিক পরীক্ষায় এই বইয়ের উদাহরণগুলো থেকে প্রায় হুবহু প্রশ্ন তুলে দেওয়া হয়।"}},{"@type":"Question","name":"বাংলা ব্যাকরণের কোন টপিকগুলো থেকে পরীক্ষায় সবচেয়ে বেশি প্রশ্ন আসে?","acceptedAnswer":{"@type":"Answer","text":"বিগত সালের প্রশ্ন বিশ্লেষণ করলে দেখা যায়, সন্ধি বিচ্ছেদ, সমাস, কারক ও বিভক্তি, শুদ্ধ বানান, সমার্থক ও বিপরীত শব্দ এবং এককথায় প্রকাশ—এই টপিকগুলো থেকে পরীক্ষায় সবচেয়ে বেশি প্রশ্ন আসে।"}},{"@type":"Question","name":"বাংলা সাহিত্য অংশের জন্য কি প্রাচীন ও মধ্যযুগ পড়তে হবে?","acceptedAnswer":{"@type":"Answer","text":"না, প্রাথমিক শিক্ষক নিয়োগ পরীক্ষায় সাহিত্য থেকে খুব কম প্রশ্ন আসে। তাই প্রাচীন ও মধ্যযুগ (চর্যাপদ, মঙ্গলকাব্য) পড়ে সময় নষ্ট করার প্রয়োজন নেই। শুধুমাত্র রবীন্দ্রনাথ ঠাকুর, কাজী নজরুল ইসলাম এবং ভাষা আন্দোলন ও মুক্তিযুদ্ধভিত্তিক সাহিত্য পড়লেই কমন পাওয়া যায়।"}},{"@type":"Question","name":"সন্ধি ও সমাসের প্রশ্ন দ্রুত সমাধানের উপায় কী?","acceptedAnswer":{"@type":"Answer","text":"সন্ধি ও সমাসের প্রশ্ন দ্রুত সমাধানের জন্য বোর্ড বইয়ের উদাহরণগুলো বারবার পড়তে হবে। সমাসের ক্ষেত্রে ব্যাসবাক্যের চেয়ে সমস্তপদ (যেমন- সিংহাসন, দশানন) দেখে সমাস চেনার টেকনিক আয়ত্ত করা বেশি ফলপ্রসূ। আর সন্ধির ক্ষেত্রে \"নিপাতনে সিদ্ধ\" সন্ধিগুলো মুখস্থ রাখতে হবে।"}}]}]}

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="bn" class="dark">
+<html lang="bn">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -41,7 +41,35 @@
     <link rel="icon" type="image/png" sizes="192x192" href="/android-chrome-192x192.png" />
     <link rel="icon" type="image/png" sizes="512x512" href="/android-chrome-512x512.png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <meta name="theme-color" content="#050C14" />
+    <meta name="theme-color" content="#07111F" />
+    <script>
+      (function () {
+        var KEY = "prostuti-theme";
+        var mode = "dark";
+        try {
+          var saved = localStorage.getItem(KEY);
+          if (saved === "light" || saved === "dark" || saved === "system") {
+            mode = saved;
+          }
+        } catch (e) {}
+        var resolved = mode;
+        if (mode === "system") {
+          try {
+            resolved = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+          } catch (e) {
+            resolved = "dark";
+          }
+        }
+        var root = document.documentElement;
+        root.classList.remove("light", "dark");
+        root.classList.add(resolved);
+        root.style.colorScheme = resolved;
+        var meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) {
+          meta.setAttribute("content", resolved === "light" ? "#F5F8F7" : "#07111F");
+        }
+      })();
+    </script>
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     
@@ -152,10 +180,10 @@
     <!-- Google AdSense -->
     <meta name="google-adsense-account" content="ca-pub-2866629348676696">
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2866629348676696" crossorigin="anonymous"></script>
-    <script type="module" crossorigin src="/assets/index-BqIULqdE.js"></script>
+    <script type="module" crossorigin src="/assets/index-CrNi4PVM.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/react-core-V40oIvII.js">
-    <link rel="modulepreload" crossorigin href="/assets/ui-icons-Bk_Ka-oF.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-C3OdxtZK.css">
+    <link rel="modulepreload" crossorigin href="/assets/ui-icons-YSU5nO1H.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-rhj72zO6.css">
   
     <script type="application/ld+json">
     {"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://www.prostutii.com/blog/primary-math-suggestion-shortcut/#article","headline":"প্রাথমিক শিক্ষক গণিত সাজেশন — সহজ শর্টকাট পদ্ধতি","description":"প্রাথমিক শিক্ষক নিয়োগ পরীক্ষার গণিত — পাটিগণিত শর্টকাট, লাভ-ক্ষতি ও অনুপাতের দ্রুত সমাধান।","image":["https://www.prostutii.com/og-image.png"],"datePublished":"2026-06-28","dateModified":"2026-06-28","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.prostutii.com/blog/primary-math-suggestion-shortcut/"},"author":{"@type":"Person","name":"মুনতাসীর মাহ্দী","url":"https://www.facebook.com/muntasir.mahdi.404"},"publisher":{"@type":"Organization","name":"প্রস্তুতি (Prostuti)","url":"https://www.prostutii.com","logo":{"@type":"ImageObject","url":"https://www.prostutii.com/logo.png"}}},{"@type":"BreadcrumbList","@id":"https://www.prostutii.com/blog/primary-math-suggestion-shortcut/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"হোম","item":"https://www.prostutii.com"},{"@type":"ListItem","position":2,"name":"ব্লগ","item":"https://www.prostutii.com/blog"},{"@type":"ListItem","position":3,"name":"প্রাথমিক শিক্ষক গণিত সাজেশন — সহজ শর্টকাট পদ্ধতি","item":"https://www.prostutii.com/blog/primary-math-suggestion-shortcut/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"প্রাথমিক শিক্ষক নিয়োগ পরীক্ষায় গণিত থেকে কোন টপিক সবচেয়ে বেশি আসে?","acceptedAnswer":{"@type":"Answer","text":"গণিত ২০ নম্বরের মধ্যে পাটিগণিত থেকেই ১০–১২টি প্রশ্ন আসে, যা মোট গণিত নম্বরের ৬০%। লাভ-ক্ষতি, শতকরা, অনুপাত-সমানুপাত এবং লসাগু-গসাগু — এই চারটি টপিকে সর্বোচ্চ মনোযোগ দিতে হবে।"}},{"@type":"Question","name":"লাভ-ক্ষতির সবচেয়ে সহজ শর্টকাট কী?","acceptedAnswer":{"@type":"Answer","text":"লাভ% = (বিক্রয়মূল্য – ক্রয়মূল্য) ÷ ক্রয়মূল্য × ১০০। টাকায় ভিন্ন পরিমাণে কিনে বেচার প্রশ্নে: লাভ% = (বিক্রয় রেট – ক্রয় রেট) ÷ ক্রয় রেট × ১০০। মনে রাখুন — লাভ ও ক্ষতি সবসময় ক্রয়মূল্যের উপর হিসাব করা হয়।"}},{"@type":"Question","name":"শতকরা প্রশ্নে \"দাম বাড়লে ব্যয় অপরিবর্তিত রাখতে কতটুকু কমাতে হবে\" — এর সূত্র কী?","acceptedAnswer":{"@type":"Answer","text":"কমাতে হবে% = বৃদ্ধি% ÷ (১০০ + বৃদ্ধি%) × ১০০। উদাহরণ: দাম ২৫% বাড়লে ব্যয় অপরিবর্তিত রাখতে খরচ কমাতে হবে = ২৫ ÷ ১২৫ × ১০০ = ২০%।"}},{"@type":"Question","name":"লসাগু ও গসাগু সম্পর্কিত শর্টকাট সূত্র কী?","acceptedAnswer":{"@type":"Answer","text":"লসাগু × গসাগু = প্রথম সংখ্যা × দ্বিতীয় সংখ্যা। যদি একটি সংখ্যা, লসাগু ও গসাগু দেওয়া থাকে, তাহলে অপর সংখ্যা = লসাগু × গসাগু ÷ দেওয়া সংখ্যা।"}},{"@type":"Question","name":"পিথাগোরাসের কোন triples-গুলো পরীক্ষায় সবচেয়ে বেশি আসে?","acceptedAnswer":{"@type":"Answer","text":"সবচেয়ে বেশি আসা তিনটি Pythagorean triple: (৩, ৪, ৫), (৫, ১২, ১৩), এবং (৮, ১৫, ১৭)। এগুলো মনে রাখলে পরীক্ষায় সমকোণী ত্রিভুজের যেকোনো প্রশ্নে তাৎক্ষণিক উত্তর দেওয়া সম্ভব।"}}]}]}
