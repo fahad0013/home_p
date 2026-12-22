@@ -45,11 +45,21 @@
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     
-    <!-- Fonts (preload for performance) -->
+    <!-- Fonts (non-render-blocking load) -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Tiro+Bangla:ital@0;1&family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=JetBrains+Mono:wght@400;500;700&display=swap" as="style" />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tiro+Bangla:ital@0;1&family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=JetBrains+Mono:wght@400;500;700&display=swap" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+      media="print"
+      onload="this.media='all'"
+    />
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+      />
+    </noscript>
 
     <!-- Schema.org JSON-LD -->
     <script type="application/ld+json">
@@ -97,37 +107,55 @@
     }
     </script>
 
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-MJQ71SDNW3"></script>
+    <!-- Deferred GA4 & Meta Pixel (queues early events, loads scripts after load/idle) -->
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
       gtag('config', 'G-MJQ71SDNW3');
-    </script>
-    <!-- Meta Pixel Code -->
-    <script>
+
       !function(f,b,e,v,n,t,s)
       {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
       n.callMethod.apply(n,arguments):n.queue.push(arguments)};
       if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-      n.queue=[];t=b.createElement(e);t.async=!0;
-      t.src=v;s=b.getElementsByTagName(e)[0];
-      s.parentNode.insertBefore(t,s)}(window, document,'script',
-      'https://connect.facebook.net/en_US/fbevents.js');
+      n.queue=[];}(window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
       fbq('init', '3053307134875012');
       fbq('track', 'PageView');
+
+      (function() {
+        function loadTrackers() {
+          var g = document.createElement('script');
+          g.async = true;
+          g.src = 'https://www.googletagmanager.com/gtag/js?id=G-MJQ71SDNW3';
+          document.head.appendChild(g);
+
+          var f = document.createElement('script');
+          f.async = true;
+          f.src = 'https://connect.facebook.net/en_US/fbevents.js';
+          document.head.appendChild(f);
+        }
+        function scheduleTrackers() {
+          if ('requestIdleCallback' in window) {
+            requestIdleCallback(loadTrackers, { timeout: 3000 });
+          } else {
+            setTimeout(loadTrackers, 1200);
+          }
+        }
+        if (document.readyState === 'complete') {
+          scheduleTrackers();
+        } else {
+          window.addEventListener('load', scheduleTrackers, { once: true });
+        }
+      })();
     </script>
-    <!-- End Meta Pixel Code -->
 
     <!-- Google AdSense -->
     <meta name="google-adsense-account" content="ca-pub-2866629348676696">
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2866629348676696" crossorigin="anonymous"></script>
-    <script type="module" crossorigin src="/assets/index-_FKRiWXC.js"></script>
-    <link rel="modulepreload" crossorigin href="/assets/react-core--MmWmnNl.js">
-    <link rel="modulepreload" crossorigin href="/assets/animations-7rBTWXkX.js">
-    <link rel="modulepreload" crossorigin href="/assets/charts-DrXNzUIL.js">
-    <link rel="modulepreload" crossorigin href="/assets/ui-icons-rFxQgMqJ.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-CkHAXzo2.css">
+    <script type="module" crossorigin src="/assets/index-CfVx_7TC.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/react-core-V40oIvII.js">
+    <link rel="modulepreload" crossorigin href="/assets/ui-icons-BOZD59_I.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-BVZLyEqL.css">
   
     <script type="application/ld+json">
     {"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://www.prostutii.com/blog/bcs-international-affairs-preparation/#article","headline":"বিসিএস আন্তর্জাতিক বিষয়াবলী: প্রিলি ও লিখিত প্রস্তুতি গাইড","description":"BCS আন্তর্জাতিক বিষয়াবলী প্রিলি (২৫ নম্বর) ও লিখিত (১০০ নম্বর) প্রস্তুতি গাইড। সিলেবাস, গুরুত্বপূর্ণ টপিক, Section A/B/C কৌশল ও সেরা বইয়ের তালিকা।","image":["https://www.prostutii.com/og-image.png"],"datePublished":"2026-07-22","dateModified":"2026-07-22","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.prostutii.com/blog/bcs-international-affairs-preparation/"},"author":{"@type":"Person","name":"মুনতাসীর মাহ্দী","url":"https://www.facebook.com/muntasir.mahdi.404"},"publisher":{"@type":"Organization","name":"প্রস্তুতি (Prostuti)","url":"https://www.prostutii.com","logo":{"@type":"ImageObject","url":"https://www.prostutii.com/logo.png"}}},{"@type":"BreadcrumbList","@id":"https://www.prostutii.com/blog/bcs-international-affairs-preparation/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"হোম","item":"https://www.prostutii.com"},{"@type":"ListItem","position":2,"name":"ব্লগ","item":"https://www.prostutii.com/blog"},{"@type":"ListItem","position":3,"name":"বিসিএস আন্তর্জাতিক বিষয়াবলী: প্রিলি ও লিখিত প্রস্তুতি গাইড","item":"https://www.prostutii.com/blog/bcs-international-affairs-preparation/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"BCS আন্তর্জাতিক বিষয়াবলীতে প্রিলি ও লিখিতে কত নম্বর থাকে?","acceptedAnswer":{"@type":"Answer","text":"BCS প্রিলিমিনারিতে আন্তর্জাতিক বিষয়াবলী থেকে ২৫ নম্বর আসে। লিখিত পরীক্ষায় আন্তর্জাতিক বিষয়াবলী ১০০ নম্বরের — Conceptual Issues ৪০, Empirical Issues ৪৫ এবং Problem Solving ১৫ নম্বর। লিখিতে ভালো নম্বর হিসেবে ৬৫–৭০ ধরা হয়।"}},{"@type":"Question","name":"BCS আন্তর্জাতিক বিষয়াবলীতে কোন টপিক থেকে সবচেয়ে বেশি প্রশ্ন আসে?","acceptedAnswer":{"@type":"Answer","text":"প্রিলিতে আন্তর্জাতিক সংস্থার সদর দপ্তর, সাম্প্রতিক সংঘাত ও আঞ্চলিক জোট থেকে সবচেয়ে বেশি প্রশ্ন আসে। লিখিতে রাশিয়া-ইউক্রেন যুদ্ধ, গাজা সংঘাত, জলবায়ু পরিবর্তন, SAARC ও দক্ষিণ এশিয়ার ভূরাজনীতি থেকে রচনামূলক প্রশ্ন আসে।"}},{"@type":"Question","name":"BCS লিখিত আন্তর্জাতিক বিষয়াবলীতে ৮০+ নম্বর কীভাবে পাব?","acceptedAnswer":{"@type":"Answer","text":"উত্তরে পর্যাপ্ত তথ্যসূত্র, নির্দিষ্ট পরিসংখ্যান এবং প্রাসঙ্গিক মানচিত্র বা ডায়াগ্রাম যোগ করলে ৮০+ পাওয়া সম্ভব। প্রতিটি উত্তরে বাংলাদেশের অবস্থান বা স্বার্থ উল্লেখ করুন, কারণ পরীক্ষক এটা বেশি মূল্যায়ন করেন।"}},{"@type":"Question","name":"আন্তর্জাতিক বিষয়াবলীর প্রস্তুতিতে কোন বই সবচেয়ে ভালো?","acceptedAnswer":{"@type":"Answer","text":"আন্তর্জাতিক বিষয়াবলী গতিশীল, তাই একটি বই যথেষ্ট নয়। MP3 আন্তর্জাতিক বা Confidence গাইড পড়ার পাশাপাশি প্রতিদিন The Daily Star বা Prothom Alo-র আন্তর্জাতিক পাতা এবং মাসিক কারেন্ট অ্যাফেয়ার্স সংকলন পড়া আবশ্যক।"}},{"@type":"Question","name":"BCS আন্তর্জাতিক বিষয়াবলীতে বাংলাদেশের অবস্থান উল্লেখ করা কি জরুরি?","acceptedAnswer":{"@type":"Answer","text":"হ্যাঁ, অত্যন্ত জরুরি। লিখিত পরীক্ষায় যেকোনো আন্তর্জাতিক ইস্যুতে বাংলাদেশের নীতি, স্বার্থ বা অবস্থান উল্লেখ করলে পরীক্ষক বেশি নম্বর দেন। এটা দেখায় যে আপনি আন্তর্জাতিক বিষয়াবলীকে শুধু তাত্ত্বিকভাবে নয়, বাংলাদেশের প্রেক্ষাপটে বুঝতে পারছেন।"}}]}]}

@@ -45,11 +45,21 @@
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     
-    <!-- Fonts (preload for performance) -->
+    <!-- Fonts (non-render-blocking load) -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Tiro+Bangla:ital@0;1&family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=JetBrains+Mono:wght@400;500;700&display=swap" as="style" />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tiro+Bangla:ital@0;1&family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=JetBrains+Mono:wght@400;500;700&display=swap" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+      media="print"
+      onload="this.media='all'"
+    />
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+      />
+    </noscript>
 
     <!-- Schema.org JSON-LD -->
     <script type="application/ld+json">
@@ -97,37 +107,55 @@
     }
     </script>
 
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-MJQ71SDNW3"></script>
+    <!-- Deferred GA4 & Meta Pixel (queues early events, loads scripts after load/idle) -->
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
       gtag('config', 'G-MJQ71SDNW3');
-    </script>
-    <!-- Meta Pixel Code -->
-    <script>
+
       !function(f,b,e,v,n,t,s)
       {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
       n.callMethod.apply(n,arguments):n.queue.push(arguments)};
       if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-      n.queue=[];t=b.createElement(e);t.async=!0;
-      t.src=v;s=b.getElementsByTagName(e)[0];
-      s.parentNode.insertBefore(t,s)}(window, document,'script',
-      'https://connect.facebook.net/en_US/fbevents.js');
+      n.queue=[];}(window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
       fbq('init', '3053307134875012');
       fbq('track', 'PageView');
+
+      (function() {
+        function loadTrackers() {
+          var g = document.createElement('script');
+          g.async = true;
+          g.src = 'https://www.googletagmanager.com/gtag/js?id=G-MJQ71SDNW3';
+          document.head.appendChild(g);
+
+          var f = document.createElement('script');
+          f.async = true;
+          f.src = 'https://connect.facebook.net/en_US/fbevents.js';
+          document.head.appendChild(f);
+        }
+        function scheduleTrackers() {
+          if ('requestIdleCallback' in window) {
+            requestIdleCallback(loadTrackers, { timeout: 3000 });
+          } else {
+            setTimeout(loadTrackers, 1200);
+          }
+        }
+        if (document.readyState === 'complete') {
+          scheduleTrackers();
+        } else {
+          window.addEventListener('load', scheduleTrackers, { once: true });
+        }
+      })();
     </script>
-    <!-- End Meta Pixel Code -->
 
     <!-- Google AdSense -->
     <meta name="google-adsense-account" content="ca-pub-2866629348676696">
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2866629348676696" crossorigin="anonymous"></script>
-    <script type="module" crossorigin src="/assets/index-_FKRiWXC.js"></script>
-    <link rel="modulepreload" crossorigin href="/assets/react-core--MmWmnNl.js">
-    <link rel="modulepreload" crossorigin href="/assets/animations-7rBTWXkX.js">
-    <link rel="modulepreload" crossorigin href="/assets/charts-DrXNzUIL.js">
-    <link rel="modulepreload" crossorigin href="/assets/ui-icons-rFxQgMqJ.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-CkHAXzo2.css">
+    <script type="module" crossorigin src="/assets/index-CfVx_7TC.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/react-core-V40oIvII.js">
+    <link rel="modulepreload" crossorigin href="/assets/ui-icons-BOZD59_I.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-BVZLyEqL.css">
   
     <script type="application/ld+json">
     {"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://www.prostutii.com/blog/primary-bangla-grammar-suggestion/#article","headline":"প্রাইমারি শিক্ষক নিয়োগ বাংলা সাজেশন: ব্যাকরণ শর্টকাট রুলস","description":"প্রাইমারি শিক্ষক নিয়োগ পরীক্ষার জন্য বাংলা ব্যাকরণের ১০০% কমন সাজেশন। সন্ধি, সমাস ও কারক চেনার শর্টকাট টেকনিক এবং বিগত সালের সবচেয়ে গুরুত্বপূর্ণ ১৫টি MCQ।","image":["https://www.prostutii.com/og-image.png"],"datePublished":"2026-06-26","dateModified":"2026-06-26","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.prostutii.com/blog/primary-bangla-grammar-suggestion/"},"author":{"@type":"Person","name":"মুনতাসীর মাহ্দী","url":"https://www.facebook.com/muntasir.mahdi.404"},"publisher":{"@type":"Organization","name":"প্রস্তুতি (Prostuti)","url":"https://www.prostutii.com","logo":{"@type":"ImageObject","url":"https://www.prostutii.com/logo.png"}}},{"@type":"BreadcrumbList","@id":"https://www.prostutii.com/blog/primary-bangla-grammar-suggestion/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"হোম","item":"https://www.prostutii.com"},{"@type":"ListItem","position":2,"name":"ব্লগ","item":"https://www.prostutii.com/blog"},{"@type":"ListItem","position":3,"name":"প্রাইমারি শিক্ষক নিয়োগ বাংলা সাজেশন: ব্যাকরণ শর্টকাট রুলস","item":"https://www.prostutii.com/blog/primary-bangla-grammar-suggestion/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"প্রাইমারি শিক্ষক নিয়োগ পরীক্ষায় বাংলায় কত মার্ক থাকে?","acceptedAnswer":{"@type":"Answer","text":"প্রাইমারি শিক্ষক নিয়োগের এমসিকিউ (MCQ) পরীক্ষায় বাংলা অংশে মোট ২০ মার্ক থাকে। এর মধ্যে ১২-১৫ মার্কস আসে ব্যাকরণ থেকে এবং ৩-৫ মার্কস আসে সাহিত্য থেকে।"}},{"@type":"Question","name":"বাংলা ব্যাকরণের জন্য কোন বইটি পড়া সবচেয়ে ভালো?","acceptedAnswer":{"@type":"Answer","text":"প্রাইমারি পরীক্ষার জন্য সবচেয়ে ভালো বই হলো NCTB অনুমোদিত নবম-দশম শ্রেণির পুরনো বাংলা ভাষার ব্যাকরণ (মুনীর চৌধুরী ও মোফাজ্জল হায়দার চৌধুরী রচিত)। এই বইয়ের উদাহরণগুলো হুবহু পরীক্ষায় আসে।"}},{"@type":"Question","name":"সমাস চেনার সবচেয়ে সহজ উপায় কী?","acceptedAnswer":{"@type":"Answer","text":"সমাস চেনার সহজ উপায় হলো পদের অর্থ প্রাধান্য লক্ষ্য করা। যেমন: দ্বন্দ্ব সমাসে উভয় পদ প্রধান, বহুব্রীহি সমাসে নতুন অর্থ প্রধান, এবং দ্বিগু, কর্মধারয় ও তৎপুরুষ সমাসে পরপদ প্রধান থাকে।"}},{"@type":"Question","name":"\"তিলে তৈল আছে\" এবং \"তিলে তৈল হয়\"—কারকের ক্ষেত্রে পার্থক্য কী?","acceptedAnswer":{"@type":"Answer","text":"যদি প্রশ্ন করা হয় কোথায় আছে? (যেমন- তিলে তৈল আছে), তাহলে সেটি অধিকরণ কারক। কিন্তু যদি প্রশ্ন হয় কোথা থেকে উৎপন্ন হয়? (যেমন- তিলে তৈল হয়), তাহলে সেটি অপাদান কারক।"}},{"@type":"Question","name":"নিপাতনে সিদ্ধ সন্ধি বলতে কী বোঝায়?","acceptedAnswer":{"@type":"Answer","text":"যেসব সন্ধি সাধারণ সন্ধির কোনো নিয়ম বা সূত্র মেনে চলে না, তাদের নিপাতনে সিদ্ধ সন্ধি বলে। যেমন: গো+অক্ষ=গবাক্ষ, তত্+কর=তস্কর ইত্যাদি। এগুলো সরাসরি মুখস্ত করতে হয়।"}},{"@type":"Question","name":"প্রস্তুতি (Prostuti) অ্যাপে বাংলা ব্যাকরণ কীভাবে পড়ব?","acceptedAnswer":{"@type":"Answer","text":"প্রস্তুতি অ্যাপের \"Subject Practice\" এ গিয়ে \"বাংলা ব্যাকরণ\" বেছে নিন। সেখানে আপনি সন্ধি, সমাস, কারক ও বাগধারার ওপর আলাদা আলাদা চ্যাপ্টার-ভিত্তিক মক টেস্ট এবং বিগত সালের প্রশ্ন প্র্যাকটিস করতে পারবেন।"}}]}]}

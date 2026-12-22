@@ -45,11 +45,21 @@
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     
-    <!-- Fonts (preload for performance) -->
+    <!-- Fonts (non-render-blocking load) -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Tiro+Bangla:ital@0;1&family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=JetBrains+Mono:wght@400;500;700&display=swap" as="style" />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tiro+Bangla:ital@0;1&family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=JetBrains+Mono:wght@400;500;700&display=swap" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+      media="print"
+      onload="this.media='all'"
+    />
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+      />
+    </noscript>
 
     <!-- Schema.org JSON-LD -->
     <script type="application/ld+json">
@@ -97,37 +107,55 @@
     }
     </script>
 
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-MJQ71SDNW3"></script>
+    <!-- Deferred GA4 & Meta Pixel (queues early events, loads scripts after load/idle) -->
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
       gtag('config', 'G-MJQ71SDNW3');
-    </script>
-    <!-- Meta Pixel Code -->
-    <script>
+
       !function(f,b,e,v,n,t,s)
       {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
       n.callMethod.apply(n,arguments):n.queue.push(arguments)};
       if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-      n.queue=[];t=b.createElement(e);t.async=!0;
-      t.src=v;s=b.getElementsByTagName(e)[0];
-      s.parentNode.insertBefore(t,s)}(window, document,'script',
-      'https://connect.facebook.net/en_US/fbevents.js');
+      n.queue=[];}(window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
       fbq('init', '3053307134875012');
       fbq('track', 'PageView');
+
+      (function() {
+        function loadTrackers() {
+          var g = document.createElement('script');
+          g.async = true;
+          g.src = 'https://www.googletagmanager.com/gtag/js?id=G-MJQ71SDNW3';
+          document.head.appendChild(g);
+
+          var f = document.createElement('script');
+          f.async = true;
+          f.src = 'https://connect.facebook.net/en_US/fbevents.js';
+          document.head.appendChild(f);
+        }
+        function scheduleTrackers() {
+          if ('requestIdleCallback' in window) {
+            requestIdleCallback(loadTrackers, { timeout: 3000 });
+          } else {
+            setTimeout(loadTrackers, 1200);
+          }
+        }
+        if (document.readyState === 'complete') {
+          scheduleTrackers();
+        } else {
+          window.addEventListener('load', scheduleTrackers, { once: true });
+        }
+      })();
     </script>
-    <!-- End Meta Pixel Code -->
 
     <!-- Google AdSense -->
     <meta name="google-adsense-account" content="ca-pub-2866629348676696">
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2866629348676696" crossorigin="anonymous"></script>
-    <script type="module" crossorigin src="/assets/index-_FKRiWXC.js"></script>
-    <link rel="modulepreload" crossorigin href="/assets/react-core--MmWmnNl.js">
-    <link rel="modulepreload" crossorigin href="/assets/animations-7rBTWXkX.js">
-    <link rel="modulepreload" crossorigin href="/assets/charts-DrXNzUIL.js">
-    <link rel="modulepreload" crossorigin href="/assets/ui-icons-rFxQgMqJ.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-CkHAXzo2.css">
+    <script type="module" crossorigin src="/assets/index-CfVx_7TC.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/react-core-V40oIvII.js">
+    <link rel="modulepreload" crossorigin href="/assets/ui-icons-BOZD59_I.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-BVZLyEqL.css">
   
     <script type="application/ld+json">
     {"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://www.prostutii.com/blog/primary-exam-bangla-language-literature-ultimate-preparation-guide-2026/#article","headline":"প্রাথমিক পরীক্ষায় বাংলা ভাষা ও সাহিত্য প্রস্তুতি গাইড ২০২৬","description":"প্রাইমারি সহকারী শিক্ষক নিয়োগ পরীক্ষায় বাংলায় ২০ এ ১৮+ পাওয়ার মাস্টার গাইড। সন্ধি, সমাস, কারক, শুদ্ধ বানান এবং রবীন্দ্রনাথ ও নজরুলের শর্টকাট সাজেশন।","image":["https://www.prostutii.com/og-image.png"],"datePublished":"2026-08-07","dateModified":"2026-08-07","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.prostutii.com/blog/primary-exam-bangla-language-literature-ultimate-preparation-guide-2026/"},"author":{"@type":"Person","name":"মুনতাসীর মাহ্দী","url":"https://www.facebook.com/muntasir.mahdi.404"},"publisher":{"@type":"Organization","name":"প্রস্তুতি (Prostuti)","url":"https://www.prostutii.com","logo":{"@type":"ImageObject","url":"https://www.prostutii.com/logo.png"}}},{"@type":"BreadcrumbList","@id":"https://www.prostutii.com/blog/primary-exam-bangla-language-literature-ultimate-preparation-guide-2026/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"হোম","item":"https://www.prostutii.com"},{"@type":"ListItem","position":2,"name":"ব্লগ","item":"https://www.prostutii.com/blog"},{"@type":"ListItem","position":3,"name":"প্রাথমিক পরীক্ষায় বাংলা ভাষা ও সাহিত্য প্রস্তুতি গাইড ২০২৬","item":"https://www.prostutii.com/blog/primary-exam-bangla-language-literature-ultimate-preparation-guide-2026/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"প্রাথমিক সহকারী শিক্ষক নিয়োগ পরীক্ষায় বাংলা থেকে কত নম্বরের প্রশ্ন আসে?","acceptedAnswer":{"@type":"Answer","text":"প্রাথমিক শিক্ষক নিয়োগের লিখিত (MCQ) পরীক্ষায় বাংলা অংশ থেকে মোট ২০ নম্বরের প্রশ্ন আসে। এর মধ্যে ব্যাকরণ থেকে ১৭-১৯টি এবং সাহিত্য থেকে বড়জোর ১-৩টি প্রশ্ন আসে।"}},{"@type":"Question","name":"বাংলা ব্যাকরণের জন্য কোন বইটি পড়া সবচেয়ে বেশি জরুরি?","acceptedAnswer":{"@type":"Answer","text":"বাংলা ব্যাকরণের জন্য নবম-দশম শ্রেণির পুরোনো বোর্ড ব্যাকরণ বইটি (মুনীর চৌধুরী ও মোফাজ্জল হায়দার চৌধুরী রচিত) পড়া সবচেয়ে বেশি জরুরি। প্রাথমিক পরীক্ষায় এই বইয়ের উদাহরণগুলো থেকে প্রায় হুবহু প্রশ্ন তুলে দেওয়া হয়।"}},{"@type":"Question","name":"বাংলা ব্যাকরণের কোন টপিকগুলো থেকে পরীক্ষায় সবচেয়ে বেশি প্রশ্ন আসে?","acceptedAnswer":{"@type":"Answer","text":"বিগত সালের প্রশ্ন বিশ্লেষণ করলে দেখা যায়, সন্ধি বিচ্ছেদ, সমাস, কারক ও বিভক্তি, শুদ্ধ বানান, সমার্থক ও বিপরীত শব্দ এবং এককথায় প্রকাশ—এই টপিকগুলো থেকে পরীক্ষায় সবচেয়ে বেশি প্রশ্ন আসে।"}},{"@type":"Question","name":"বাংলা সাহিত্য অংশের জন্য কি প্রাচীন ও মধ্যযুগ পড়তে হবে?","acceptedAnswer":{"@type":"Answer","text":"না, প্রাথমিক শিক্ষক নিয়োগ পরীক্ষায় সাহিত্য থেকে খুব কম প্রশ্ন আসে। তাই প্রাচীন ও মধ্যযুগ (চর্যাপদ, মঙ্গলকাব্য) পড়ে সময় নষ্ট করার প্রয়োজন নেই। শুধুমাত্র রবীন্দ্রনাথ ঠাকুর, কাজী নজরুল ইসলাম এবং ভাষা আন্দোলন ও মুক্তিযুদ্ধভিত্তিক সাহিত্য পড়লেই কমন পাওয়া যায়।"}},{"@type":"Question","name":"সন্ধি ও সমাসের প্রশ্ন দ্রুত সমাধানের উপায় কী?","acceptedAnswer":{"@type":"Answer","text":"সন্ধি ও সমাসের প্রশ্ন দ্রুত সমাধানের জন্য বোর্ড বইয়ের উদাহরণগুলো বারবার পড়তে হবে। সমাসের ক্ষেত্রে ব্যাসবাক্যের চেয়ে সমস্তপদ (যেমন- সিংহাসন, দশানন) দেখে সমাস চেনার টেকনিক আয়ত্ত করা বেশি ফলপ্রসূ। আর সন্ধির ক্ষেত্রে \"নিপাতনে সিদ্ধ\" সন্ধিগুলো মুখস্থ রাখতে হবে।"}}]}]}

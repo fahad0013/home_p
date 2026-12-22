@@ -45,11 +45,21 @@
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     
-    <!-- Fonts (preload for performance) -->
+    <!-- Fonts (non-render-blocking load) -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Tiro+Bangla:ital@0;1&family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=JetBrains+Mono:wght@400;500;700&display=swap" as="style" />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tiro+Bangla:ital@0;1&family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=JetBrains+Mono:wght@400;500;700&display=swap" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+      media="print"
+      onload="this.media='all'"
+    />
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+      />
+    </noscript>
 
     <!-- Schema.org JSON-LD -->
     <script type="application/ld+json">
@@ -97,37 +107,55 @@
     }
     </script>
 
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-MJQ71SDNW3"></script>
+    <!-- Deferred GA4 & Meta Pixel (queues early events, loads scripts after load/idle) -->
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
       gtag('config', 'G-MJQ71SDNW3');
-    </script>
-    <!-- Meta Pixel Code -->
-    <script>
+
       !function(f,b,e,v,n,t,s)
       {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
       n.callMethod.apply(n,arguments):n.queue.push(arguments)};
       if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-      n.queue=[];t=b.createElement(e);t.async=!0;
-      t.src=v;s=b.getElementsByTagName(e)[0];
-      s.parentNode.insertBefore(t,s)}(window, document,'script',
-      'https://connect.facebook.net/en_US/fbevents.js');
+      n.queue=[];}(window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
       fbq('init', '3053307134875012');
       fbq('track', 'PageView');
+
+      (function() {
+        function loadTrackers() {
+          var g = document.createElement('script');
+          g.async = true;
+          g.src = 'https://www.googletagmanager.com/gtag/js?id=G-MJQ71SDNW3';
+          document.head.appendChild(g);
+
+          var f = document.createElement('script');
+          f.async = true;
+          f.src = 'https://connect.facebook.net/en_US/fbevents.js';
+          document.head.appendChild(f);
+        }
+        function scheduleTrackers() {
+          if ('requestIdleCallback' in window) {
+            requestIdleCallback(loadTrackers, { timeout: 3000 });
+          } else {
+            setTimeout(loadTrackers, 1200);
+          }
+        }
+        if (document.readyState === 'complete') {
+          scheduleTrackers();
+        } else {
+          window.addEventListener('load', scheduleTrackers, { once: true });
+        }
+      })();
     </script>
-    <!-- End Meta Pixel Code -->
 
     <!-- Google AdSense -->
     <meta name="google-adsense-account" content="ca-pub-2866629348676696">
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2866629348676696" crossorigin="anonymous"></script>
-    <script type="module" crossorigin src="/assets/index-_FKRiWXC.js"></script>
-    <link rel="modulepreload" crossorigin href="/assets/react-core--MmWmnNl.js">
-    <link rel="modulepreload" crossorigin href="/assets/animations-7rBTWXkX.js">
-    <link rel="modulepreload" crossorigin href="/assets/charts-DrXNzUIL.js">
-    <link rel="modulepreload" crossorigin href="/assets/ui-icons-rFxQgMqJ.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-CkHAXzo2.css">
+    <script type="module" crossorigin src="/assets/index-CfVx_7TC.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/react-core-V40oIvII.js">
+    <link rel="modulepreload" crossorigin href="/assets/ui-icons-BOZD59_I.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-BVZLyEqL.css">
   
     <script type="application/ld+json">
     {"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://www.prostutii.com/blog/bangladesh-bank-ad-preparation-guide/#article","headline":"বাংলাদেশ ব্যাংক AD প্রস্তুতি গাইড ২০২৬: সিলেবাস ও শর্টকাট কৌশল","description":"বাংলাদেশ ব্যাংক AD নিয়োগ ২০২৬ — ১০৮ পদ, ৯ম গ্রেড, সম্পূর্ণ সিলেবাস, বিশেষ প্রস্তুতি কৌশল (Data Interpretation, Analytical English) ও বেতন বিবরণ।","image":["https://www.prostutii.com/og-image.png"],"datePublished":"2026-07-24","dateModified":"2026-07-24","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.prostutii.com/blog/bangladesh-bank-ad-preparation-guide/"},"author":{"@type":"Person","name":"মুনতাসীর মাহ্দী","url":"https://www.facebook.com/muntasir.mahdi.404"},"publisher":{"@type":"Organization","name":"প্রস্তুতি (Prostuti)","url":"https://www.prostutii.com","logo":{"@type":"ImageObject","url":"https://www.prostutii.com/logo.png"}}},{"@type":"BreadcrumbList","@id":"https://www.prostutii.com/blog/bangladesh-bank-ad-preparation-guide/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"হোম","item":"https://www.prostutii.com"},{"@type":"ListItem","position":2,"name":"ব্লগ","item":"https://www.prostutii.com/blog"},{"@type":"ListItem","position":3,"name":"বাংলাদেশ ব্যাংক AD প্রস্তুতি গাইড ২০২৬: সিলেবাস ও শর্টকাট কৌশল","item":"https://www.prostutii.com/blog/bangladesh-bank-ad-preparation-guide/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"বাংলাদেশ ব্যাংক AD পরীক্ষা ২০২৬ কবে হবে?","acceptedAnswer":{"@type":"Answer","text":"বাংলাদেশ ব্যাংক সহকারী পরিচালক (AD) প্রিলিমিনারি পরীক্ষা ১৭ জুলাই ২০২৬ তারিখে সকাল ১০:০০টায় ঢাকা উত্তর ও দক্ষিণ সিটি কর্পোরেশনের কেন্দ্রে অনুষ্ঠিত হয়েছে। ২০২৬ সালে মোট ১০৮টি পদে নিয়োগ বিজ্ঞপ্তি প্রকাশিত হয়েছিল।"}},{"@type":"Question","name":"বাংলাদেশ ব্যাংক AD পদে বেতন কত?","acceptedAnswer":{"@type":"Answer","text":"বাংলাদেশ ব্যাংক AD পদ ৯ম জাতীয় বেতন গ্রেডে — মূল বেতন ২২,০০০–৫৩,০৬০ টাকা। এর সাথে বাড়িভাড়া (মূল বেতনের ৪৫%) বা সরকারি কোয়ার্টার, স্বায়ত্তশাসিত বিশেষ ভাতা ও অন্যান্য সুবিধা মিলিয়ে মোট মাসিক আয় ৪৫,০০০–৬০,০০০+ টাকা।"}},{"@type":"Question","name":"BB AD পরীক্ষায় সমন্বিত ব্যাংকের চেয়ে কী আলাদা পড়তে হয়?","acceptedAnswer":{"@type":"Answer","text":"তিনটি বিষয়ে BB AD আলাদা: (১) ইংরেজি — Comprehension ও Analytical Reasoning বেশি কঠিন, (২) গণিত — Data Interpretation বেশি গুরুত্বপূর্ণ, (৩) ব্যাংকিং জ্ঞান — Monetary Policy, Basel III, Exchange Rate, Foreign Reserve-এর মতো গভীর বিষয়। নেগেটিভ মার্কিংও ০.৫০ — সমন্বিত ব্যাংকের দ্বিগুণ।"}},{"@type":"Question","name":"বাংলাদেশ ব্যাংক AD পদে আবেদনের যোগ্যতা কী?","acceptedAnswer":{"@type":"Answer","text":"যেকোনো বিষয়ে স্নাতকোত্তর বা স্নাতক (সম্মান) ডিগ্রি, ন্যূনতম CGPA ৩.০০, শিক্ষাজীবনের কোনো পর্যায়ে তৃতীয় বিভাগ গ্রহণযোগ্য নয়, বয়স ১ জুলাই ২০২৬ তারিখে ২১–৩২ বছর। SSC/HSC-তে কমপক্ষে দুটিতে প্রথম বিভাগ থাকতে হবে।"}},{"@type":"Question","name":"Bangladesh Bank AD কি BCS ক্যাডারের চেয়ে ভালো?","acceptedAnswer":{"@type":"Answer","text":"উভয়েরই আলাদা সুবিধা আছে। তবে BB AD পদে বেতন (৯ম গ্রেড), স্বায়ত্তশাসিত বিশেষ ভাতা, বিদেশ প্রশিক্ষণের সুযোগ এবং আর্থিক নীতি নির্ধারণে অংশগ্রহণের কারণে অনেক বিশেষজ্ঞ এটিকে BCS ক্যাডারের সমতুল্য বা ক্ষেত্রবিশেষে তার চেয়েও আকর্ষণীয় মনে করেন।"}}]}]}

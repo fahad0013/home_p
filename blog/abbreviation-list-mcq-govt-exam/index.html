@@ -45,11 +45,21 @@
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     
-    <!-- Fonts (preload for performance) -->
+    <!-- Fonts (non-render-blocking load) -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Tiro+Bangla:ital@0;1&family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=JetBrains+Mono:wght@400;500;700&display=swap" as="style" />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tiro+Bangla:ital@0;1&family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=JetBrains+Mono:wght@400;500;700&display=swap" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+      media="print"
+      onload="this.media='all'"
+    />
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+      />
+    </noscript>
 
     <!-- Schema.org JSON-LD -->
     <script type="application/ld+json">
@@ -97,37 +107,55 @@
     }
     </script>
 
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-MJQ71SDNW3"></script>
+    <!-- Deferred GA4 & Meta Pixel (queues early events, loads scripts after load/idle) -->
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
       gtag('config', 'G-MJQ71SDNW3');
-    </script>
-    <!-- Meta Pixel Code -->
-    <script>
+
       !function(f,b,e,v,n,t,s)
       {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
       n.callMethod.apply(n,arguments):n.queue.push(arguments)};
       if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-      n.queue=[];t=b.createElement(e);t.async=!0;
-      t.src=v;s=b.getElementsByTagName(e)[0];
-      s.parentNode.insertBefore(t,s)}(window, document,'script',
-      'https://connect.facebook.net/en_US/fbevents.js');
+      n.queue=[];}(window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
       fbq('init', '3053307134875012');
       fbq('track', 'PageView');
+
+      (function() {
+        function loadTrackers() {
+          var g = document.createElement('script');
+          g.async = true;
+          g.src = 'https://www.googletagmanager.com/gtag/js?id=G-MJQ71SDNW3';
+          document.head.appendChild(g);
+
+          var f = document.createElement('script');
+          f.async = true;
+          f.src = 'https://connect.facebook.net/en_US/fbevents.js';
+          document.head.appendChild(f);
+        }
+        function scheduleTrackers() {
+          if ('requestIdleCallback' in window) {
+            requestIdleCallback(loadTrackers, { timeout: 3000 });
+          } else {
+            setTimeout(loadTrackers, 1200);
+          }
+        }
+        if (document.readyState === 'complete') {
+          scheduleTrackers();
+        } else {
+          window.addEventListener('load', scheduleTrackers, { once: true });
+        }
+      })();
     </script>
-    <!-- End Meta Pixel Code -->
 
     <!-- Google AdSense -->
     <meta name="google-adsense-account" content="ca-pub-2866629348676696">
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2866629348676696" crossorigin="anonymous"></script>
-    <script type="module" crossorigin src="/assets/index-_FKRiWXC.js"></script>
-    <link rel="modulepreload" crossorigin href="/assets/react-core--MmWmnNl.js">
-    <link rel="modulepreload" crossorigin href="/assets/animations-7rBTWXkX.js">
-    <link rel="modulepreload" crossorigin href="/assets/charts-DrXNzUIL.js">
-    <link rel="modulepreload" crossorigin href="/assets/ui-icons-rFxQgMqJ.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-CkHAXzo2.css">
+    <script type="module" crossorigin src="/assets/index-CfVx_7TC.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/react-core-V40oIvII.js">
+    <link rel="modulepreload" crossorigin href="/assets/ui-icons-BOZD59_I.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-BVZLyEqL.css">
   
     <script type="application/ld+json">
     {"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://www.prostutii.com/blog/abbreviation-list-mcq-govt-exam/#article","headline":"গুরুত্বপূর্ণ সংক্ষিপ্ত রূপ (Abbreviation) তালিকা MCQ | BCS GK","description":"বিসিএস, প্রাইমারি ও ব্যাংক জবের জন্য সবচেয়ে গুরুত্বপূর্ণ সংক্ষিপ্ত রূপ বা পূর্ণরূপ তালিকা। আইসিটি, আন্তর্জাতিক সংস্থা ও বাংলাদেশের ১০০% কমন MCQ।","image":["https://www.prostutii.com/og-image.png"],"datePublished":"2026-07-28","dateModified":"2026-07-28","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.prostutii.com/blog/abbreviation-list-mcq-govt-exam/"},"author":{"@type":"Person","name":"মুনতাসীর মাহ্দী","url":"https://www.facebook.com/muntasir.mahdi.404"},"publisher":{"@type":"Organization","name":"প্রস্তুতি (Prostuti)","url":"https://www.prostutii.com","logo":{"@type":"ImageObject","url":"https://www.prostutii.com/logo.png"}}},{"@type":"BreadcrumbList","@id":"https://www.prostutii.com/blog/abbreviation-list-mcq-govt-exam/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"হোম","item":"https://www.prostutii.com"},{"@type":"ListItem","position":2,"name":"ব্লগ","item":"https://www.prostutii.com/blog"},{"@type":"ListItem","position":3,"name":"গুরুত্বপূর্ণ সংক্ষিপ্ত রূপ (Abbreviation) তালিকা MCQ | BCS GK","item":"https://www.prostutii.com/blog/abbreviation-list-mcq-govt-exam/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"HTTP, HTML এবং URL এর পূর্ণরূপ কী?","acceptedAnswer":{"@type":"Answer","text":"HTTP = Hypertext Transfer Protocol. HTML = Hypertext Markup Language. URL = Uniform Resource Locator (Universal নয়)। এগুলো বিসিএস ও ব্যাংক জবের সবচেয়ে কমন আইসিটি প্রশ্ন।"}},{"@type":"Question","name":"SAARC এবং BIMSTEC এর পূর্ণরূপ কী?","acceptedAnswer":{"@type":"Answer","text":"SAARC = South Asian Association for Regional Cooperation. BIMSTEC = Bay of Bengal Initiative for Multi-Sectoral Technical and Economic Cooperation. মনে রাখবেন, C দিয়ে Cooperation বোঝায়, Corporation নয়।"}},{"@type":"Question","name":"UNICEF এর পূর্ণরূপের শেষে Fund নাকি Foundation হবে?","acceptedAnswer":{"@type":"Answer","text":"UNICEF এর পূর্ণরূপ হলো United Nations Children's Fund। অপশনে প্রায়ই Foundation দেওয়া থাকে কনফিউজ করার জন্য। সঠিক উত্তর হবে Fund।"}},{"@type":"Question","name":"PDF এবং VIRUS এর পূর্ণরূপ কী?","acceptedAnswer":{"@type":"Answer","text":"PDF = Portable Document Format. VIRUS = Vital Information Resources Under Siege. এগুলো প্রাইমারি ও নিবন্ধন পরীক্ষায় বারবার রিপিট হয়।"}},{"@type":"Question","name":"SIM এবং WIFI এর পূর্ণরূপ কী?","acceptedAnswer":{"@type":"Answer","text":"SIM = Subscriber Identity Module (Identification নয়)। WIFI = Wireless Fidelity।"}},{"@type":"Question","name":"প্রস্তুতি (Prostuti) অ্যাপে Abbreviation কীভাবে মুখস্ত করব?","acceptedAnswer":{"@type":"Answer","text":"প্রস্তুতি অ্যাপের \"Subject Practice\" এ গিয়ে \"কম্পিউটার ও আইসিটি\" অথবা \"আন্তর্জাতিক বিষয়াবলী\" থেকে \"সংক্ষিপ্ত রূপ (Abbreviation)\" চ্যাপ্টারটি বেছে নিন। সেখানে কনফিউজিং অপশনগুলো দিয়ে সাজানো মক টেস্ট দিলে আপনার ভুল হওয়ার সম্ভাবনা শূন্যে নেমে আসবে।"}}]}]}

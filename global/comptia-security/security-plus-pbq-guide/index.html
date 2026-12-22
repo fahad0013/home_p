@@ -45,46 +45,74 @@
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     
-    <!-- Fonts (preload for performance) -->
+    <!-- Fonts (non-render-blocking load) -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Tiro+Bangla:ital@0;1&family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=JetBrains+Mono:wght@400;500;700&display=swap" as="style" />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tiro+Bangla:ital@0;1&family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=JetBrains+Mono:wght@400;500;700&display=swap" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+      media="print"
+      onload="this.media='all'"
+    />
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+      />
+    </noscript>
 
     <!-- Schema.org JSON-LD -->
     
 
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-MJQ71SDNW3"></script>
+    <!-- Deferred GA4 & Meta Pixel (queues early events, loads scripts after load/idle) -->
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
       gtag('config', 'G-MJQ71SDNW3');
-    </script>
-    <!-- Meta Pixel Code -->
-    <script>
+
       !function(f,b,e,v,n,t,s)
       {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
       n.callMethod.apply(n,arguments):n.queue.push(arguments)};
       if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-      n.queue=[];t=b.createElement(e);t.async=!0;
-      t.src=v;s=b.getElementsByTagName(e)[0];
-      s.parentNode.insertBefore(t,s)}(window, document,'script',
-      'https://connect.facebook.net/en_US/fbevents.js');
+      n.queue=[];}(window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
       fbq('init', '3053307134875012');
       fbq('track', 'PageView');
+
+      (function() {
+        function loadTrackers() {
+          var g = document.createElement('script');
+          g.async = true;
+          g.src = 'https://www.googletagmanager.com/gtag/js?id=G-MJQ71SDNW3';
+          document.head.appendChild(g);
+
+          var f = document.createElement('script');
+          f.async = true;
+          f.src = 'https://connect.facebook.net/en_US/fbevents.js';
+          document.head.appendChild(f);
+        }
+        function scheduleTrackers() {
+          if ('requestIdleCallback' in window) {
+            requestIdleCallback(loadTrackers, { timeout: 3000 });
+          } else {
+            setTimeout(loadTrackers, 1200);
+          }
+        }
+        if (document.readyState === 'complete') {
+          scheduleTrackers();
+        } else {
+          window.addEventListener('load', scheduleTrackers, { once: true });
+        }
+      })();
     </script>
-    <!-- End Meta Pixel Code -->
 
     <!-- Google AdSense -->
     <meta name="google-adsense-account" content="ca-pub-2866629348676696">
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2866629348676696" crossorigin="anonymous"></script>
-    <script type="module" crossorigin src="/assets/index-_FKRiWXC.js"></script>
-    <link rel="modulepreload" crossorigin href="/assets/react-core--MmWmnNl.js">
-    <link rel="modulepreload" crossorigin href="/assets/animations-7rBTWXkX.js">
-    <link rel="modulepreload" crossorigin href="/assets/charts-DrXNzUIL.js">
-    <link rel="modulepreload" crossorigin href="/assets/ui-icons-rFxQgMqJ.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-CkHAXzo2.css">
+    <script type="module" crossorigin src="/assets/index-CfVx_7TC.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/react-core-V40oIvII.js">
+    <link rel="modulepreload" crossorigin href="/assets/ui-icons-BOZD59_I.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-BVZLyEqL.css">
   
     <script type="application/ld+json">
     {"@context":"https://schema.org","@graph":[{"@context":"https://schema.org","@type":"Article","headline":"How to Solve Security+ Performance-Based Questions","description":"Learn how Security+ PBQs work, a five-step method and four original practice formats with solutions: matching, firewall rules, logs and policy settings.","image":["https://www.prostutii.com/og-image.png"],"datePublished":"2026-11-18","dateModified":"2026-11-18","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.prostutii.com/global/comptia-security/security-plus-pbq-guide/"},"author":{"@type":"Person","name":"Prostutii Editorial Team"},"publisher":{"@type":"EducationalOrganization","name":"Prostutii Global","url":"https://www.prostutii.com/global/"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Global Hub","item":"https://www.prostutii.com/global/"},{"@type":"ListItem","position":2,"name":"COMPTIA-SECURITY","item":"https://www.prostutii.com/global/comptia-security/"},{"@type":"ListItem","position":3,"name":"How to Solve Security+ Performance-Based Questions","item":"https://www.prostutii.com/global/comptia-security/security-plus-pbq-guide/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Are Security+ PBQs harder than multiple-choice questions?","acceptedAnswer":{"@type":"Answer","text":"They ask you to complete a task instead of choosing an answer, so they can feel harder and usually take longer. CompTIA describes them as items that test your ability to solve problems in real-world settings. Difficulty depends on your hands-on practice, so rehearse the formats and review the reasoning behind each solution."}},{"@type":"Question","name":"Should I skip PBQs and do them last?","acceptedAnswer":{"@type":"Answer","text":"CompTIA says you can skip a simulation PBQ and return to it later, and your work is saved. Many candidates answer the multiple-choice questions first, but that is a strategy, not a rule. Try both approaches in timed practice, choose a personal time cap for each PBQ, and stick to it on exam day."}},{"@type":"Question","name":"Do Security+ PBQs give partial credit?","acceptedAnswer":{"@type":"Answer","text":"CompTIA says some PBQs may offer partial credit and others may not, and that some may be worth more points than others. It keeps exact scoring confidential. Because partial credit is possible, complete every part you can instead of leaving a task blank, and check each part against the stated requirements."}},{"@type":"Question","name":"How do I practice PBQs without real exam questions?","acceptedAnswer":{"@type":"Answer","text":"Try CompTIA’s official sample simulation, which is not from any real exam, then practice formats like matching controls, ordering firewall rules, reading logs and choosing settings. Hands-on labs help, and CompTIA sells CertMaster Labs for this. Avoid exam dumps, which break CompTIA’s rules and teach answers instead of skills."}}]}]}

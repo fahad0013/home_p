@@ -45,11 +45,21 @@
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     
-    <!-- Fonts (preload for performance) -->
+    <!-- Fonts (non-render-blocking load) -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Tiro+Bangla:ital@0;1&family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=JetBrains+Mono:wght@400;500;700&display=swap" as="style" />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tiro+Bangla:ital@0;1&family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=JetBrains+Mono:wght@400;500;700&display=swap" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+      media="print"
+      onload="this.media='all'"
+    />
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+      />
+    </noscript>
 
     <!-- Schema.org JSON-LD -->
     <script type="application/ld+json">
@@ -97,37 +107,55 @@
     }
     </script>
 
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-MJQ71SDNW3"></script>
+    <!-- Deferred GA4 & Meta Pixel (queues early events, loads scripts after load/idle) -->
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
       gtag('config', 'G-MJQ71SDNW3');
-    </script>
-    <!-- Meta Pixel Code -->
-    <script>
+
       !function(f,b,e,v,n,t,s)
       {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
       n.callMethod.apply(n,arguments):n.queue.push(arguments)};
       if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-      n.queue=[];t=b.createElement(e);t.async=!0;
-      t.src=v;s=b.getElementsByTagName(e)[0];
-      s.parentNode.insertBefore(t,s)}(window, document,'script',
-      'https://connect.facebook.net/en_US/fbevents.js');
+      n.queue=[];}(window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
       fbq('init', '3053307134875012');
       fbq('track', 'PageView');
+
+      (function() {
+        function loadTrackers() {
+          var g = document.createElement('script');
+          g.async = true;
+          g.src = 'https://www.googletagmanager.com/gtag/js?id=G-MJQ71SDNW3';
+          document.head.appendChild(g);
+
+          var f = document.createElement('script');
+          f.async = true;
+          f.src = 'https://connect.facebook.net/en_US/fbevents.js';
+          document.head.appendChild(f);
+        }
+        function scheduleTrackers() {
+          if ('requestIdleCallback' in window) {
+            requestIdleCallback(loadTrackers, { timeout: 3000 });
+          } else {
+            setTimeout(loadTrackers, 1200);
+          }
+        }
+        if (document.readyState === 'complete') {
+          scheduleTrackers();
+        } else {
+          window.addEventListener('load', scheduleTrackers, { once: true });
+        }
+      })();
     </script>
-    <!-- End Meta Pixel Code -->
 
     <!-- Google AdSense -->
     <meta name="google-adsense-account" content="ca-pub-2866629348676696">
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2866629348676696" crossorigin="anonymous"></script>
-    <script type="module" crossorigin src="/assets/index-_FKRiWXC.js"></script>
-    <link rel="modulepreload" crossorigin href="/assets/react-core--MmWmnNl.js">
-    <link rel="modulepreload" crossorigin href="/assets/animations-7rBTWXkX.js">
-    <link rel="modulepreload" crossorigin href="/assets/charts-DrXNzUIL.js">
-    <link rel="modulepreload" crossorigin href="/assets/ui-icons-rFxQgMqJ.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-CkHAXzo2.css">
+    <script type="module" crossorigin src="/assets/index-CfVx_7TC.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/react-core-V40oIvII.js">
+    <link rel="modulepreload" crossorigin href="/assets/ui-icons-BOZD59_I.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-BVZLyEqL.css">
   
     <script type="application/ld+json">
     {"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://www.prostutii.com/blog/primary-exam-mathematics-arithmetic-algebra-complete-foundation-guide/#article","headline":"প্রাথমিক নিয়োগ গণিত প্রস্তুতি: পাটিগণিত ও বীজগণিতের শর্টকাট","description":"প্রাইমারি শিক্ষক নিয়োগ পরীক্ষায় গণিতে ২০ এ ২০ পাওয়ার শর্টকাট কৌশল। পাটিগণিত (লাভ-ক্ষতি, শতকরা), বীজগণিত, জ্যামিতি সূত্র এবং বিগত সালের ৩০টি MCQ সমাধান।","image":["https://www.prostutii.com/og-image.png"],"datePublished":"2026-08-07","dateModified":"2026-08-07","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.prostutii.com/blog/primary-exam-mathematics-arithmetic-algebra-complete-foundation-guide/"},"author":{"@type":"Person","name":"মুনতাসীর মাহ্দী","url":"https://www.facebook.com/muntasir.mahdi.404"},"publisher":{"@type":"Organization","name":"প্রস্তুতি (Prostuti)","url":"https://www.prostutii.com","logo":{"@type":"ImageObject","url":"https://www.prostutii.com/logo.png"}}},{"@type":"BreadcrumbList","@id":"https://www.prostutii.com/blog/primary-exam-mathematics-arithmetic-algebra-complete-foundation-guide/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"হোম","item":"https://www.prostutii.com"},{"@type":"ListItem","position":2,"name":"ব্লগ","item":"https://www.prostutii.com/blog"},{"@type":"ListItem","position":3,"name":"প্রাথমিক নিয়োগ গণিত প্রস্তুতি: পাটিগণিত ও বীজগণিতের শর্টকাট","item":"https://www.prostutii.com/blog/primary-exam-mathematics-arithmetic-algebra-complete-foundation-guide/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"প্রাথমিক সহকারী শিক্ষক নিয়োগ পরীক্ষায় গণিতে কত নম্বর থাকে?","acceptedAnswer":{"@type":"Answer","text":"প্রাথমিক শিক্ষক নিয়োগের লিখিত (MCQ) পরীক্ষায় গণিত থেকে মোট ২০ নম্বর থাকে। এর মধ্যে পাটিগণিত থেকে সবচেয়ে বেশি (১২-১৩টি), বীজগণিত থেকে ৪-৫টি এবং জ্যামিতি থেকে ২-৩টি প্রশ্ন আসে।"}},{"@type":"Question","name":"গণিতের কোন টপিকগুলো থেকে সবচেয়ে বেশি প্রশ্ন আসে?","acceptedAnswer":{"@type":"Answer","text":"পাটিগণিতের লাভ-ক্ষতি, শতকরা, সুদকষা, লসাগু-গসাগু, অনুপাত-সমানুপাত এবং ঐকিক নিয়ম থেকে সবচেয়ে বেশি প্রশ্ন আসে। বীজগণিতের ক্ষেত্রে মান নির্ণয় (সূত্রের প্রয়োগ) এবং সমীকরণ থেকে প্রশ্ন আসে।"}},{"@type":"Question","name":"পরীক্ষার হলে দ্রুত গণিত সমাধানের কৌশল (Shortcut) কী?","acceptedAnswer":{"@type":"Answer","text":"পরীক্ষার হলে দ্রুত গণিত সমাধানের জন্য ঐকিক নিয়মের বদলে ম্যাজিক শর্টকাট সূত্র (যেমন- সুদের ক্ষেত্রে I=Pnr/100, বা শতকরার ক্ষেত্রে A+B+AB/100) ব্যবহার করতে হবে। এছাড়া বীজগণিতের ক্ষেত্রে সমীকরণ না বানিয়ে সরাসরি \"Option Substitution\" (অপশন টেস্ট) পদ্ধতি প্রয়োগ করতে হবে।"}},{"@type":"Question","name":"Time Trap (সময়ের ফাঁদ) কী এবং এটি কীভাবে এড়াব?","acceptedAnswer":{"@type":"Answer","text":"প্রশ্নকর্তারা ইচ্ছা করে গণিত অংশে ২-৩টি জটিল প্রশ্ন দেন, যা মেলাতে ৩-৪ মিনিট সময় লাগে। একে টাইম ট্র্যাপ বলে। কোনো অঙ্ক পড়ে যদি প্রথম ১০ সেকেন্ডে তার শর্টকাট মেথড মাথায় না আসে, তবে সাথে সাথে তা স্কিপ (Skip) করে পরের প্রশ্নে চলে যাওয়া উচিত।"}},{"@type":"Question","name":"জ্যামিতি থেকে কী ধরনের প্রশ্ন আসে?","acceptedAnswer":{"@type":"Answer","text":"জ্যামিতি থেকে সাধারণত উপপাদ্য প্রমাণ আসে না। বরং বৃত্ত, ত্রিভুজ ও আয়তক্ষেত্রের ক্ষেত্রফল ও পরিসীমার সরাসরি সূত্রভিত্তিক অঙ্ক এবং কোণের পরিমাপ (যেমন- পূরক কোণ, সম্পূরক কোণ) থেকে প্রশ্ন আসে।"}}]}]}

@@ -45,11 +45,21 @@
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     
-    <!-- Fonts (preload for performance) -->
+    <!-- Fonts (non-render-blocking load) -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Tiro+Bangla:ital@0;1&family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=JetBrains+Mono:wght@400;500;700&display=swap" as="style" />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tiro+Bangla:ital@0;1&family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=JetBrains+Mono:wght@400;500;700&display=swap" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+      media="print"
+      onload="this.media='all'"
+    />
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+      />
+    </noscript>
 
     <!-- Schema.org JSON-LD -->
     <script type="application/ld+json">
@@ -97,37 +107,55 @@
     }
     </script>
 
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-MJQ71SDNW3"></script>
+    <!-- Deferred GA4 & Meta Pixel (queues early events, loads scripts after load/idle) -->
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
       gtag('config', 'G-MJQ71SDNW3');
-    </script>
-    <!-- Meta Pixel Code -->
-    <script>
+
       !function(f,b,e,v,n,t,s)
       {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
       n.callMethod.apply(n,arguments):n.queue.push(arguments)};
       if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-      n.queue=[];t=b.createElement(e);t.async=!0;
-      t.src=v;s=b.getElementsByTagName(e)[0];
-      s.parentNode.insertBefore(t,s)}(window, document,'script',
-      'https://connect.facebook.net/en_US/fbevents.js');
+      n.queue=[];}(window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
       fbq('init', '3053307134875012');
       fbq('track', 'PageView');
+
+      (function() {
+        function loadTrackers() {
+          var g = document.createElement('script');
+          g.async = true;
+          g.src = 'https://www.googletagmanager.com/gtag/js?id=G-MJQ71SDNW3';
+          document.head.appendChild(g);
+
+          var f = document.createElement('script');
+          f.async = true;
+          f.src = 'https://connect.facebook.net/en_US/fbevents.js';
+          document.head.appendChild(f);
+        }
+        function scheduleTrackers() {
+          if ('requestIdleCallback' in window) {
+            requestIdleCallback(loadTrackers, { timeout: 3000 });
+          } else {
+            setTimeout(loadTrackers, 1200);
+          }
+        }
+        if (document.readyState === 'complete') {
+          scheduleTrackers();
+        } else {
+          window.addEventListener('load', scheduleTrackers, { once: true });
+        }
+      })();
     </script>
-    <!-- End Meta Pixel Code -->
 
     <!-- Google AdSense -->
     <meta name="google-adsense-account" content="ca-pub-2866629348676696">
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2866629348676696" crossorigin="anonymous"></script>
-    <script type="module" crossorigin src="/assets/index-_FKRiWXC.js"></script>
-    <link rel="modulepreload" crossorigin href="/assets/react-core--MmWmnNl.js">
-    <link rel="modulepreload" crossorigin href="/assets/animations-7rBTWXkX.js">
-    <link rel="modulepreload" crossorigin href="/assets/charts-DrXNzUIL.js">
-    <link rel="modulepreload" crossorigin href="/assets/ui-icons-rFxQgMqJ.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-CkHAXzo2.css">
+    <script type="module" crossorigin src="/assets/index-CfVx_7TC.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/react-core-V40oIvII.js">
+    <link rel="modulepreload" crossorigin href="/assets/ui-icons-BOZD59_I.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-BVZLyEqL.css">
   
     <script type="application/ld+json">
     {"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://www.prostutii.com/blog/primary-teacher-application-process-online/#article","headline":"প্রাথমিক শিক্ষক নিয়োগে অনলাইনে আবেদন করার নিয়ম ২০২৬","description":"প্রাথমিক শিক্ষক নিয়োগে অনলাইনে টেলিটকের মাধ্যমে আবেদন করার সম্পূর্ণ নিয়ম — ফরম পূরণ, ছবি-স্বাক্ষর সাইজ, ফি পরিশোধ ও ভুল এড়ানোর উপায়।","image":["https://www.prostutii.com/og-image.png"],"datePublished":"2026-07-20","dateModified":"2026-07-20","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.prostutii.com/blog/primary-teacher-application-process-online/"},"author":{"@type":"Person","name":"মুনতাসীর মাহ্দী","url":"https://www.facebook.com/muntasir.mahdi.404"},"publisher":{"@type":"Organization","name":"প্রস্তুতি (Prostuti)","url":"https://www.prostutii.com","logo":{"@type":"ImageObject","url":"https://www.prostutii.com/logo.png"}}},{"@type":"BreadcrumbList","@id":"https://www.prostutii.com/blog/primary-teacher-application-process-online/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"হোম","item":"https://www.prostutii.com"},{"@type":"ListItem","position":2,"name":"ব্লগ","item":"https://www.prostutii.com/blog"},{"@type":"ListItem","position":3,"name":"প্রাথমিক শিক্ষক নিয়োগে অনলাইনে আবেদন করার নিয়ম ২০২৬","item":"https://www.prostutii.com/blog/primary-teacher-application-process-online/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"প্রাথমিক শিক্ষক নিয়োগে কোথায় আবেদন করতে হয়?","acceptedAnswer":{"@type":"Answer","text":"টেলিটকের নির্ধারিত ওয়েবসাইট dpe.teletalk.com.bd-এ গিয়ে সম্পূর্ণ অনলাইনে আবেদন করতে হয়। আবেদন ফরমে ব্যক্তিগত তথ্য, শিক্ষাগত যোগ্যতা পূরণ করে ছবি ও স্বাক্ষর আপলোড করতে হয়।"}},{"@type":"Question","name":"আবেদন ফি কীভাবে পরিশোধ করব?","acceptedAnswer":{"@type":"Answer","text":"আবেদন সাবমিট করার পর প্রাপ্ত User ID ব্যবহার করে bKash, Nagad বা Rocket-এর মাধ্যমে SMS-ভিত্তিক পদ্ধতিতে আবেদন ফি পরিশোধ করা যায়। ফি সাধারণত ১১০–১৫০ টাকার মধ্যে থাকে।"}},{"@type":"Question","name":"ছবি ও স্বাক্ষরের সাইজ কত হতে হবে?","acceptedAnswer":{"@type":"Answer","text":"সাধারণত ছবি ৩০০×৩০০ পিক্সেল ও ১০০KB-এর মধ্যে, এবং স্বাক্ষর ৩০০×৮০ পিক্সেল সাইজে আপলোড করতে হয়। তবে প্রতিটি সার্কুলারে নির্দিষ্ট মাপ উল্লেখ থাকে, সেটি অনুসরণ করা উচিত।"}},{"@type":"Question","name":"আবেদনের পর Applicant Copy কেন সংরক্ষণ করব?","acceptedAnswer":{"@type":"Answer","text":"Applicant Copy-তে User ID, Password ও আবেদনের তথ্য থাকে, যা Admit Card ডাউনলোড ও ভবিষ্যতে যেকোনো সমস্যা সমাধানে প্রয়োজন হতে পারে। তাই এটি প্রিন্ট করে সংরক্ষণ করা জরুরি।"}},{"@type":"Question","name":"আবেদনের শেষ মুহূর্তে আবেদন করা কি ঝুঁকিপূর্ণ?","acceptedAnswer":{"@type":"Answer","text":"হ্যাঁ। সময়সীমার শেষ দিকে ওয়েবসাইটে চাপ বেশি থাকায় সার্ভার ধীরগতি বা সমস্যা হতে পারে। তাই আবেদন সময়সীমার প্রথম দিকেই সম্পন্ন করা নিরাপদ।"}}]}]}

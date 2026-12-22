@@ -45,11 +45,21 @@
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     
-    <!-- Fonts (preload for performance) -->
+    <!-- Fonts (non-render-blocking load) -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Tiro+Bangla:ital@0;1&family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=JetBrains+Mono:wght@400;500;700&display=swap" as="style" />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tiro+Bangla:ital@0;1&family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=JetBrains+Mono:wght@400;500;700&display=swap" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+      media="print"
+      onload="this.media='all'"
+    />
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+      />
+    </noscript>
 
     <!-- Schema.org JSON-LD -->
     <script type="application/ld+json">
@@ -97,37 +107,55 @@
     }
     </script>
 
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-MJQ71SDNW3"></script>
+    <!-- Deferred GA4 & Meta Pixel (queues early events, loads scripts after load/idle) -->
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
       gtag('config', 'G-MJQ71SDNW3');
-    </script>
-    <!-- Meta Pixel Code -->
-    <script>
+
       !function(f,b,e,v,n,t,s)
       {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
       n.callMethod.apply(n,arguments):n.queue.push(arguments)};
       if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-      n.queue=[];t=b.createElement(e);t.async=!0;
-      t.src=v;s=b.getElementsByTagName(e)[0];
-      s.parentNode.insertBefore(t,s)}(window, document,'script',
-      'https://connect.facebook.net/en_US/fbevents.js');
+      n.queue=[];}(window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
       fbq('init', '3053307134875012');
       fbq('track', 'PageView');
+
+      (function() {
+        function loadTrackers() {
+          var g = document.createElement('script');
+          g.async = true;
+          g.src = 'https://www.googletagmanager.com/gtag/js?id=G-MJQ71SDNW3';
+          document.head.appendChild(g);
+
+          var f = document.createElement('script');
+          f.async = true;
+          f.src = 'https://connect.facebook.net/en_US/fbevents.js';
+          document.head.appendChild(f);
+        }
+        function scheduleTrackers() {
+          if ('requestIdleCallback' in window) {
+            requestIdleCallback(loadTrackers, { timeout: 3000 });
+          } else {
+            setTimeout(loadTrackers, 1200);
+          }
+        }
+        if (document.readyState === 'complete') {
+          scheduleTrackers();
+        } else {
+          window.addEventListener('load', scheduleTrackers, { once: true });
+        }
+      })();
     </script>
-    <!-- End Meta Pixel Code -->
 
     <!-- Google AdSense -->
     <meta name="google-adsense-account" content="ca-pub-2866629348676696">
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2866629348676696" crossorigin="anonymous"></script>
-    <script type="module" crossorigin src="/assets/index-_FKRiWXC.js"></script>
-    <link rel="modulepreload" crossorigin href="/assets/react-core--MmWmnNl.js">
-    <link rel="modulepreload" crossorigin href="/assets/animations-7rBTWXkX.js">
-    <link rel="modulepreload" crossorigin href="/assets/charts-DrXNzUIL.js">
-    <link rel="modulepreload" crossorigin href="/assets/ui-icons-rFxQgMqJ.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-CkHAXzo2.css">
+    <script type="module" crossorigin src="/assets/index-CfVx_7TC.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/react-core-V40oIvII.js">
+    <link rel="modulepreload" crossorigin href="/assets/ui-icons-BOZD59_I.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-BVZLyEqL.css">
   
     <script type="application/ld+json">
     {"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://www.prostutii.com/blog/primary-teacher-salary-scale-grade/#article","headline":"প্রাথমিক শিক্ষক বেতন স্কেল ২০২৬: সহকারী ও প্রধান শিক্ষকের বেতন কত?","description":"সরকারি প্রাথমিক বিদ্যালয়ের সহকারী শিক্ষক (১৩তম গ্রেড) ও প্রধান শিক্ষকের (১০ম গ্রেড) মূল বেতন, বাড়িভাড়া, মোট মাসিক আয় ও নতুন পে-স্কেল আপডেট।","image":["https://www.prostutii.com/og-image.png"],"datePublished":"2026-07-20","dateModified":"2026-11-09","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.prostutii.com/blog/primary-teacher-salary-scale-grade/"},"author":{"@type":"Person","name":"মুনতাসীর মাহ্দী","url":"https://www.facebook.com/muntasir.mahdi.404"},"publisher":{"@type":"Organization","name":"প্রস্তুতি (Prostuti)","url":"https://www.prostutii.com","logo":{"@type":"ImageObject","url":"https://www.prostutii.com/logo.png"}}},{"@type":"BreadcrumbList","@id":"https://www.prostutii.com/blog/primary-teacher-salary-scale-grade/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"হোম","item":"https://www.prostutii.com"},{"@type":"ListItem","position":2,"name":"ব্লগ","item":"https://www.prostutii.com/blog"},{"@type":"ListItem","position":3,"name":"প্রাথমিক শিক্ষক বেতন স্কেল ২০২৬: সহকারী ও প্রধান শিক্ষকের বেতন কত?","item":"https://www.prostutii.com/blog/primary-teacher-salary-scale-grade/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"প্রাথমিক সহকারী শিক্ষকের বেতন ২০২৬ সালে কত?","acceptedAnswer":{"@type":"Answer","text":"সরকারি প্রাথমিক বিদ্যালয়ের সহকারী শিক্ষকরা ১৩তম জাতীয় বেতন গ্রেডে বেতন পান। মূল বেতন ১১,০০০–২৬,৫৯০ টাকা। বাড়িভাড়া ভাতা (মূল বেতনের ৩৫–৪৫%), চিকিৎসা ভাতা ১,৫০০ টাকা এবং বছরে দুটি উৎসব ভাতা মিলিয়ে নতুন যোগদানকারীর মোট মাসিক আয় আনুমানিক ১৭,০০০–১৮,০০০ টাকা।"}},{"@type":"Question","name":"প্রাথমিক প্রধান শিক্ষকের বেতন স্কেল কত?","acceptedAnswer":{"@type":"Answer","text":"অন্তর্বর্তী সরকারের সিদ্ধান্ত অনুযায়ী সকল প্রধান শিক্ষক ১০ম জাতীয় বেতন গ্রেডে বেতন পাবেন — মূল বেতন ১৬,০০০–৩৮,৬৪০ টাকা। অর্থ মন্ত্রণালয় থেকে এ বিষয়ে আনুষ্ঠানিক প্রজ্ঞাপন জারি হয়েছে।"}},{"@type":"Question","name":"প্রাথমিক শিক্ষকের নতুন পে-স্কেল কবে কার্যকর হবে?","acceptedAnswer":{"@type":"Answer","text":"নতুন পে-স্কেল (৯ম জাতীয় বেতন স্কেল) ১ জুলাই ২০২৬ থেকে প্রথম ধাপে কার্যকর হওয়ার পরিকল্পনা রয়েছে। বেতন কমিশন ২১ জানুয়ারি ২০২৬-এ চূড়ান্ত প্রতিবেদন জমা দিয়েছে। নতুন স্কেলে সর্বনিম্ন বেতন ১৮,০০০–২০,০০০ টাকা করার প্রস্তাব রয়েছে।"}},{"@type":"Question","name":"প্রাথমিক শিক্ষক হিসেবে পদোন্নতির সুযোগ কতটুকু?","acceptedAnswer":{"@type":"Answer","text":"প্রাথমিক শিক্ষক হিসেবে পদোন্নতির ক্রম হলো: সহকারী শিক্ষক (১৩তম গ্রেড) → প্রধান শিক্ষক (১০ম গ্রেড) → সহকারী উপজেলা শিক্ষা অফিসার (৯ম গ্রেড) → উপজেলা শিক্ষা অফিসার (৭ম গ্রেড) → জেলা প্রাথমিক শিক্ষা অফিসার (৬ষ্ঠ গ্রেড)। প্রতিটি ধাপে নির্ধারিত অভিজ্ঞতা ও বিভাগীয় পরীক্ষা প্রয়োজন।"}},{"@type":"Question","name":"প্রাথমিক শিক্ষক কত গ্রেড?","acceptedAnswer":{"@type":"Answer","text":"সরকারি প্রাথমিক বিদ্যালয়ের সহকারী শিক্ষকরা ১৩তম জাতীয় বেতন গ্রেডে এবং প্রধান শিক্ষকরা ১০ম গ্রেডে বেতন পান। পূর্বে সহকারী শিক্ষকরা ১৫তম গ্রেডে ছিলেন, পরে ১৩তম গ্রেডে উন্নীত করা হয়েছে।"}}]}]}

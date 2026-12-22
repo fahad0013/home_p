@@ -45,11 +45,21 @@
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     
-    <!-- Fonts (preload for performance) -->
+    <!-- Fonts (non-render-blocking load) -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Tiro+Bangla:ital@0;1&family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=JetBrains+Mono:wght@400;500;700&display=swap" as="style" />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tiro+Bangla:ital@0;1&family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=JetBrains+Mono:wght@400;500;700&display=swap" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+      media="print"
+      onload="this.media='all'"
+    />
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+      />
+    </noscript>
 
     <!-- Schema.org JSON-LD -->
     <script type="application/ld+json">
@@ -97,37 +107,55 @@
     }
     </script>
 
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-MJQ71SDNW3"></script>
+    <!-- Deferred GA4 & Meta Pixel (queues early events, loads scripts after load/idle) -->
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
       gtag('config', 'G-MJQ71SDNW3');
-    </script>
-    <!-- Meta Pixel Code -->
-    <script>
+
       !function(f,b,e,v,n,t,s)
       {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
       n.callMethod.apply(n,arguments):n.queue.push(arguments)};
       if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-      n.queue=[];t=b.createElement(e);t.async=!0;
-      t.src=v;s=b.getElementsByTagName(e)[0];
-      s.parentNode.insertBefore(t,s)}(window, document,'script',
-      'https://connect.facebook.net/en_US/fbevents.js');
+      n.queue=[];}(window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
       fbq('init', '3053307134875012');
       fbq('track', 'PageView');
+
+      (function() {
+        function loadTrackers() {
+          var g = document.createElement('script');
+          g.async = true;
+          g.src = 'https://www.googletagmanager.com/gtag/js?id=G-MJQ71SDNW3';
+          document.head.appendChild(g);
+
+          var f = document.createElement('script');
+          f.async = true;
+          f.src = 'https://connect.facebook.net/en_US/fbevents.js';
+          document.head.appendChild(f);
+        }
+        function scheduleTrackers() {
+          if ('requestIdleCallback' in window) {
+            requestIdleCallback(loadTrackers, { timeout: 3000 });
+          } else {
+            setTimeout(loadTrackers, 1200);
+          }
+        }
+        if (document.readyState === 'complete') {
+          scheduleTrackers();
+        } else {
+          window.addEventListener('load', scheduleTrackers, { once: true });
+        }
+      })();
     </script>
-    <!-- End Meta Pixel Code -->
 
     <!-- Google AdSense -->
     <meta name="google-adsense-account" content="ca-pub-2866629348676696">
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2866629348676696" crossorigin="anonymous"></script>
-    <script type="module" crossorigin src="/assets/index-_FKRiWXC.js"></script>
-    <link rel="modulepreload" crossorigin href="/assets/react-core--MmWmnNl.js">
-    <link rel="modulepreload" crossorigin href="/assets/animations-7rBTWXkX.js">
-    <link rel="modulepreload" crossorigin href="/assets/charts-DrXNzUIL.js">
-    <link rel="modulepreload" crossorigin href="/assets/ui-icons-rFxQgMqJ.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-CkHAXzo2.css">
+    <script type="module" crossorigin src="/assets/index-CfVx_7TC.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/react-core-V40oIvII.js">
+    <link rel="modulepreload" crossorigin href="/assets/ui-icons-BOZD59_I.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-BVZLyEqL.css">
   
     <script type="application/ld+json">
     {"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://www.prostutii.com/blog/international-current-affairs-gk-questions-answers-2026/#article","headline":"আন্তর্জাতিক সাম্প্রতিক সাধারণ জ্ঞান ২০২৬ — প্রধান যুদ্ধ, বৈশ্বিক চুক্তি, কূটনীতি ও বিশ্বরাজনীতি MCQ","description":"আন্তর্জাতিক সাধারণ জ্ঞান প্রশ্ন ও উত্তর ২০২৬। মধ্যপ্রাচ্য সংঘাত, রাশিয়া-ইউক্রেন যুদ্ধ, ন্যাটো, ব্রিকস সামিট এবং বৈশ্বিক কূটনীতির ১০০টি বাছাইকৃত MCQ গাইড।","image":["https://www.prostutii.com/og-image.png"],"datePublished":"2026-09-05","dateModified":"2026-09-05","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.prostutii.com/blog/international-current-affairs-gk-questions-answers-2026/"},"author":{"@type":"Person","name":"মুনতাসীর মাহ্দী","url":"https://www.facebook.com/muntasir.mahdi.404"},"publisher":{"@type":"Organization","name":"প্রস্তুতি (Prostuti)","url":"https://www.prostutii.com","logo":{"@type":"ImageObject","url":"https://www.prostutii.com/logo.png"}}},{"@type":"BreadcrumbList","@id":"https://www.prostutii.com/blog/international-current-affairs-gk-questions-answers-2026/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"হোম","item":"https://www.prostutii.com"},{"@type":"ListItem","position":2,"name":"ব্লগ","item":"https://www.prostutii.com/blog"},{"@type":"ListItem","position":3,"name":"আন্তর্জাতিক সাম্প্রতিক সাধারণ জ্ঞান ২০২৬ — প্রধান যুদ্ধ, বৈশ্বিক চুক্তি, কূটনীতি ও বিশ্বরাজনীতি MCQ","item":"https://www.prostutii.com/blog/international-current-affairs-gk-questions-answers-2026/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"ব্রিকস (BRICS) জোটে ২০২৪ সালে নতুন কোন কোন দেশ যুক্ত হয়েছে?","acceptedAnswer":{"@type":"Answer","text":"২০২৪ সালের ১ জানুয়ারি থেকে ব্রিকস (BRICS) জোটে আনুষ্ঠানিকভাবে নতুন ৪টি দেশ যুক্ত হয়েছে। এগুলো হলো: মিশর, ইথিওপিয়া, ইরান এবং সংযুক্ত আরব আমিরাত (UAE)।"}},{"@type":"Question","name":"যুক্তরাষ্ট্রের ৪৭তম প্রেসিডেন্ট কে এবং তিনি কবে শপথ নেন?","acceptedAnswer":{"@type":"Answer","text":"যুক্তরাষ্ট্রের ৪৭তম প্রেসিডেন্ট হিসেবে নির্বাচিত হয়েছেন ডোনাল্ড ট্রাম্প (রিপাবলিকান পার্টি)। তিনি ২০২৫ সালের ২০ জানুয়ারি আনুষ্ঠানিকভাবে শপথ গ্রহণ করেন। তাঁর ভাইস প্রেসিডেন্ট হলেন জে ডি ভ্যান্স।"}},{"@type":"Question","name":"ন্যাটো (NATO) এর বর্তমান সদস্য সংখ্যা কত এবং সর্বশেষ কোন দেশ যুক্ত হয়েছে?","acceptedAnswer":{"@type":"Answer","text":"ন্যাটো (NATO) সামরিক জোটের বর্তমান সদস্য সংখ্যা ৩২টি। ইউরোপের নিরাপত্তা পরিস্থিতি পরিবর্তিত হওয়ায় সর্বশেষ দেশ হিসেবে ২০২৪ সালের মার্চ মাসে সুইডেন ন্যাটোতে যোগদান করে।"}},{"@type":"Question","name":"গাজা-ইসরায়েল সংঘাতের জেরে আন্তর্জাতিক বিচার আদালতে (ICJ) কে মামলা দায়ের করে?","acceptedAnswer":{"@type":"Answer","text":"গাজায় ফিলিস্তিনিদের ওপর সামরিক অভিযানের জেরে ইসরায়েলের বিরুদ্ধে আন্তর্জাতিক বিচার আদালতে (ICJ) \"গণহত্যা\"র (Genocide) অভিযোগে মামলা দায়ের করে দক্ষিণ আফ্রিকা।"}},{"@type":"Question","name":"কপ৩০ (COP30) জলবায়ু সম্মেলন ২০২৫ সালে কোথায় অনুষ্ঠিত হবে?","acceptedAnswer":{"@type":"Answer","text":"জাতিসংঘের জলবায়ু পরিবর্তন বিষয়ক শীর্ষ সম্মেলন কপ৩০ (COP30) ২০২৫ সালে ব্রাজিলের বেলেম (Belém) শহরে অনুষ্ঠিত হবে, যা আমাজন রেইনফরেস্টের কাছাকাছি অবস্থিত।"}}]}]}

@@ -45,11 +45,21 @@
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     
-    <!-- Fonts (preload for performance) -->
+    <!-- Fonts (non-render-blocking load) -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Tiro+Bangla:ital@0;1&family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=JetBrains+Mono:wght@400;500;700&display=swap" as="style" />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tiro+Bangla:ital@0;1&family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=JetBrains+Mono:wght@400;500;700&display=swap" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+      media="print"
+      onload="this.media='all'"
+    />
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+      />
+    </noscript>
 
     <!-- Schema.org JSON-LD -->
     <script type="application/ld+json">
@@ -97,37 +107,55 @@
     }
     </script>
 
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-MJQ71SDNW3"></script>
+    <!-- Deferred GA4 & Meta Pixel (queues early events, loads scripts after load/idle) -->
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
       gtag('config', 'G-MJQ71SDNW3');
-    </script>
-    <!-- Meta Pixel Code -->
-    <script>
+
       !function(f,b,e,v,n,t,s)
       {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
       n.callMethod.apply(n,arguments):n.queue.push(arguments)};
       if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-      n.queue=[];t=b.createElement(e);t.async=!0;
-      t.src=v;s=b.getElementsByTagName(e)[0];
-      s.parentNode.insertBefore(t,s)}(window, document,'script',
-      'https://connect.facebook.net/en_US/fbevents.js');
+      n.queue=[];}(window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
       fbq('init', '3053307134875012');
       fbq('track', 'PageView');
+
+      (function() {
+        function loadTrackers() {
+          var g = document.createElement('script');
+          g.async = true;
+          g.src = 'https://www.googletagmanager.com/gtag/js?id=G-MJQ71SDNW3';
+          document.head.appendChild(g);
+
+          var f = document.createElement('script');
+          f.async = true;
+          f.src = 'https://connect.facebook.net/en_US/fbevents.js';
+          document.head.appendChild(f);
+        }
+        function scheduleTrackers() {
+          if ('requestIdleCallback' in window) {
+            requestIdleCallback(loadTrackers, { timeout: 3000 });
+          } else {
+            setTimeout(loadTrackers, 1200);
+          }
+        }
+        if (document.readyState === 'complete') {
+          scheduleTrackers();
+        } else {
+          window.addEventListener('load', scheduleTrackers, { once: true });
+        }
+      })();
     </script>
-    <!-- End Meta Pixel Code -->
 
     <!-- Google AdSense -->
     <meta name="google-adsense-account" content="ca-pub-2866629348676696">
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2866629348676696" crossorigin="anonymous"></script>
-    <script type="module" crossorigin src="/assets/index-_FKRiWXC.js"></script>
-    <link rel="modulepreload" crossorigin href="/assets/react-core--MmWmnNl.js">
-    <link rel="modulepreload" crossorigin href="/assets/animations-7rBTWXkX.js">
-    <link rel="modulepreload" crossorigin href="/assets/charts-DrXNzUIL.js">
-    <link rel="modulepreload" crossorigin href="/assets/ui-icons-rFxQgMqJ.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-CkHAXzo2.css">
+    <script type="module" crossorigin src="/assets/index-CfVx_7TC.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/react-core-V40oIvII.js">
+    <link rel="modulepreload" crossorigin href="/assets/ui-icons-BOZD59_I.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-BVZLyEqL.css">
   
     <script type="application/ld+json">
     {"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://www.prostutii.com/blog/voice-change-rules-examples-bangla/#article","headline":"Voice Change এর নিয়ম ও ১০০+ কমন উদাহরণ | Active to Passive","description":"Active থেকে Passive Voice পরিবর্তনের সহজ রুলস, ব্যতিক্রমী উদাহরণ (Exception Rules) ও টেন্সভিত্তিক শর্টকাট। বিসিএস ও সরকারি চাকরির বিগত সালের প্রশ্ন।","image":["https://www.prostutii.com/og-image.png"],"datePublished":"2026-07-26","dateModified":"2026-07-26","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.prostutii.com/blog/voice-change-rules-examples-bangla/"},"author":{"@type":"Person","name":"মুনতাসীর মাহ্দী","url":"https://www.facebook.com/muntasir.mahdi.404"},"publisher":{"@type":"Organization","name":"প্রস্তুতি (Prostuti)","url":"https://www.prostutii.com","logo":{"@type":"ImageObject","url":"https://www.prostutii.com/logo.png"}}},{"@type":"BreadcrumbList","@id":"https://www.prostutii.com/blog/voice-change-rules-examples-bangla/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"হোম","item":"https://www.prostutii.com"},{"@type":"ListItem","position":2,"name":"ব্লগ","item":"https://www.prostutii.com/blog"},{"@type":"ListItem","position":3,"name":"Voice Change এর নিয়ম ও ১০০+ কমন উদাহরণ | Active to Passive","item":"https://www.prostutii.com/blog/voice-change-rules-examples-bangla/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Active এবং Passive Voice এর মধ্যে মূল পার্থক্য কী?","acceptedAnswer":{"@type":"Answer","text":"Active Voice-এ বাক্যের Subject নিজে কাজ সম্পন্ন করে (যেমন: I eat rice)। আর Passive Voice-এ Subject নিজে কাজ করে না, বরং Object-কে ফোকাস করা হয় এবং কাজটি Subject-এর দ্বারা সম্পন্ন হয়েছে বোঝায় (যেমন: Rice is eaten by me)।"}},{"@type":"Question","name":"Voice Change করার বেসিক ৫টি ধাপ কী কী?","acceptedAnswer":{"@type":"Answer","text":"১. Object কে Subject করা, ২. Tense অনুযায়ী Be verb বসানো, ৩. মূল Verb এর V3 (Past participle) করা, ৪. Preposition (by) বসানো, ৫. Subject কে Object করা।"}},{"@type":"Question","name":"Imperative Sentence (আদেশ/নিষেধ) এর Voice Change কীভাবে করে?","acceptedAnswer":{"@type":"Answer","text":"Imperative sentence-কে Passive করার শর্টকাট রুল হলো: Let + Object + be + V3. বাক্যটি Negative হলে Let not বসবে। যেমন: \"Do the work\" হবে \"Let the work be done\"."}},{"@type":"Question","name":"\"Who\" দিয়ে প্রশ্নবোধক বাক্য শুরু হলে Passive এ কী বসে?","acceptedAnswer":{"@type":"Answer","text":"Active Voice এ \"Who\" থাকলে Passive Voice এর শুরুতে \"By whom\" বসাতে হয়। যেমন: Who broke the glass? -> By whom was the glass broken?"}},{"@type":"Question","name":"সব Passive Voice এ কি \"by\" বসে?","acceptedAnswer":{"@type":"Answer","text":"না, সব ক্ষেত্রে by বসে না। কিছু নির্দিষ্ট Verb-এর পর appropriate preposition বসে। যেমন: Know থাকলে to (known to), Satisfy থাকলে with (satisfied with), Shock থাকলে at (shocked at) বসে।"}},{"@type":"Question","name":"Quasi-Passive Voice কী?","acceptedAnswer":{"@type":"Answer","text":"যেসব বাক্য দেখতে Active-এর মতো কিন্তু অর্থে Passive-এর মতো, তাদের Quasi-Passive বলে। যেমন: \"Honey tastes sweet.\" এর প্যাসিভ হবে \"Honey is sweet when it is tasted.\"."}},{"@type":"Question","name":"প্রস্তুতি (Prostuti) অ্যাপে Voice Change এর প্র্যাকটিস কীভাবে করব?","acceptedAnswer":{"@type":"Answer","text":"প্রস্তুতি অ্যাপের \"Subject Practice\" সেকশনে গিয়ে English Grammar থেকে Voice Change টপিক বেছে নিন। সেখানে Tense-ভিত্তিক, Imperative এবং ব্যতিক্রমী নিয়মের আলাদা আলাদা MCQ মক টেস্ট দিতে পারবেন।"}}]}]}

@@ -45,11 +45,21 @@
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     
-    <!-- Fonts (preload for performance) -->
+    <!-- Fonts (non-render-blocking load) -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Tiro+Bangla:ital@0;1&family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=JetBrains+Mono:wght@400;500;700&display=swap" as="style" />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tiro+Bangla:ital@0;1&family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=JetBrains+Mono:wght@400;500;700&display=swap" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+      media="print"
+      onload="this.media='all'"
+    />
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+      />
+    </noscript>
 
     <!-- Schema.org JSON-LD -->
     <script type="application/ld+json">
@@ -97,37 +107,55 @@
     }
     </script>
 
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-MJQ71SDNW3"></script>
+    <!-- Deferred GA4 & Meta Pixel (queues early events, loads scripts after load/idle) -->
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
       gtag('config', 'G-MJQ71SDNW3');
-    </script>
-    <!-- Meta Pixel Code -->
-    <script>
+
       !function(f,b,e,v,n,t,s)
       {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
       n.callMethod.apply(n,arguments):n.queue.push(arguments)};
       if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-      n.queue=[];t=b.createElement(e);t.async=!0;
-      t.src=v;s=b.getElementsByTagName(e)[0];
-      s.parentNode.insertBefore(t,s)}(window, document,'script',
-      'https://connect.facebook.net/en_US/fbevents.js');
+      n.queue=[];}(window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
       fbq('init', '3053307134875012');
       fbq('track', 'PageView');
+
+      (function() {
+        function loadTrackers() {
+          var g = document.createElement('script');
+          g.async = true;
+          g.src = 'https://www.googletagmanager.com/gtag/js?id=G-MJQ71SDNW3';
+          document.head.appendChild(g);
+
+          var f = document.createElement('script');
+          f.async = true;
+          f.src = 'https://connect.facebook.net/en_US/fbevents.js';
+          document.head.appendChild(f);
+        }
+        function scheduleTrackers() {
+          if ('requestIdleCallback' in window) {
+            requestIdleCallback(loadTrackers, { timeout: 3000 });
+          } else {
+            setTimeout(loadTrackers, 1200);
+          }
+        }
+        if (document.readyState === 'complete') {
+          scheduleTrackers();
+        } else {
+          window.addEventListener('load', scheduleTrackers, { once: true });
+        }
+      })();
     </script>
-    <!-- End Meta Pixel Code -->
 
     <!-- Google AdSense -->
     <meta name="google-adsense-account" content="ca-pub-2866629348676696">
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2866629348676696" crossorigin="anonymous"></script>
-    <script type="module" crossorigin src="/assets/index-_FKRiWXC.js"></script>
-    <link rel="modulepreload" crossorigin href="/assets/react-core--MmWmnNl.js">
-    <link rel="modulepreload" crossorigin href="/assets/animations-7rBTWXkX.js">
-    <link rel="modulepreload" crossorigin href="/assets/charts-DrXNzUIL.js">
-    <link rel="modulepreload" crossorigin href="/assets/ui-icons-rFxQgMqJ.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-CkHAXzo2.css">
+    <script type="module" crossorigin src="/assets/index-CfVx_7TC.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/react-core-V40oIvII.js">
+    <link rel="modulepreload" crossorigin href="/assets/ui-icons-BOZD59_I.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-BVZLyEqL.css">
   
     <script type="application/ld+json">
     {"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://www.prostutii.com/blog/combined-bank-mcq-previous-questions/#article","headline":"সমন্বিত ব্যাংক বিগত সালের প্রশ্ন সমাধান ও সিলেবাস প্যাটার্ন ২০২৬","description":"সমন্বিত ব্যাংক নিয়োগ পরীক্ষার বিগত বছরগুলোর প্রশ্ন বিশ্লেষণ। বাংলা, ইংরেজি, গণিত ও সাধারণ জ্ঞান — এই চার বিষয় থেকে ১০০ নম্বরের প্রশ্ন প্যাটার্ন ও শর্টকাট সমাধান।","image":["https://www.prostutii.com/og-image.png"],"datePublished":"2026-07-25","dateModified":"2026-07-25","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.prostutii.com/blog/combined-bank-mcq-previous-questions/"},"author":{"@type":"Person","name":"মুনতাসীর মাহ্দী","url":"https://www.facebook.com/muntasir.mahdi.404"},"publisher":{"@type":"Organization","name":"প্রস্তুতি (Prostuti)","url":"https://www.prostutii.com","logo":{"@type":"ImageObject","url":"https://www.prostutii.com/logo.png"}}},{"@type":"BreadcrumbList","@id":"https://www.prostutii.com/blog/combined-bank-mcq-previous-questions/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"হোম","item":"https://www.prostutii.com"},{"@type":"ListItem","position":2,"name":"ব্লগ","item":"https://www.prostutii.com/blog"},{"@type":"ListItem","position":3,"name":"সমন্বিত ব্যাংক বিগত সালের প্রশ্ন সমাধান ও সিলেবাস প্যাটার্ন ২০২৬","item":"https://www.prostutii.com/blog/combined-bank-mcq-previous-questions/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"সমন্বিত ব্যাংক প্রিলিতে কোন বিষয় থেকে সবচেয়ে বেশি প্রশ্ন আসে?","acceptedAnswer":{"@type":"Answer","text":"বাংলা, ইংরেজি, গণিত ও সাধারণ জ্ঞান — এই চার বিষয় থেকে ১০০ নম্বরের প্রায় ৮০ নম্বরই আসে। কম্পিউটার ও ব্যাংকিং জ্ঞান থেকে বাকি ২০ নম্বর থাকে।"}},{"@type":"Question","name":"বিগত প্রশ্ন বিশ্লেষণ করে প্রস্তুতি নেওয়া কতটা কার্যকর?","acceptedAnswer":{"@type":"Answer","text":"অত্যন্ত কার্যকর, কারণ অনেক টপিকের প্রশ্নের কাঠামো বছরের পর বছর প্রায় অপরিবর্তিত থাকে। প্যাটার্ন চিনলে নতুন প্রশ্নেও দ্রুত সমাধানের পথ বের করা যায়, যা সীমিত সময়ে অত্যন্ত গুরুত্বপূর্ণ।"}},{"@type":"Question","name":"কত বছরের বিগত প্রশ্ন সমাধান করা উচিত?","acceptedAnswer":{"@type":"Answer","text":"সাধারণত বিগত ৫–৭ বছরের প্রশ্ন সমাধান করা উচিত। এতে বিষয়ভিত্তিক প্যাটার্ন স্পষ্টভাবে বোঝা যায় এবং পুনরাবৃত্ত টপিক চিহ্নিত করা সহজ হয়।"}},{"@type":"Question","name":"গণিতে কোন ধরনের প্রশ্ন বারবার আসে?","acceptedAnswer":{"@type":"Answer","text":"শতকরা-লাভক্ষতি, সুদকষা ও ঐকিক নিয়মের প্রশ্ন প্রতি পরীক্ষায় কোনো না কোনো রূপে ফিরে আসে। এই টপিকগুলোর মূল সূত্র ও উল্টো-হিসাব পদ্ধতি ভালোভাবে বুঝে রাখা উচিত।"}},{"@type":"Question","name":"ইংরেজিতে Right Form of Verb কীভাবে দ্রুত সমাধান করব?","acceptedAnswer":{"@type":"Answer","text":"বাক্যে সময়ের ইঙ্গিতবাহী শব্দ (always, every day, yesterday, since) খুঁজে বের করে সেই অনুযায়ী সঠিক Tense প্রয়োগ করলে দ্রুত ও সঠিকভাবে সমাধান করা যায়।"}},{"@type":"Question","name":"সময় মেপে অনুশীলন করা কেন জরুরি?","acceptedAnswer":{"@type":"Answer","text":"প্রকৃত পরীক্ষায় ১০০ প্রশ্নের জন্য মাত্র ১ ঘণ্টা সময় থাকে, অর্থাৎ প্রশ্নপ্রতি গড়ে ৩৬ সেকেন্ড। সময় না মেপে অনুশীলন করলে পরীক্ষার আসল চাপ অনুভব করা যায় 처리 না, তাই অনুশীলনেও সময় মাপা জরুরি।"}},{"@type":"Question","name":"একই ভুল বারবার হলে কী করব?","acceptedAnswer":{"@type":"Answer","text":"ভুল প্রশ্নগুলো আলাদাভাবে নোট করে সেই নির্দিষ্ট উপ-টপিকের মূল ধারণা পুনরায় পড়া উচিত। শুধু উত্তর মুখস্থ না করে পদ্ধতি বোঝা এই সমস্যা সমাধানের মূল চাবিকাঠি।"}},{"@type":"Question","name":"বিগত প্রশ্নের প্যাটার্নের বাইরে নতুন প্রশ্ন এলে কী করব?","acceptedAnswer":{"@type":"Answer","text":"প্যাটার্ন প্রায়ই ফিরে এলেও মাঝে মাঝে নতুন ধরনের প্রশ্ন আসে, তাই শুধু পুরনো প্যাটার্নের উপর নির্ভর না করে প্রতিটি বিষয়ের মূল ধারণা স্পষ্টভাবে বোঝা এবং নিয়মিত পূর্ণাঙ্গ মডেল টেস্ট দেওয়া উচিত।"}}]}]}

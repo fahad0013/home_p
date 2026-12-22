@@ -45,11 +45,21 @@
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     
-    <!-- Fonts (preload for performance) -->
+    <!-- Fonts (non-render-blocking load) -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Tiro+Bangla:ital@0;1&family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=JetBrains+Mono:wght@400;500;700&display=swap" as="style" />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tiro+Bangla:ital@0;1&family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=JetBrains+Mono:wght@400;500;700&display=swap" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+      media="print"
+      onload="this.media='all'"
+    />
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+      />
+    </noscript>
 
     <!-- Schema.org JSON-LD -->
     <script type="application/ld+json">
@@ -97,37 +107,55 @@
     }
     </script>
 
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-MJQ71SDNW3"></script>
+    <!-- Deferred GA4 & Meta Pixel (queues early events, loads scripts after load/idle) -->
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
       gtag('config', 'G-MJQ71SDNW3');
-    </script>
-    <!-- Meta Pixel Code -->
-    <script>
+
       !function(f,b,e,v,n,t,s)
       {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
       n.callMethod.apply(n,arguments):n.queue.push(arguments)};
       if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-      n.queue=[];t=b.createElement(e);t.async=!0;
-      t.src=v;s=b.getElementsByTagName(e)[0];
-      s.parentNode.insertBefore(t,s)}(window, document,'script',
-      'https://connect.facebook.net/en_US/fbevents.js');
+      n.queue=[];}(window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
       fbq('init', '3053307134875012');
       fbq('track', 'PageView');
+
+      (function() {
+        function loadTrackers() {
+          var g = document.createElement('script');
+          g.async = true;
+          g.src = 'https://www.googletagmanager.com/gtag/js?id=G-MJQ71SDNW3';
+          document.head.appendChild(g);
+
+          var f = document.createElement('script');
+          f.async = true;
+          f.src = 'https://connect.facebook.net/en_US/fbevents.js';
+          document.head.appendChild(f);
+        }
+        function scheduleTrackers() {
+          if ('requestIdleCallback' in window) {
+            requestIdleCallback(loadTrackers, { timeout: 3000 });
+          } else {
+            setTimeout(loadTrackers, 1200);
+          }
+        }
+        if (document.readyState === 'complete') {
+          scheduleTrackers();
+        } else {
+          window.addEventListener('load', scheduleTrackers, { once: true });
+        }
+      })();
     </script>
-    <!-- End Meta Pixel Code -->
 
     <!-- Google AdSense -->
     <meta name="google-adsense-account" content="ca-pub-2866629348676696">
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2866629348676696" crossorigin="anonymous"></script>
-    <script type="module" crossorigin src="/assets/index-_FKRiWXC.js"></script>
-    <link rel="modulepreload" crossorigin href="/assets/react-core--MmWmnNl.js">
-    <link rel="modulepreload" crossorigin href="/assets/animations-7rBTWXkX.js">
-    <link rel="modulepreload" crossorigin href="/assets/charts-DrXNzUIL.js">
-    <link rel="modulepreload" crossorigin href="/assets/ui-icons-rFxQgMqJ.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-CkHAXzo2.css">
+    <script type="module" crossorigin src="/assets/index-CfVx_7TC.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/react-core-V40oIvII.js">
+    <link rel="modulepreload" crossorigin href="/assets/ui-icons-BOZD59_I.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-BVZLyEqL.css">
   
     <script type="application/ld+json">
     {"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://www.prostutii.com/blog/right-form-verb-rules-examples/#article","headline":"Right Form of Verbs নিয়ম ও উদাহরণ | চাকরির শর্টকাট | BCS","description":"সরকারি চাকরির প্রস্তুতির জন্য Right Form of Verbs এর সবচেয়ে গুরুত্বপূর্ণ ১৫টি শর্টকাট রুলস। Conditionals, Gerund এবং বিগত সালের Top কমন MCQ সমাধান।","image":["https://www.prostutii.com/og-image.png"],"datePublished":"2026-07-26","dateModified":"2026-07-26","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.prostutii.com/blog/right-form-verb-rules-examples/"},"author":{"@type":"Person","name":"মুনতাসীর মাহ্দী","url":"https://www.facebook.com/muntasir.mahdi.404"},"publisher":{"@type":"Organization","name":"প্রস্তুতি (Prostuti)","url":"https://www.prostutii.com","logo":{"@type":"ImageObject","url":"https://www.prostutii.com/logo.png"}}},{"@type":"BreadcrumbList","@id":"https://www.prostutii.com/blog/right-form-verb-rules-examples/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"হোম","item":"https://www.prostutii.com"},{"@type":"ListItem","position":2,"name":"ব্লগ","item":"https://www.prostutii.com/blog"},{"@type":"ListItem","position":3,"name":"Right Form of Verbs নিয়ম ও উদাহরণ | চাকরির শর্টকাট | BCS","item":"https://www.prostutii.com/blog/right-form-verb-rules-examples/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Right Form of Verbs কী এবং এর নিয়মগুলো কী কী?","acceptedAnswer":{"@type":"Answer","text":"বাক্যের Subject (Person ও Number), Tense এবং Sentence-এর ধরন অনুযায়ী Verb-এর সঠিক রূপ (V1, V2, V3, বা Verb+ing) বসানোর নিয়মগুলোকেই Right Form of Verbs বলে।"}},{"@type":"Question","name":"\"With a view to\" এবং \"Look forward to\" এর নিয়ম কী?","acceptedAnswer":{"@type":"Answer","text":"সাধারণত To এর পর Verb এর মূল ফর্ম (V1) বসে। কিন্তু \"With a view to\" (উদ্দেশ্যে), \"Look forward to\" (প্রত্যাশা করা), \"Addicted to\" ইত্যাদির পর সর্বদা Verb এর সাথে ing যুক্ত হয়। (যেমন: I look forward to hearing from you)."}},{"@type":"Question","name":"Conditionals বা শর্তমূলক বাক্যের নিয়মগুলো কী?","acceptedAnswer":{"@type":"Answer","text":"Conditionals ৩ প্রকার: ১. If + Present + Future (will+V1), ২. If + Past + would/could+V1, এবং ৩. If + Past Perfect (had+V3) + would have+V3."}},{"@type":"Question","name":"\"As if\" এবং \"As though\" এর পর কোন Tense বসে?","acceptedAnswer":{"@type":"Answer","text":"As if/As though এর আগের অংশ Present Tense হলে, পরের অংশ Past Indefinite (V2) হয়। আর আগের অংশ Past Tense হলে, পরের অংশ Past Perfect (had+V3) হয়। Be verb এর ক্ষেত্রে সর্বদা \"were\" বসে।"}},{"@type":"Question","name":"\"Lest\" যুক্ত বাক্যের নিয়ম কী?","acceptedAnswer":{"@type":"Answer","text":"কোনো বাক্যের মাঝে Lest (যাতে না) থাকলে, এর পরবর্তী Clause-এর Subject-এর পর সর্বদা Should বা Might বসে এবং এরপর Verb এর Base form (V1) হয়। (যেমন: Run fast lest you should miss the train)."}},{"@type":"Question","name":"Would you mind এবং Cannot help এর পর কী বসে?","acceptedAnswer":{"@type":"Answer","text":"Mind, would you mind, cannot help, could not help—এই শব্দগুচ্ছগুলোর পর সর্বদা Verb এর সাথে ing যুক্ত হয়। (যেমন: Would you mind having a cup of tea?)."}},{"@type":"Question","name":"প্রস্তুতি (Prostuti) অ্যাপে Right Form of Verbs কীভাবে প্র্যাকটিস করব?","acceptedAnswer":{"@type":"Answer","text":"প্রস্তুতি অ্যাপের \"Subject Practice\" সেকশনে গিয়ে English Grammar থেকে \"Right Form of Verbs / Tense\" টপিক বেছে নিন। সেখানে আপনি বিগত সালের পিএসসি এবং ব্যাংক জবের প্রচুর MCQ সলভ করতে পারবেন।"}}]}]}

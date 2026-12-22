@@ -45,11 +45,21 @@
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     
-    <!-- Fonts (preload for performance) -->
+    <!-- Fonts (non-render-blocking load) -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Tiro+Bangla:ital@0;1&family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=JetBrains+Mono:wght@400;500;700&display=swap" as="style" />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tiro+Bangla:ital@0;1&family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=JetBrains+Mono:wght@400;500;700&display=swap" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+      media="print"
+      onload="this.media='all'"
+    />
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+      />
+    </noscript>
 
     <!-- Schema.org JSON-LD -->
     <script type="application/ld+json">
@@ -97,37 +107,55 @@
     }
     </script>
 
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-MJQ71SDNW3"></script>
+    <!-- Deferred GA4 & Meta Pixel (queues early events, loads scripts after load/idle) -->
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
       gtag('config', 'G-MJQ71SDNW3');
-    </script>
-    <!-- Meta Pixel Code -->
-    <script>
+
       !function(f,b,e,v,n,t,s)
       {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
       n.callMethod.apply(n,arguments):n.queue.push(arguments)};
       if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-      n.queue=[];t=b.createElement(e);t.async=!0;
-      t.src=v;s=b.getElementsByTagName(e)[0];
-      s.parentNode.insertBefore(t,s)}(window, document,'script',
-      'https://connect.facebook.net/en_US/fbevents.js');
+      n.queue=[];}(window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
       fbq('init', '3053307134875012');
       fbq('track', 'PageView');
+
+      (function() {
+        function loadTrackers() {
+          var g = document.createElement('script');
+          g.async = true;
+          g.src = 'https://www.googletagmanager.com/gtag/js?id=G-MJQ71SDNW3';
+          document.head.appendChild(g);
+
+          var f = document.createElement('script');
+          f.async = true;
+          f.src = 'https://connect.facebook.net/en_US/fbevents.js';
+          document.head.appendChild(f);
+        }
+        function scheduleTrackers() {
+          if ('requestIdleCallback' in window) {
+            requestIdleCallback(loadTrackers, { timeout: 3000 });
+          } else {
+            setTimeout(loadTrackers, 1200);
+          }
+        }
+        if (document.readyState === 'complete') {
+          scheduleTrackers();
+        } else {
+          window.addEventListener('load', scheduleTrackers, { once: true });
+        }
+      })();
     </script>
-    <!-- End Meta Pixel Code -->
 
     <!-- Google AdSense -->
     <meta name="google-adsense-account" content="ca-pub-2866629348676696">
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2866629348676696" crossorigin="anonymous"></script>
-    <script type="module" crossorigin src="/assets/index-_FKRiWXC.js"></script>
-    <link rel="modulepreload" crossorigin href="/assets/react-core--MmWmnNl.js">
-    <link rel="modulepreload" crossorigin href="/assets/animations-7rBTWXkX.js">
-    <link rel="modulepreload" crossorigin href="/assets/charts-DrXNzUIL.js">
-    <link rel="modulepreload" crossorigin href="/assets/ui-icons-rFxQgMqJ.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-CkHAXzo2.css">
+    <script type="module" crossorigin src="/assets/index-CfVx_7TC.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/react-core-V40oIvII.js">
+    <link rel="modulepreload" crossorigin href="/assets/ui-icons-BOZD59_I.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-BVZLyEqL.css">
   
     <script type="application/ld+json">
     {"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://www.prostutii.com/blog/sentence-correction-rules-bangla/#article","headline":"Sentence Correction নিয়ম ও শর্টকাট | বিসিএস ও ব্যাংক জব","description":"বিসিএস, ব্যাংক ও প্রাইমারি পরীক্ষায় Sentence Correction-এ ফুল মার্কস পাওয়ার জন্য Subject-Verb Agreement, Pronoun ও Redundancy-এর ম্যাজিক রুলস।","image":["https://www.prostutii.com/og-image.png"],"datePublished":"2026-07-26","dateModified":"2026-07-26","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.prostutii.com/blog/sentence-correction-rules-bangla/"},"author":{"@type":"Person","name":"মুনতাসীর মাহ্দী","url":"https://www.facebook.com/muntasir.mahdi.404"},"publisher":{"@type":"Organization","name":"প্রস্তুতি (Prostuti)","url":"https://www.prostutii.com","logo":{"@type":"ImageObject","url":"https://www.prostutii.com/logo.png"}}},{"@type":"BreadcrumbList","@id":"https://www.prostutii.com/blog/sentence-correction-rules-bangla/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"হোম","item":"https://www.prostutii.com"},{"@type":"ListItem","position":2,"name":"ব্লগ","item":"https://www.prostutii.com/blog"},{"@type":"ListItem","position":3,"name":"Sentence Correction নিয়ম ও শর্টকাট | বিসিএস ও ব্যাংক জব","item":"https://www.prostutii.com/blog/sentence-correction-rules-bangla/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Sentence Correction-এ ভালো করার উপায় কী?","acceptedAnswer":{"@type":"Answer","text":"Sentence Correction-এ ভালো করার প্রধান শর্ত হলো Subject-Verb Agreement, Pronoun Order (২৩১ ও ১২৩ রুল), Redundancy (বাহুল্য দোষ), এবং Parallelism-এর নিয়মগুলো ভালোভাবে আয়ত্ত করা।"}},{"@type":"Question","name":"\"One of the\" এর নিয়মটি কী?","acceptedAnswer":{"@type":"Answer","text":"\"One of the\" এর পর সর্বদা Plural Noun বসে, কিন্তু Verb সর্বদা Singular হয়। যেমন: One of the boys (Plural Noun) is (Singular Verb) absent."}},{"@type":"Question","name":"Pronoun-এর 231 এবং 123 রুল কী?","acceptedAnswer":{"@type":"Answer","text":"সাধারণ বাক্যে একাধিক Pronoun থাকলে 231 (Second, Third, First person) রুল মেনে বসে (যেমন: You, he and I)। কিন্তু অপরাধ বা দোষ স্বীকারের ক্ষেত্রে 123 (First, Second, Third person) রুল বসে (যেমন: I, you and he are guilty)।"}},{"@type":"Question","name":"Redundancy error কাকে বলে?","acceptedAnswer":{"@type":"Answer","text":"একই অর্থ প্রকাশ করে এমন দুটি শব্দ বাক্যে পাশাপাশি ব্যবহার করাকে Redundancy বা বাহুল্য দোষ বলে। যেমন: \"Return back\" (এখানে Return মানেই ফিরে আসা, তাই back শব্দটি বাহুল্য)।"}},{"@type":"Question","name":"\"As well as\" দিয়ে বাক্য যুক্ত থাকলে কোন Subject অনুযায়ী Verb বসে?","acceptedAnswer":{"@type":"Answer","text":"As well as, along with, together with ইত্যাদি দিয়ে দুটি Subject যুক্ত থাকলে সর্বদা প্রথম Subject অনুযায়ী Verb বসবে।"}},{"@type":"Question","name":"Discuss এর পর About বসে না কেন?","acceptedAnswer":{"@type":"Answer","text":"কিছু Transitive Verb (যেমন: Discuss, Resemble, Order, Reach) সরাসরি Object গ্রহণ করে, তাই এদের পর কোনো Preposition (যেমন: about, with) বসে না।"}},{"@type":"Question","name":"প্রস্তুতি (Prostuti) অ্যাপে Sentence Correction কীভাবে প্র্যাকটিস করব?","acceptedAnswer":{"@type":"Answer","text":"প্রস্তুতি অ্যাপের \"Subject Practice\" সেকশনে গিয়ে English Grammar থেকে \"Pinpoint Errors / Sentence Correction\" টপিক বেছে নিন। সেখানে আপনি ভুল অপশন এলিমিনেশন মেথডে প্রচুর MCQ সলভ করতে পারবেন।"}}]}]}
