@@ -78,14 +78,14 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Source+Sans+3:wght@400;600&family=Source+Serif+4:wght@600;700&display=swap"
       media="print"
       onload="this.media='all'"
     />
     <noscript>
       <link
         rel="stylesheet"
-        href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Source+Sans+3:wght@400;600&family=Source+Serif+4:wght@600;700&display=swap"
       />
     </noscript>
 
@@ -139,16 +139,27 @@
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
+      gtag('consent', 'default', {
+        'ad_storage': 'denied',
+        'analytics_storage': 'denied',
+        'ad_user_data': 'denied',
+        'ad_personalization': 'denied',
+        'wait_for_update': 500,
+        'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']
+      });
       gtag('js', new Date());
       gtag('config', 'G-MJQ71SDNW3');
 
-      !function(f,b,e,v,n,t,s)
-      {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-      n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-      if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-      n.queue=[];}(window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
-      fbq('init', '3053307134875012');
-      fbq('track', 'PageView');
+      var isGlobalPath = /^\/global(\/|$)/.test(window.location.pathname);
+      if (!isGlobalPath) {
+        !function(f,b,e,v,n,t,s)
+        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+        n.queue=[];}(window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', '3053307134875012');
+        fbq('track', 'PageView');
+      }
 
       (function() {
         function loadTrackers() {
@@ -157,10 +168,12 @@
           g.src = 'https://www.googletagmanager.com/gtag/js?id=G-MJQ71SDNW3';
           document.head.appendChild(g);
 
-          var f = document.createElement('script');
-          f.async = true;
-          f.src = 'https://connect.facebook.net/en_US/fbevents.js';
-          document.head.appendChild(f);
+          if (!isGlobalPath) {
+            var f = document.createElement('script');
+            f.async = true;
+            f.src = 'https://connect.facebook.net/en_US/fbevents.js';
+            document.head.appendChild(f);
+          }
         }
         function scheduleTrackers() {
           if ('requestIdleCallback' in window) {
@@ -180,10 +193,10 @@
     <!-- Google AdSense -->
     <meta name="google-adsense-account" content="ca-pub-2866629348676696">
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2866629348676696" crossorigin="anonymous"></script>
-    <script type="module" crossorigin src="/assets/index-GGfoaJZE.js"></script>
+    <script type="module" crossorigin src="/assets/index-BHKb3H9e.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/react-core-V40oIvII.js">
     <link rel="modulepreload" crossorigin href="/assets/ui-icons-D5UdoQ9J.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-BD_CE5iY.css">
+    <link rel="stylesheet" crossorigin href="/assets/index-4Kamhvwb.css">
   
     <script type="application/ld+json">
     {"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://www.prostutii.com/blog/bangladesh-post-office-dam-job-circular-2026/#article","headline":"ডাক বিভাগ (১৬৯ পদ) ও কৃষি বিপণন অধিদপ্তর (৯৭ পদ) নিয়োগ ২০২৬","description":"বাংলাদেশ ডাক বিভাগ (১৬৯ পদ) ও কৃষি বিপণন অধিদপ্তর (৯৭ পদ) নিয়োগ বিজ্ঞপ্তি ২০২৬। উভয়ের শেষ তারিখ ১০ ডিসেম্বর ২০২৬, টেলিটক আবেদন, SMS নিয়ম ও সিলেবাস গাইড।","image":["https://www.prostutii.com/og-image.png"],"datePublished":"2026-11-27","dateModified":"2026-11-27","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.prostutii.com/blog/bangladesh-post-office-dam-job-circular-2026/"},"author":{"@type":"Person","name":"মুনতাসীর মাহ্দী","url":"https://www.facebook.com/muntasir.mahdi.404"},"publisher":{"@type":"Organization","name":"প্রস্তুতি (Prostuti)","url":"https://www.prostutii.com","logo":{"@type":"ImageObject","url":"https://www.prostutii.com/logo.png"}}},{"@type":"BreadcrumbList","@id":"https://www.prostutii.com/blog/bangladesh-post-office-dam-job-circular-2026/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"হোম","item":"https://www.prostutii.com"},{"@type":"ListItem","position":2,"name":"ব্লগ","item":"https://www.prostutii.com/blog"},{"@type":"ListItem","position":3,"name":"ডাক বিভাগ (১৬৯ পদ) ও কৃষি বিপণন অধিদপ্তর (৯৭ পদ) নিয়োগ ২০২৬","item":"https://www.prostutii.com/blog/bangladesh-post-office-dam-job-circular-2026/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"বাংলাদেশ ডাক বিভাগ ও কৃষি বিপণন অধিদপ্তর নিয়োগ ২০২৬-এ মোট পদসংখ্যা কত?","acceptedAnswer":{"@type":"Answer","text":"বাংলাদেশ ডাক বিভাগে ১৬৯টি এবং কৃষি বিপণন অধিদপ্তরে ৯৭টিসহ উভয় প্রতিষ্ঠানে মোট ২৬৬টি শূন্যপদে জনবল নিয়োগ দেওয়া হবে।"}},{"@type":"Question","name":"ডাক বিভাগ ও কৃষি বিপণন অধিদপ্তর নিয়োগ ২০২৬-এ আবেদনের শেষ তারিখ কবে?","acceptedAnswer":{"@type":"Answer","text":"উভয় নিয়োগ বিজ্ঞপ্তিতেই অনলাইনে আবেদনের শেষ তারিখ ১০ ডিসেম্বর ২০২৬। ফর্ম সাবমিটের ৭২ ঘণ্টার মধ্যে টেলিটক SMS-এ ফি জমা দিতে হবে।"}},{"@type":"Question","name":"ডাক বিভাগ ও কৃষি বিপণন অধিদপ্তরের চাকরিতে কীভাবে আবেদন করতে হয়?","acceptedAnswer":{"@type":"Answer","text":"আগ্রহী প্রার্থীদের সংশ্লিষ্ট টেলিটক পোর্টালে (dgbpo.teletalk.com.bd এবং dam.teletalk.com.bd) প্রবেশ করে অনলাইন ফর্ম পূরণ, ছবি-স্বাক্ষর আপলোড এবং টেলিটক প্রিপেইড সিম থেকে ২টি SMS পাঠিয়ে আবেদন ফি জমা দিতে হবে।"}},{"@type":"Question","name":"এই দুটি নিয়োগে আবেদনের বয়সসীমা কত বছর?","acceptedAnswer":{"@type":"Answer","text":"সর্বশেষ সরকারি প্রজ্ঞাপন অনুযায়ী সাধারণ প্রার্থীদের বয়সসীমা ১৮ থেকে ৩২ বছর। বয়স গণনার সুনির্দিষ্ট তারিখ মূল অফিশিয়াল PDF বিজ্ঞপ্তি থেকে যাচাই করতে হবে।"}},{"@type":"Question","name":"ডাক বিভাগ ও কৃষি বিপণন অধিদপ্তরের পরীক্ষার তারিখ কবে?","acceptedAnswer":{"@type":"Answer","text":"পরীক্ষার তারিখ এখনও ঘোষণা করা হয়নি। আবেদনের সময়সীমা শেষ হওয়ার পর প্রার্থীর মোবাইল নম্বরে SMS-এর মাধ্যমে এবং অফিশিয়াল ওয়েবসাইটে প্রবেশপত্র ও পরীক্ষার তারিখ জানানো হবে।"}}]}]}

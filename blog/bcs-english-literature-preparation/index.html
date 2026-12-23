@@ -78,14 +78,14 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Source+Sans+3:wght@400;600&family=Source+Serif+4:wght@600;700&display=swap"
       media="print"
       onload="this.media='all'"
     />
     <noscript>
       <link
         rel="stylesheet"
-        href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Source+Sans+3:wght@400;600&family=Source+Serif+4:wght@600;700&display=swap"
       />
     </noscript>
 
@@ -139,16 +139,27 @@
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
+      gtag('consent', 'default', {
+        'ad_storage': 'denied',
+        'analytics_storage': 'denied',
+        'ad_user_data': 'denied',
+        'ad_personalization': 'denied',
+        'wait_for_update': 500,
+        'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']
+      });
       gtag('js', new Date());
       gtag('config', 'G-MJQ71SDNW3');
 
-      !function(f,b,e,v,n,t,s)
-      {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-      n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-      if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-      n.queue=[];}(window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
-      fbq('init', '3053307134875012');
-      fbq('track', 'PageView');
+      var isGlobalPath = /^\/global(\/|$)/.test(window.location.pathname);
+      if (!isGlobalPath) {
+        !function(f,b,e,v,n,t,s)
+        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+        n.queue=[];}(window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', '3053307134875012');
+        fbq('track', 'PageView');
+      }
 
       (function() {
         function loadTrackers() {
@@ -157,10 +168,12 @@
           g.src = 'https://www.googletagmanager.com/gtag/js?id=G-MJQ71SDNW3';
           document.head.appendChild(g);
 
-          var f = document.createElement('script');
-          f.async = true;
-          f.src = 'https://connect.facebook.net/en_US/fbevents.js';
-          document.head.appendChild(f);
+          if (!isGlobalPath) {
+            var f = document.createElement('script');
+            f.async = true;
+            f.src = 'https://connect.facebook.net/en_US/fbevents.js';
+            document.head.appendChild(f);
+          }
         }
         function scheduleTrackers() {
           if ('requestIdleCallback' in window) {
@@ -180,10 +193,10 @@
     <!-- Google AdSense -->
     <meta name="google-adsense-account" content="ca-pub-2866629348676696">
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2866629348676696" crossorigin="anonymous"></script>
-    <script type="module" crossorigin src="/assets/index-GGfoaJZE.js"></script>
+    <script type="module" crossorigin src="/assets/index-BHKb3H9e.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/react-core-V40oIvII.js">
     <link rel="modulepreload" crossorigin href="/assets/ui-icons-D5UdoQ9J.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-BD_CE5iY.css">
+    <link rel="stylesheet" crossorigin href="/assets/index-4Kamhvwb.css">
   
     <script type="application/ld+json">
     {"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://www.prostutii.com/blog/bcs-english-literature-preparation/#article","headline":"বিসিএস ইংরেজি সাহিত্য প্রস্তুতি: যুগভিত্তিক লেখক ও রচনাবলী","description":"বিসিএস প্রিলিতে ইংরেজি সাহিত্যের যুগ বিভাজন, গুরুত্বপূর্ণ লেখক-রচনা, সাহিত্যিক পরিভাষা ও দ্রুত মুখস্থের কৌশল নিয়ে সম্পূর্ণ প্রস্তুতি গাইড।","image":["https://www.prostutii.com/og-image.png"],"datePublished":"2026-07-21","dateModified":"2026-07-21","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.prostutii.com/blog/bcs-english-literature-preparation/"},"author":{"@type":"Person","name":"মুনতাসীর মাহ্দী","url":"https://www.facebook.com/muntasir.mahdi.404"},"publisher":{"@type":"Organization","name":"প্রস্তুতি (Prostuti)","url":"https://www.prostutii.com","logo":{"@type":"ImageObject","url":"https://www.prostutii.com/logo.png"}}},{"@type":"BreadcrumbList","@id":"https://www.prostutii.com/blog/bcs-english-literature-preparation/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"হোম","item":"https://www.prostutii.com"},{"@type":"ListItem","position":2,"name":"ব্লগ","item":"https://www.prostutii.com/blog"},{"@type":"ListItem","position":3,"name":"বিসিএস ইংরেজি সাহিত্য প্রস্তুতি: যুগভিত্তিক লেখক ও রচনাবলী","item":"https://www.prostutii.com/blog/bcs-english-literature-preparation/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"বিসিএস প্রিলিতে ইংরেজি সাহিত্য থেকে কত নম্বর আসে?","acceptedAnswer":{"@type":"Answer","text":"বিসিএস প্রিলির ২০০ নম্বরের মধ্যে ইংরেজি অংশে সাধারণত প্রায় ৩৫ নম্বর বরাদ্দ থাকে, যার একটি অংশ সাহিত্য থেকে আসে। প্রকৃত নম্বর বণ্টন সিলেবাস অনুযায়ী সামান্য ভিন্ন হতে পারে।"}},{"@type":"Question","name":"ইংরেজি সাহিত্যে কোন যুগ থেকে সবচেয়ে বেশি প্রশ্ন আসে?","acceptedAnswer":{"@type":"Answer","text":"Elizabethan Age (বিশেষ করে Shakespeare) এবং Romantic Age (Wordsworth, Keats, Shelley) থেকে সবচেয়ে বেশি প্রশ্ন আসে। এরপর Victorian ও Modern Age থেকেও নিয়মিত প্রশ্ন থাকে।"}},{"@type":"Question","name":"Shakespeare সম্পর্কে কী কী জানা জরুরি?","acceptedAnswer":{"@type":"Answer","text":"Shakespeare-এর প্রধান নাটক (Hamlet, Macbeth, Romeo and Juliet), তার উপাধি \"Bard of Avon\", এবং তিনি Elizabethan যুগের প্রধান নাট্যকার ছিলেন — এই তথ্যগুলো জানা জরুরি।"}},{"@type":"Question","name":"সীমিত সময়ে ইংরেজি সাহিত্য কীভাবে পড়ব?","acceptedAnswer":{"@type":"Answer","text":"প্রথমে Elizabethan ও Romantic Age-এর প্রধান লেখকদের নাম, রচনা ও পরিচিতি মুখস্থ করা উচিত, কারণ এখান থেকেই সবচেয়ে বেশি প্রশ্ন আসে। এরপর সময় অনুযায়ী Victorian ও Modern Age পড়া উচিত।"}},{"@type":"Question","name":"সাহিত্যিক পরিভাষা (Literary Terms) কেন গুরুত্বপূর্ণ?","acceptedAnswer":{"@type":"Answer","text":"Sonnet, Elegy, Ode, Tragedy, Satire-এর মতো পরিভাষা প্রায়ই সরাসরি সংজ্ঞা আকারে প্রশ্নে আসে, তাই এগুলোর অর্থ ও ব্যবহার স্পষ্টভাবে জানা থাকলে সহজেই নম্বর তোলা যায়।"}}]}]}

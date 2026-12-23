@@ -78,14 +78,14 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Source+Sans+3:wght@400;600&family=Source+Serif+4:wght@600;700&display=swap"
       media="print"
       onload="this.media='all'"
     />
     <noscript>
       <link
         rel="stylesheet"
-        href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Source+Sans+3:wght@400;600&family=Source+Serif+4:wght@600;700&display=swap"
       />
     </noscript>
 
@@ -139,16 +139,27 @@
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
+      gtag('consent', 'default', {
+        'ad_storage': 'denied',
+        'analytics_storage': 'denied',
+        'ad_user_data': 'denied',
+        'ad_personalization': 'denied',
+        'wait_for_update': 500,
+        'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']
+      });
       gtag('js', new Date());
       gtag('config', 'G-MJQ71SDNW3');
 
-      !function(f,b,e,v,n,t,s)
-      {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-      n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-      if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-      n.queue=[];}(window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
-      fbq('init', '3053307134875012');
-      fbq('track', 'PageView');
+      var isGlobalPath = /^\/global(\/|$)/.test(window.location.pathname);
+      if (!isGlobalPath) {
+        !function(f,b,e,v,n,t,s)
+        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+        n.queue=[];}(window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', '3053307134875012');
+        fbq('track', 'PageView');
+      }
 
       (function() {
         function loadTrackers() {
@@ -157,10 +168,12 @@
           g.src = 'https://www.googletagmanager.com/gtag/js?id=G-MJQ71SDNW3';
           document.head.appendChild(g);
 
-          var f = document.createElement('script');
-          f.async = true;
-          f.src = 'https://connect.facebook.net/en_US/fbevents.js';
-          document.head.appendChild(f);
+          if (!isGlobalPath) {
+            var f = document.createElement('script');
+            f.async = true;
+            f.src = 'https://connect.facebook.net/en_US/fbevents.js';
+            document.head.appendChild(f);
+          }
         }
         function scheduleTrackers() {
           if ('requestIdleCallback' in window) {
@@ -180,10 +193,10 @@
     <!-- Google AdSense -->
     <meta name="google-adsense-account" content="ca-pub-2866629348676696">
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2866629348676696" crossorigin="anonymous"></script>
-    <script type="module" crossorigin src="/assets/index-GGfoaJZE.js"></script>
+    <script type="module" crossorigin src="/assets/index-BHKb3H9e.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/react-core-V40oIvII.js">
     <link rel="modulepreload" crossorigin href="/assets/ui-icons-D5UdoQ9J.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-BD_CE5iY.css">
+    <link rel="stylesheet" crossorigin href="/assets/index-4Kamhvwb.css">
   
     <script type="application/ld+json">
     {"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://www.prostutii.com/blog/synonym-antonym-list-job-exam/#article","headline":"Synonym Antonym বাংলা অর্থসহ তালিকা: বিগত সালের কমন MCQ","description":"বিসিএস, প্রাইমারি ও ব্যাংক জবের জন্য সবচেয়ে গুরুত্বপূর্ণ Synonym Antonym তালিকা (বাংলা অর্থসহ)। Root Word ও Prefix-Suffix দিয়ে ভোকাবুলারি মনে রাখার বৈজ্ঞানিক হ্যাক।","image":["https://www.prostutii.com/og-image.png"],"datePublished":"2026-07-26","dateModified":"2026-07-26","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.prostutii.com/blog/synonym-antonym-list-job-exam/"},"author":{"@type":"Person","name":"মুনতাসীর মাহ্দী","url":"https://www.facebook.com/muntasir.mahdi.404"},"publisher":{"@type":"Organization","name":"প্রস্তুতি (Prostuti)","url":"https://www.prostutii.com","logo":{"@type":"ImageObject","url":"https://www.prostutii.com/logo.png"}}},{"@type":"BreadcrumbList","@id":"https://www.prostutii.com/blog/synonym-antonym-list-job-exam/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"হোম","item":"https://www.prostutii.com"},{"@type":"ListItem","position":2,"name":"ব্লগ","item":"https://www.prostutii.com/blog"},{"@type":"ListItem","position":3,"name":"Synonym Antonym বাংলা অর্থসহ তালিকা: বিগত সালের কমন MCQ","item":"https://www.prostutii.com/blog/synonym-antonym-list-job-exam/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"সরকারি চাকরির পরীক্ষায় Synonym-Antonym থেকে কত নম্বর আসে?","acceptedAnswer":{"@type":"Answer","text":"বিসিএস প্রিলিমিনারি, প্রাথমিক সহকারী শিক্ষক এবং ব্যাংক জব পরীক্ষায় Synonym এবং Antonym থেকে নিশ্চিতভাবে ৩ থেকে ৫টি প্রশ্ন আসে। ব্যাংক জবের ক্ষেত্রে এই সংখ্যা আরও বেশি হতে পারে।"}},{"@type":"Question","name":"মুখস্ত না করে Vocabulary মনে রাখার উপায় কী?","acceptedAnswer":{"@type":"Answer","text":"Root Words (শব্দমূল) এবং Prefix/Suffix এর ব্যবহার শিখে শব্দের অর্থ অনুমান করা। যেমন, \"Bene\" থাকলে অর্থ পজিটিভ (ভালো) এবং \"Mal\" থাকলে নেগেটিভ (খারাপ) হয়।"}},{"@type":"Question","name":"Spaced Repetition কী এবং এটি কীভাবে সাহায্য করে?","acceptedAnswer":{"@type":"Answer","text":"Spaced Repetition হলো ভুল করা শব্দগুলোকে নির্দিষ্ট সময় বিরতিতে (যেমন ১ দিন, ৩ দিন, ৭ দিন পর) বারবার রিভিশন দেওয়ার একটি বৈজ্ঞানিক পদ্ধতি। এটি তথ্যকে শর্ট-টার্ম থেকে লং-টার্ম মেমোরিতে ট্রান্সফার করে।"}},{"@type":"Question","name":"কোন বই বা সোর্স থেকে Vocabulary পড়া সবচেয়ে ভালো?","acceptedAnswer":{"@type":"Answer","text":"বিসিএস (১০ম-৪৫তম) এবং পিএসসির নন-ক্যাডার পরীক্ষার বিগত সালের প্রশ্নব্যাংক আগে শেষ করা সবচেয়ে জরুরি। এরপর \"Master English\" বা \"Word Smart\" এর মতো বই থেকে Root words পড়া যেতে পারে।"}},{"@type":"Question","name":"Ephemeral এবং Transient এর অর্থ কী?","acceptedAnswer":{"@type":"Answer","text":"উভয় শব্দের অর্থই হলো \"ক্ষণস্থায়ী\" (Short-lived বা Temporary)। এরা একে অপরের Synonym। এদের Antonym হলো Eternal বা Permanent (চিরস্থায়ী)।"}},{"@type":"Question","name":"প্রস্তুতি (Prostuti) অ্যাপে Vocabulary কীভাবে প্র্যাকটিস করব?","acceptedAnswer":{"@type":"Answer","text":"প্রস্তুতি অ্যাপের \"Vocabulary\" সেকশনে গিয়ে আপনি Flashcard এর মাধ্যমে Spaced Repetition মেথডে প্র্যাকটিস করতে পারবেন। আপনি যেসব শব্দে ভুল করবেন, AI সেগুলো নির্দিষ্ট সময় পর আবার আপনাকে রিভিশন করাবে।"}}]}]}

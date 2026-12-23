@@ -78,14 +78,14 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Source+Sans+3:wght@400;600&family=Source+Serif+4:wght@600;700&display=swap"
       media="print"
       onload="this.media='all'"
     />
     <noscript>
       <link
         rel="stylesheet"
-        href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Source+Sans+3:wght@400;600&family=Source+Serif+4:wght@600;700&display=swap"
       />
     </noscript>
 
@@ -139,16 +139,27 @@
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
+      gtag('consent', 'default', {
+        'ad_storage': 'denied',
+        'analytics_storage': 'denied',
+        'ad_user_data': 'denied',
+        'ad_personalization': 'denied',
+        'wait_for_update': 500,
+        'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']
+      });
       gtag('js', new Date());
       gtag('config', 'G-MJQ71SDNW3');
 
-      !function(f,b,e,v,n,t,s)
-      {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-      n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-      if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-      n.queue=[];}(window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
-      fbq('init', '3053307134875012');
-      fbq('track', 'PageView');
+      var isGlobalPath = /^\/global(\/|$)/.test(window.location.pathname);
+      if (!isGlobalPath) {
+        !function(f,b,e,v,n,t,s)
+        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+        n.queue=[];}(window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', '3053307134875012');
+        fbq('track', 'PageView');
+      }
 
       (function() {
         function loadTrackers() {
@@ -157,10 +168,12 @@
           g.src = 'https://www.googletagmanager.com/gtag/js?id=G-MJQ71SDNW3';
           document.head.appendChild(g);
 
-          var f = document.createElement('script');
-          f.async = true;
-          f.src = 'https://connect.facebook.net/en_US/fbevents.js';
-          document.head.appendChild(f);
+          if (!isGlobalPath) {
+            var f = document.createElement('script');
+            f.async = true;
+            f.src = 'https://connect.facebook.net/en_US/fbevents.js';
+            document.head.appendChild(f);
+          }
         }
         function scheduleTrackers() {
           if ('requestIdleCallback' in window) {
@@ -180,10 +193,10 @@
     <!-- Google AdSense -->
     <meta name="google-adsense-account" content="ca-pub-2866629348676696">
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2866629348676696" crossorigin="anonymous"></script>
-    <script type="module" crossorigin src="/assets/index-GGfoaJZE.js"></script>
+    <script type="module" crossorigin src="/assets/index-BHKb3H9e.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/react-core-V40oIvII.js">
     <link rel="modulepreload" crossorigin href="/assets/ui-icons-D5UdoQ9J.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-BD_CE5iY.css">
+    <link rel="stylesheet" crossorigin href="/assets/index-4Kamhvwb.css">
   
     <script type="application/ld+json">
     {"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://www.prostutii.com/blog/bangladesh-economic-survey-2025-2026-key-statistics-job-exam-mcq/#article","headline":"অর্থনৈতিক সমীক্ষা ২০২৬: প্রবৃদ্ধি, মাথাপিছু আয় ও গুরুত্বপূর্ণ ৪০টি MCQ","description":"বিসিএস, প্রাইমারি ও ব্যাংক জবের জন্য বাংলাদেশ অর্থনৈতিক সমীক্ষা ২০২৬ এর জিডিপি প্রবৃদ্ধি, মাথাপিছু আয়, বাজেট ও LDC উত্তরণের পরিসংখ্যান এবং ৪০টি স্পেশাল MCQ।","image":["https://www.prostutii.com/og-image.png"],"datePublished":"2026-08-15","dateModified":"2026-08-15","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.prostutii.com/blog/bangladesh-economic-survey-2025-2026-key-statistics-job-exam-mcq/"},"author":{"@type":"Person","name":"মুনতাসীর মাহ্দী","url":"https://www.facebook.com/muntasir.mahdi.404"},"publisher":{"@type":"Organization","name":"প্রস্তুতি (Prostuti)","url":"https://www.prostutii.com","logo":{"@type":"ImageObject","url":"https://www.prostutii.com/logo.png"}}},{"@type":"BreadcrumbList","@id":"https://www.prostutii.com/blog/bangladesh-economic-survey-2025-2026-key-statistics-job-exam-mcq/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"হোম","item":"https://www.prostutii.com"},{"@type":"ListItem","position":2,"name":"ব্লগ","item":"https://www.prostutii.com/blog"},{"@type":"ListItem","position":3,"name":"অর্থনৈতিক সমীক্ষা ২০২৬: প্রবৃদ্ধি, মাথাপিছু আয় ও গুরুত্বপূর্ণ ৪০টি MCQ","item":"https://www.prostutii.com/blog/bangladesh-economic-survey-2025-2026-key-statistics-job-exam-mcq/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"২০২৫-২০২৬ অর্থবছরে বাংলাদেশের জিডিপি প্রবৃদ্ধির হার কত নির্ধারণ করা হয়েছে?","acceptedAnswer":{"@type":"Answer","text":"সর্বশেষ অর্থনৈতিক জরিপ ও হালনাগাদ তথ্য অনুযায়ী, ২০২৫-২০২৬ অর্থবছরে বাংলাদেশের সংশোধিত জিডিপি (GDP) প্রবৃদ্ধির হার ৫.০% নির্ধারণ করা হয়েছে।"}},{"@type":"Question","name":"বাংলাদেশ কবে স্বল্পোন্নত দেশ (LDC) থেকে উন্নয়নশীল দেশে উত্তরণ লাভ করবে?","acceptedAnswer":{"@type":"Answer","text":"জাতিসংঘের চূড়ান্ত মূল্যায়ন অনুযায়ী, বাংলাদেশ স্বল্পোন্নত দেশ (LDC) থেকে উন্নয়নশীল দেশে চূড়ান্তভাবে উত্তরণ লাভ করবে ২০২৯ সালে। বৈশ্বিক অর্থনৈতিক অবস্থার কারণে ২০২৬ সালের পূর্বনির্ধারিত সময়সীমা পিছিয়ে দেওয়া হয়েছে।"}},{"@type":"Question","name":"বাংলাদেশের রপ্তানি আয়ে কোন খাতের অবদান সবচেয়ে বেশি?","acceptedAnswer":{"@type":"Answer","text":"বাংলাদেশের মোট রপ্তানি আয়ে তৈরি পোশাক খাতের (RMG - Ready Made Garments) অবদান সবচেয়ে বেশি, যা মোট রপ্তানি আয়ের প্রায় ৮০%। বাংলাদেশ বিশ্বে দ্বিতীয় বৃহত্তম পোশাক রপ্তানিকারক দেশ।"}},{"@type":"Question","name":"জিডিপিতে কোন খাতের অবদান সবচেয়ে বেশি এবং কর্মসংস্থানে কোন খাত এগিয়ে?","acceptedAnswer":{"@type":"Answer","text":"বাংলাদেশের জিডিপিতে (GDP) সবচেয়ে বেশি অবদান রাখে \"সেবা খাত\" (প্রায় ৫৪%)। তবে দেশের মোট কর্মসংস্থান বা শ্রমশক্তির সবচেয়ে বড় অংশ এখনো \"কৃষি খাতে\" (প্রায় ৪০%) নিয়োজিত রয়েছে।"}},{"@type":"Question","name":"জাতীয় বাজেট কে পেশ করেন এবং বার্ষিক উন্নয়ন কর্মসূচি (ADP) কে অনুমোদন করে?","acceptedAnswer":{"@type":"Answer","text":"জাতীয় সংসদে বাজেট পেশ করেন অর্থমন্ত্রী। আর বাজেটের অন্তর্ভুক্ত বার্ষিক উন্নয়ন কর্মসূচি (ADP) চূড়ান্তভাবে অনুমোদন করে জাতীয় অর্থনৈতিক পরিষদের নির্বাহী কমিটি বা একনেক (ECNEC)।"}}]}]}

@@ -1,16 +1,16 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-US">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     
     <!-- Primary SEO -->
-    <title>Privacy Policy | Prostutii Global</title>
-    <meta name="description" content="Prostutii Global privacy policy. Learn how we handle your data, cookies, and practice test progress with zero third-party tracking sales." />
+    <title data-rh="true">Privacy Policy | Prostutii Global</title>
+    <meta data-rh="true" name="description" content="Prostutii Global privacy policy. Learn how we handle your data, cookies, and practice test progress with zero third-party tracking sales." />
     
     <meta name="author" content="Prostuti" />
-    <meta name="robots" content="index, follow, max-image-preview:large" />
-    <link rel="canonical" href="https://www.prostutii.com/global/privacy/" />
+    <meta data-rh="true" name="robots" content="index, follow, max-image-preview:large" />
+    <link data-rh="true" rel="canonical" href="https://www.prostutii.com/global/privacy/" />
     
     <!-- Language & Geo -->
     <meta name="language" content="English" />
@@ -20,20 +20,20 @@
 
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://www.prostutii.com/global/privacy/" />
-    <meta property="og:title" content="Privacy Policy | Prostutii Global" />
-    <meta property="og:description" content="Prostutii Global privacy policy. Learn how we handle your data, cookies, and practice test progress with zero third-party tracking sales." />
-    <meta property="og:image" content="https://www.prostutii.com/og-image.png" />
+    <meta data-rh="true" property="og:url" content="https://www.prostutii.com/global/privacy/" />
+    <meta data-rh="true" property="og:title" content="Privacy Policy | Prostutii Global" />
+    <meta data-rh="true" property="og:description" content="Prostutii Global privacy policy. Learn how we handle your data, cookies, and practice test progress with zero third-party tracking sales." />
+    <meta data-rh="true" property="og:image" content="https://www.prostutii.com/og-image.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:locale" content="en_US" />
-    <meta property="og:site_name" content="Prostuti Global" />
+    <meta data-rh="true" property="og:locale" content="en_US" />
+    <meta data-rh="true" property="og:site_name" content="Prostutii Global" />
     
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Privacy Policy | Prostutii Global" />
-    <meta name="twitter:description" content="Prostutii Global privacy policy. Learn how we handle your data, cookies, and practice test progress with zero third-party tracking sales." />
-    <meta name="twitter:image" content="https://www.prostutii.com/og-image.png" />
+    <meta data-rh="true" name="twitter:title" content="Privacy Policy | Prostutii Global" />
+    <meta data-rh="true" name="twitter:description" content="Prostutii Global privacy policy. Learn how we handle your data, cookies, and practice test progress with zero third-party tracking sales." />
+    <meta data-rh="true" name="twitter:image" content="https://www.prostutii.com/og-image.png" />
     
     <!-- PWA -->
     <link rel="manifest" href="/site.webmanifest" />
@@ -78,14 +78,14 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Source+Sans+3:wght@400;600&family=Source+Serif+4:wght@600;700&display=swap"
       media="print"
       onload="this.media='all'"
     />
     <noscript>
       <link
         rel="stylesheet"
-        href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Source+Sans+3:wght@400;600&family=Source+Serif+4:wght@600;700&display=swap"
       />
     </noscript>
 
@@ -96,16 +96,27 @@
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
+      gtag('consent', 'default', {
+        'ad_storage': 'denied',
+        'analytics_storage': 'denied',
+        'ad_user_data': 'denied',
+        'ad_personalization': 'denied',
+        'wait_for_update': 500,
+        'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']
+      });
       gtag('js', new Date());
       gtag('config', 'G-MJQ71SDNW3');
 
-      !function(f,b,e,v,n,t,s)
-      {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-      n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-      if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-      n.queue=[];}(window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
-      fbq('init', '3053307134875012');
-      fbq('track', 'PageView');
+      var isGlobalPath = /^\/global(\/|$)/.test(window.location.pathname);
+      if (!isGlobalPath) {
+        !function(f,b,e,v,n,t,s)
+        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+        n.queue=[];}(window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', '3053307134875012');
+        fbq('track', 'PageView');
+      }
 
       (function() {
         function loadTrackers() {
@@ -114,10 +125,12 @@
           g.src = 'https://www.googletagmanager.com/gtag/js?id=G-MJQ71SDNW3';
           document.head.appendChild(g);
 
-          var f = document.createElement('script');
-          f.async = true;
-          f.src = 'https://connect.facebook.net/en_US/fbevents.js';
-          document.head.appendChild(f);
+          if (!isGlobalPath) {
+            var f = document.createElement('script');
+            f.async = true;
+            f.src = 'https://connect.facebook.net/en_US/fbevents.js';
+            document.head.appendChild(f);
+          }
         }
         function scheduleTrackers() {
           if ('requestIdleCallback' in window) {
@@ -137,16 +150,13 @@
     <!-- Google AdSense -->
     <meta name="google-adsense-account" content="ca-pub-2866629348676696">
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2866629348676696" crossorigin="anonymous"></script>
-    <script type="module" crossorigin src="/assets/index-GGfoaJZE.js"></script>
+    <script type="module" crossorigin src="/assets/index-BHKb3H9e.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/react-core-V40oIvII.js">
     <link rel="modulepreload" crossorigin href="/assets/ui-icons-D5UdoQ9J.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-BD_CE5iY.css">
+    <link rel="stylesheet" crossorigin href="/assets/index-4Kamhvwb.css">
   </head>
   <body>
-    <noscript>
-      <img height="1" width="1" style="display:none"
-           src="https://www.facebook.com/tr?id=3053307134875012&ev=PageView&noscript=1" />
-    </noscript>
+    
     <div id="root">
 
     <main style="max-width:860px;margin:40px auto;padding:0 20px;">

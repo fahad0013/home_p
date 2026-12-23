@@ -78,14 +78,14 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Source+Sans+3:wght@400;600&family=Source+Serif+4:wght@600;700&display=swap"
       media="print"
       onload="this.media='all'"
     />
     <noscript>
       <link
         rel="stylesheet"
-        href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Source+Sans+3:wght@400;600&family=Source+Serif+4:wght@600;700&display=swap"
       />
     </noscript>
 
@@ -139,16 +139,27 @@
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
+      gtag('consent', 'default', {
+        'ad_storage': 'denied',
+        'analytics_storage': 'denied',
+        'ad_user_data': 'denied',
+        'ad_personalization': 'denied',
+        'wait_for_update': 500,
+        'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']
+      });
       gtag('js', new Date());
       gtag('config', 'G-MJQ71SDNW3');
 
-      !function(f,b,e,v,n,t,s)
-      {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-      n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-      if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-      n.queue=[];}(window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
-      fbq('init', '3053307134875012');
-      fbq('track', 'PageView');
+      var isGlobalPath = /^\/global(\/|$)/.test(window.location.pathname);
+      if (!isGlobalPath) {
+        !function(f,b,e,v,n,t,s)
+        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+        n.queue=[];}(window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', '3053307134875012');
+        fbq('track', 'PageView');
+      }
 
       (function() {
         function loadTrackers() {
@@ -157,10 +168,12 @@
           g.src = 'https://www.googletagmanager.com/gtag/js?id=G-MJQ71SDNW3';
           document.head.appendChild(g);
 
-          var f = document.createElement('script');
-          f.async = true;
-          f.src = 'https://connect.facebook.net/en_US/fbevents.js';
-          document.head.appendChild(f);
+          if (!isGlobalPath) {
+            var f = document.createElement('script');
+            f.async = true;
+            f.src = 'https://connect.facebook.net/en_US/fbevents.js';
+            document.head.appendChild(f);
+          }
         }
         function scheduleTrackers() {
           if ('requestIdleCallback' in window) {
@@ -180,10 +193,10 @@
     <!-- Google AdSense -->
     <meta name="google-adsense-account" content="ca-pub-2866629348676696">
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2866629348676696" crossorigin="anonymous"></script>
-    <script type="module" crossorigin src="/assets/index-GGfoaJZE.js"></script>
+    <script type="module" crossorigin src="/assets/index-BHKb3H9e.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/react-core-V40oIvII.js">
     <link rel="modulepreload" crossorigin href="/assets/ui-icons-D5UdoQ9J.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-BD_CE5iY.css">
+    <link rel="stylesheet" crossorigin href="/assets/index-4Kamhvwb.css">
   
     <script type="application/ld+json">
     {"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://www.prostutii.com/blog/international-organizations-headquarters-ultimate-memorization-guide-mcq-2026/#article","headline":"আন্তর্জাতিক সংস্থা ও সদর দপ্তর মনে রাখার ম্যাজিক শর্টকাট | MCQ","description":"আন্তর্জাতিক সংস্থা ও সদর দপ্তর মনে রাখার ম্যাজিক শর্টকাট (জেনেভা, ওয়াশিংটন, ভিয়েনা)। বিসিএস ও ব্যাংক জবের জন্য বিগত সালের প্রশ্ন ও MCQ সমাধান।","image":["https://www.prostutii.com/og-image.png"],"datePublished":"2026-08-12","dateModified":"2026-08-12","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.prostutii.com/blog/international-organizations-headquarters-ultimate-memorization-guide-mcq-2026/"},"author":{"@type":"Person","name":"মুনতাসীর মাহ্দী","url":"https://www.facebook.com/muntasir.mahdi.404"},"publisher":{"@type":"Organization","name":"প্রস্তুতি (Prostuti)","url":"https://www.prostutii.com","logo":{"@type":"ImageObject","url":"https://www.prostutii.com/logo.png"}}},{"@type":"BreadcrumbList","@id":"https://www.prostutii.com/blog/international-organizations-headquarters-ultimate-memorization-guide-mcq-2026/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"হোম","item":"https://www.prostutii.com"},{"@type":"ListItem","position":2,"name":"ব্লগ","item":"https://www.prostutii.com/blog"},{"@type":"ListItem","position":3,"name":"আন্তর্জাতিক সংস্থা ও সদর দপ্তর মনে রাখার ম্যাজিক শর্টকাট | MCQ","item":"https://www.prostutii.com/blog/international-organizations-headquarters-ultimate-memorization-guide-mcq-2026/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"UNESCO ও WHO-এর সদর দপ্তর কোথায় অবস্থিত?","acceptedAnswer":{"@type":"Answer","text":"ইউনেস্কো (UNESCO)-এর সদর দপ্তর ফ্রান্সের রাজধানী প্যারিসে অবস্থিত। অন্যদিকে, বিশ্ব স্বাস্থ্য সংস্থা (WHO)-এর সদর দপ্তর সুইজারল্যান্ডের জেনেভায় অবস্থিত।"}},{"@type":"Question","name":"আন্তর্জাতিক সংস্থা মনে রাখার \"City Method\" বা শর্টকাট কী?","acceptedAnswer":{"@type":"Answer","text":"City Method হলো শহরভিত্তিক মনে রাখার কৌশল। যেমন, যেসব সংস্থার শুরুতে W এবং শেষে O আছে (WHO, WTO), তাদের সদর দপ্তর জেনেভায়। টাকা বা অর্থ-সম্পর্কিত সংস্থাগুলোর (IMF, World Bank) সদর দপ্তর ওয়াশিংটন ডিসি-তে এবং খাদ্য-সম্পর্কিত সংস্থাগুলো (FAO, WFP) রোমে অবস্থিত।"}},{"@type":"Question","name":"জাতিসংঘের (UN) সদর দপ্তর কোথায় এবং এর প্রধান অঙ্গসংস্থা কয়টি?","acceptedAnswer":{"@type":"Answer","text":"জাতিসংঘের সদর দপ্তর যুক্তরাষ্ট্রের নিউইয়র্কে অবস্থিত। এর প্রধান অঙ্গসংস্থা ৬টি। এর মধ্যে ৫টির সদর দপ্তর নিউইয়র্কে, কিন্তু আন্তর্জাতিক বিচার আদালত (ICJ)-এর সদর দপ্তর নেদারল্যান্ডসের দ্য হেগ শহরে অবস্থিত।"}},{"@type":"Question","name":"ঢাকায় কোন কোন আন্তর্জাতিক বা আঞ্চলিক সংস্থার সদর দপ্তর রয়েছে?","acceptedAnswer":{"@type":"Answer","text":"বাংলাদেশের রাজধানী ঢাকায় মূলত বিমসটেক (BIMSTEC) এবং সিরডাপ (CIRDAP) এর সদর দপ্তর অবস্থিত। এছাড়া আন্তর্জাতিক পাট সংস্থা (IJO)-এর সদর দপ্তরও ঢাকায় ছিল, যা বর্তমানে বিলুপ্ত।"}},{"@type":"Question","name":"চাকরির পরীক্ষার জন্য কোন সংস্থাগুলো সবচেয়ে বেশি ইম্পর্ট্যান্ট?","acceptedAnswer":{"@type":"Answer","text":"পরীক্ষায় সবচেয়ে বেশি প্রশ্ন আসে: UN, UNESCO, WHO, WTO, World Bank, IMF, SAARC, ASEAN, OIC এবং NATO-এর সদর দপ্তর থেকে। এগুলো মুখস্থ রাখা চাকরিপ্রার্থীদের জন্য বাধ্যতামূলক।"}}]}]}

@@ -78,14 +78,14 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Source+Sans+3:wght@400;600&family=Source+Serif+4:wght@600;700&display=swap"
       media="print"
       onload="this.media='all'"
     />
     <noscript>
       <link
         rel="stylesheet"
-        href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Source+Sans+3:wght@400;600&family=Source+Serif+4:wght@600;700&display=swap"
       />
     </noscript>
 
@@ -139,16 +139,27 @@
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
+      gtag('consent', 'default', {
+        'ad_storage': 'denied',
+        'analytics_storage': 'denied',
+        'ad_user_data': 'denied',
+        'ad_personalization': 'denied',
+        'wait_for_update': 500,
+        'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']
+      });
       gtag('js', new Date());
       gtag('config', 'G-MJQ71SDNW3');
 
-      !function(f,b,e,v,n,t,s)
-      {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-      n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-      if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-      n.queue=[];}(window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
-      fbq('init', '3053307134875012');
-      fbq('track', 'PageView');
+      var isGlobalPath = /^\/global(\/|$)/.test(window.location.pathname);
+      if (!isGlobalPath) {
+        !function(f,b,e,v,n,t,s)
+        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+        n.queue=[];}(window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', '3053307134875012');
+        fbq('track', 'PageView');
+      }
 
       (function() {
         function loadTrackers() {
@@ -157,10 +168,12 @@
           g.src = 'https://www.googletagmanager.com/gtag/js?id=G-MJQ71SDNW3';
           document.head.appendChild(g);
 
-          var f = document.createElement('script');
-          f.async = true;
-          f.src = 'https://connect.facebook.net/en_US/fbevents.js';
-          document.head.appendChild(f);
+          if (!isGlobalPath) {
+            var f = document.createElement('script');
+            f.async = true;
+            f.src = 'https://connect.facebook.net/en_US/fbevents.js';
+            document.head.appendChild(f);
+          }
         }
         function scheduleTrackers() {
           if ('requestIdleCallback' in window) {
@@ -180,10 +193,10 @@
     <!-- Google AdSense -->
     <meta name="google-adsense-account" content="ca-pub-2866629348676696">
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2866629348676696" crossorigin="anonymous"></script>
-    <script type="module" crossorigin src="/assets/index-GGfoaJZE.js"></script>
+    <script type="module" crossorigin src="/assets/index-BHKb3H9e.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/react-core-V40oIvII.js">
     <link rel="modulepreload" crossorigin href="/assets/ui-icons-D5UdoQ9J.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-BD_CE5iY.css">
+    <link rel="stylesheet" crossorigin href="/assets/index-4Kamhvwb.css">
   
     <script type="application/ld+json">
     {"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://www.prostutii.com/blog/bangladesh-political-changes-2024-2026-job-exam-mcq/#article","headline":"বাংলাদেশের সাম্প্রতিক রাজনৈতিক পরিবর্তন ২০২৪-২০২৬ | GK MCQ","description":"বিসিএস ও সরকারি চাকরির জন্য জুলাই আন্দোলন ২০২৪, ড. ইউনূসের অন্তর্বর্তীকালীন সরকার এবং ৬টি সংস্কার কমিশনের ১০০% কমন সাধারণ জ্ঞান ও MCQ।","image":["https://www.prostutii.com/og-image.png"],"datePublished":"2026-07-29","dateModified":"2026-07-29","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.prostutii.com/blog/bangladesh-political-changes-2024-2026-job-exam-mcq/"},"author":{"@type":"Person","name":"মুনতাসীর মাহ্দী","url":"https://www.facebook.com/muntasir.mahdi.404"},"publisher":{"@type":"Organization","name":"প্রস্তুতি (Prostuti)","url":"https://www.prostutii.com","logo":{"@type":"ImageObject","url":"https://www.prostutii.com/logo.png"}}},{"@type":"BreadcrumbList","@id":"https://www.prostutii.com/blog/bangladesh-political-changes-2024-2026-job-exam-mcq/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"হোম","item":"https://www.prostutii.com"},{"@type":"ListItem","position":2,"name":"ব্লগ","item":"https://www.prostutii.com/blog"},{"@type":"ListItem","position":3,"name":"বাংলাদেশের সাম্প্রতিক রাজনৈতিক পরিবর্তন ২০২৪-২০২৬ | GK MCQ","item":"https://www.prostutii.com/blog/bangladesh-political-changes-2024-2026-job-exam-mcq/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"২০২৪ সালের জুলাই আন্দোলনের পর বাংলাদেশে কী পরিবর্তন হয়েছে?","acceptedAnswer":{"@type":"Answer","text":"জুলাই-আগস্টের বৈষম্যবিরোধী ছাত্র আন্দোলনের ফলে ৫ আগস্ট ২০২৪ সালে প্রধানমন্ত্রী শেখ হাসিনা পদত্যাগ করেন এবং দেশত্যাগ করেন। এরপর ৮ আগস্ট ড. মুহাম্মদ ইউনূসের নেতৃত্বে একটি অন্তর্বর্তীকালীন সরকার গঠিত হয়, যা রাষ্ট্রের বিভিন্ন খাতের সংস্কারের উদ্যোগ নেয়।"}},{"@type":"Question","name":"অন্তর্বর্তীকালীন সরকারের প্রধান উপদেষ্টা কে এবং কবে শপথ নেন?","acceptedAnswer":{"@type":"Answer","text":"অন্তর্বর্তীকালীন সরকারের প্রধান উপদেষ্টা হলেন নোবেল বিজয়ী অর্থনীতিবিদ ড. মুহাম্মদ ইউনূস। তিনি ৮ আগস্ট ২০২৪ সালে বঙ্গভবনে রাষ্ট্রপতি মোঃ সাহাবুদ্দিনের কাছে শপথ গ্রহণ করেন।"}},{"@type":"Question","name":"সংবিধান সংস্কার কমিশন এবং নির্বাচনী সংস্কার কমিশনের প্রধান কে?","acceptedAnswer":{"@type":"Answer","text":"সংবিধান সংস্কার কমিশনের প্রধান হিসেবে দায়িত্ব পালন করছেন অধ্যাপক ড. আলী রীয়াজ। অন্যদিকে, নির্বাচনী সংস্কার কমিশনের প্রধান হিসেবে দায়িত্বে আছেন ড. বদিউল আলম মজুমদার।"}},{"@type":"Question","name":"অন্তর্বর্তীকালীন সরকার মোট কয়টি সংস্কার কমিশন গঠন করেছে?","acceptedAnswer":{"@type":"Answer","text":"রাষ্ট্রের গুরুত্বপূর্ণ খাতগুলোর সংস্কারের জন্য সরকার প্রাথমিকভাবে ৬টি প্রধান সংস্কার কমিশন গঠন করেছে। এগুলো হলো: সংবিধান, নির্বাচন, পুলিশ, বিচার বিভাগ, দুর্নীতি দমন (দুদক) এবং জনপ্রশাসন সংস্কার কমিশন।"}},{"@type":"Question","name":"চাকরির পরীক্ষার জন্য জুলাই আন্দোলনের কোন তারিখগুলো সবচেয়ে গুরুত্বপূর্ণ?","acceptedAnswer":{"@type":"Answer","text":"চাকরির পরীক্ষার জন্য ১৬ জুলাই (আবু সাঈদের শাহাদাত), ১৮ জুলাই (কমপ্লিট শাটডাউন), ৩ আগস্ট (এক দফা দাবি), ৫ আগস্ট (সরকারের পতন) এবং ৮ আগস্ট (নতুন সরকারের শপথ) তারিখগুলো সবচেয়ে গুরুত্বপূর্ণ।"}}]}]}
