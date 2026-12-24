@@ -43,52 +43,17 @@
     <link rel="icon" type="image/png" sizes="192x192" href="/android-chrome-192x192.png" />
     <link rel="icon" type="image/png" sizes="512x512" href="/android-chrome-512x512.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="/global-brand/apple-touch-icon.png" />
-    <meta name="theme-color" content="#07111F" />
-    <script>
-      (function () {
-        var KEY = "prostuti-theme";
-        var mode = "dark";
-        try {
-          var saved = localStorage.getItem(KEY);
-          if (saved === "light" || saved === "dark" || saved === "system") {
-            mode = saved;
-          }
-        } catch (e) {}
-        var resolved = mode;
-        if (mode === "system") {
-          try {
-            resolved = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
-          } catch (e) {
-            resolved = "dark";
-          }
-        }
-        var root = document.documentElement;
-        root.classList.remove("light", "dark");
-        root.classList.add(resolved);
-        root.style.colorScheme = resolved;
-        var meta = document.querySelector('meta[name="theme-color"]');
-        if (meta) {
-          meta.setAttribute("content", resolved === "light" ? "#F5F8F7" : "#07111F");
-        }
-      })();
-    </script>
+    <meta name="theme-color" content="#F3F5F9" />
+    
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     
     <!-- Fonts (non-render-blocking load) -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Source+Sans+3:wght@400;600&family=Source+Serif+4:wght@600;700&display=swap"
-      media="print"
-      onload="this.media='all'"
-    />
+    
     <noscript>
-      <link
-        rel="stylesheet"
-        href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Source+Sans+3:wght@400;600&family=Source+Serif+4:wght@600;700&display=swap"
-      />
+      
     </noscript>
 
     <!-- Schema.org JSON-LD -->
@@ -127,6 +92,12 @@
           g.src = 'https://www.googletagmanager.com/gtag/js?id=G-MJQ71SDNW3';
           document.head.appendChild(g);
 
+          var ads = document.createElement('script');
+          ads.async = true;
+          ads.crossOrigin = 'anonymous';
+          ads.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2866629348676696';
+          document.head.appendChild(ads);
+
           if (!isGlobalPath) {
             var f = document.createElement('script');
             f.async = true;
@@ -151,23 +122,65 @@
 
     <!-- Google AdSense -->
     <meta name="google-adsense-account" content="ca-pub-2866629348676696">
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2866629348676696" crossorigin="anonymous"></script>
-    <script type="module" crossorigin src="/assets/index-CHkRPK18.js"></script>
-    <link rel="modulepreload" crossorigin href="/assets/react-core-V40oIvII.js">
-    <link rel="modulepreload" crossorigin href="/assets/ui-icons-BHybjbwo.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-CCSQF8xd.css">
+    <script type="module" crossorigin src="/assets/index-CGki5rtk.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/react-core-Cb8mft03.js">
+    <link rel="preload" as="font" type="font/woff2" href="/assets/bricolage-grotesque-latin-700-normal-gtcctNPv.woff2" crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href="/assets/atkinson-hyperlegible-next-latin-400-normal-FfmJh7DR.woff2" crossorigin />
+    <style id="global-critical-css">
+      html,body{margin:0;background:#FFFFFF;color:#14213D;font-family:'Atkinson Hyperlegible Next',system-ui,-apple-system,sans-serif;}
+      .global-root{--ink:#14213D;--ink-soft:#4A5570;--paper:#FFFFFF;--mist:#F3F5F9;--line:#D5DAE5;--action:#F2A93B;--accent:#00695F;--tint:#DDF3EF;color:var(--ink);background:var(--paper);}
+      .g-ssg-hdr{background:#FFFFFF;border-bottom:1px solid #D5DAE5;height:64px;display:flex;align-items:center;}
+      .g-ssg-wrap{max-width:1180px;width:100%;margin:0 auto;padding:0 16px;box-sizing:border-box;}
+      .g-ssg-hero{background:#F3F5F9;border-bottom:1px solid #D5DAE5;padding:40px 0;}
+      .g-ssg-h1{font-family:'Bricolage Grotesque',system-ui,sans-serif;font-size:clamp(2rem,5vw,3rem);font-weight:700;line-height:1.12;color:#14213D;margin:0 0 14px 0;max-width:20ch;letter-spacing:-0.02em;}
+      .g-ssg-sub{margin:0 0 24px 0;font-size:1.125rem;line-height:1.65;color:#4A5570;max-width:42ch;}
+      .g-ssg-stats{display:flex;flex-wrap:wrap;gap:12px 24px;padding-top:8px;font-size:0.9375rem;color:#14213D;}
+      @media(min-width:1024px){.g-ssg-hero{padding:64px 0;}.g-ssg-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center;}}
+    </style>
+    <link rel="stylesheet" crossorigin href="/assets/index-CCSQF8xd.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" crossorigin href="/assets/index-CCSQF8xd.css"></noscript>
   <script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://www.prostutii.com/global/#organization","name":"Prostutii Global","url":"https://www.prostutii.com/global/","logo":{"@type":"ImageObject","url":"https://www.prostutii.com/global-brand/icon-512.png","width":512,"height":512}}</script>
   </head>
   <body>
     
     <div id="root">
-<main id="main-content">
-      <h1>Start a healthcare career in the US</h1>
-      <p>Plain-English guides to training, certification, state rules and pay. Each guide shows its sources and the date we last checked them.</p>
-      <ul><li><a href="/global/dental-assistant/">Dental Assistant</a></li><li><a href="/global/pharmacy-technician/">Pharmacy Technician</a></li><li><a href="/global/phlebotomy/">Phlebotomy</a></li></ul>
-      <ul><li><a href="/global/dental-assistant/how-to-become-a-dental-assistant-step-by-step-guide/">How to Become a Dental Assistant: Step-by-Step Guide</a></li><li><a href="/global/dental-assistant/how-long-does-it-take-to-become-a-dental-assistant/">How Long Does It Take to Become a Dental Assistant?</a></li><li><a href="/global/dental-assistant/how-to-become-a-dental-assistant-with-no-experience/">How to Become a Dental Assistant With No Experience</a></li><li><a href="/global/dental-assistant/how-much-does-dental-assistant-school-cost/">How Much Does Dental Assistant School Cost?</a></li><li><a href="/global/dental-assistant/online-vs-in-person-dental-assistant-programs/">Online vs In-Person Dental Assistant Programs</a></li><li><a href="/global/dental-assistant/cda-vs-rda-what-is-the-difference/">CDA vs RDA: What Is the Difference?</a></li><li><a href="/global/dental-assistant/certified-vs-non-certified-dental-assistant-pay/">Certified vs Non-Certified Dental Assistant Pay</a></li><li><a href="/global/dental-assistant/dental-assistant-vs-dental-hygienist/">Dental Assistant vs Dental Hygienist</a></li><li><a href="/global/dental-assistant/how-much-do-dental-assistants-make/">How Much Do Dental Assistants Make?</a></li><li><a href="/global/dental-assistant/dental-assistant-salary-in-texas/">Dental Assistant Salary in Texas</a></li><li><a href="/global/dental-assistant/dental-assistant-salary-in-california/">Dental Assistant Salary in California</a></li><li><a href="/global/dental-assistant/dental-assistant-salary-in-florida/">Dental Assistant Salary in Florida</a></li><li><a href="/global/dental-assistant/dental-assistant-salary-in-new-york/">Dental Assistant Salary in New York</a></li><li><a href="/global/dental-assistant/highest-paying-states-for-dental-assistants/">Highest Paying States for Dental Assistants</a></li><li><a href="/global/dental-assistant/can-dental-assistants-make-30-an-hour/">Can Dental Assistants Make $30 an Hour?</a></li><li><a href="/global/dental-assistant/is-dental-assisting-a-good-career/">Is Dental Assisting a Good Career?</a></li><li><a href="/global/dental-assistant/what-does-a-dental-assistant-do/">What Does a Dental Assistant Do?</a></li><li><a href="/global/dental-assistant/how-to-get-cda-certified/">How to Get CDA Certified</a></li><li><a href="/global/dental-assistant/danb-cda-exam-study-plan/">DANB CDA Exam Study Plan</a></li><li><a href="/global/dental-assistant/nelda-certification-explained/">NELDA Certification Explained</a></li><li><a href="/global/dental-assistant/dental-radiography-certification-for-assistants/">Dental Radiography Certification for Assistants</a></li><li><a href="/global/dental-assistant/what-is-an-expanded-functions-dental-assistant/">What Is an Expanded Functions Dental Assistant?</a></li><li><a href="/global/dental-assistant/how-to-become-a-dental-assistant-in-ohio/">How to Become a Dental Assistant in Ohio</a></li><li><a href="/global/dental-assistant/how-to-become-a-dental-assistant-in-new-york/">How to Become a Dental Assistant in New York</a></li><li><a href="/global/dental-assistant/how-to-become-a-dental-assistant-in-illinois/">How to Become a Dental Assistant in Illinois</a></li><li><a href="/global/dental-assistant/how-to-become-a-dental-assistant-in-georgia/">How to Become a Dental Assistant in Georgia</a></li><li><a href="/global/dental-assistant/how-to-become-a-dental-assistant-in-pennsylvania/">How to Become a Dental Assistant in Pennsylvania</a></li><li><a href="/global/dental-assistant/how-to-become-a-dental-assistant-in-washington/">How to Become a Dental Assistant in Washington</a></li><li><a href="/global/dental-assistant/how-to-become-a-dental-assistant-in-arizona/">How to Become a Dental Assistant in Arizona</a></li><li><a href="/global/dental-assistant/accredited-dental-assistant-programs-how-to-check/">Accredited Dental Assistant Programs: How to Check</a></li><li><a href="/global/dental-assistant/dental-assistant-externship-guide/">Dental Assistant Externship Guide</a></li><li><a href="/global/dental-assistant/dental-assistant-skills-employers-look-for/">Dental Assistant Skills Employers Look For</a></li><li><a href="/global/dental-assistant/dental-assistant-resume-with-no-experience/">Dental Assistant Resume With No Experience</a></li><li><a href="/global/dental-assistant/dental-assistant-interview-questions/">Dental Assistant Interview Questions</a></li><li><a href="/global/dental-assistant/dental-assistant-to-hygienist-how-to-move-up/">Dental Assistant to Hygienist: How to Move Up</a></li><li><a href="/global/dental-assistant/dental-terminology-every-new-assistant-should-know/">Dental Terminology Every New Assistant Should Know</a></li><li><a href="/global/dental-assistant/infection-control-basics-for-dental-assistants/">Infection Control Basics for Dental Assistants</a></li><li><a href="/global/pharmacy-technician/how-to-become-a-pharmacy-technician/">How to Become a Pharmacy Technician</a></li><li><a href="/global/pharmacy-technician/how-long-does-it-take-to-become-a-pharmacy-technician/">How Long Does It Take to Become a Pharmacy Technician?</a></li><li><a href="/global/pharmacy-technician/how-much-does-it-cost-to-become-a-pharmacy-technician/">How Much Does It Cost to Become a Pharmacy Technician?</a></li><li><a href="/global/pharmacy-technician/how-much-does-a-pharmacy-technician-make/">How Much Does a Pharmacy Technician Make?</a></li><li><a href="/global/pharmacy-technician/pharmacy-technician-salary-in-texas/">Pharmacy Technician Salary in Texas</a></li><li><a href="/global/pharmacy-technician/pharmacy-technician-salary-in-california/">Pharmacy Technician Salary in California</a></li><li><a href="/global/pharmacy-technician/pharmacy-technician-salary-in-florida/">Pharmacy Technician Salary in Florida</a></li><li><a href="/global/pharmacy-technician/pharmacy-technician-salary-in-new-york/">Pharmacy Technician Salary in New York</a></li><li><a href="/global/pharmacy-technician/retail-vs-hospital-pharmacy-technician-pay/">Retail vs Hospital Pharmacy Technician Pay</a></li><li><a href="/global/pharmacy-technician/ptcb-vs-excpt-which-certification/">PTCB vs ExCPT: Which Certification?</a></li><li><a href="/global/pharmacy-technician/how-to-get-ptcb-certified/">How to Get PTCB Certified</a></li><li><a href="/global/pharmacy-technician/ptce-study-plan-8-weeks/">PTCE Study Plan: 8 Weeks</a></li><li><a href="/global/pharmacy-technician/pharmacy-math-for-technicians/">Pharmacy Math for Technicians</a></li><li><a href="/global/pharmacy-technician/pharmacy-sig-codes-cheat-sheet/">Pharmacy Sig Codes Cheat Sheet</a></li><li><a href="/global/pharmacy-technician/federal-pharmacy-law-for-technicians/">Federal Pharmacy Law for Technicians</a></li><li><a href="/global/pharmacy-technician/how-to-become-a-pharmacy-technician-in-texas/">How to Become a Pharmacy Technician in Texas</a></li><li><a href="/global/pharmacy-technician/how-to-become-a-pharmacy-technician-in-california/">How to Become a Pharmacy Technician in California</a></li><li><a href="/global/pharmacy-technician/how-to-become-a-pharmacy-technician-in-florida/">How to Become a Pharmacy Technician in Florida</a></li><li><a href="/global/pharmacy-technician/how-to-become-a-pharmacy-technician-in-new-york/">How to Become a Pharmacy Technician in New York</a></li><li><a href="/global/pharmacy-technician/how-to-become-a-pharmacy-technician-in-ohio/">How to Become a Pharmacy Technician in Ohio</a></li><li><a href="/global/pharmacy-technician/how-to-become-a-pharmacy-technician-in-illinois/">How to Become a Pharmacy Technician in Illinois</a></li><li><a href="/global/pharmacy-technician/how-to-become-a-pharmacy-technician-in-georgia/">How to Become a Pharmacy Technician in Georgia</a></li><li><a href="/global/pharmacy-technician/how-to-become-a-pharmacy-technician-in-pennsylvania/">How to Become a Pharmacy Technician in Pennsylvania</a></li><li><a href="/global/pharmacy-technician/online-pharmacy-technician-programs-how-to-choose/">Online Pharmacy Technician Programs: How to Choose</a></li><li><a href="/global/pharmacy-technician/can-you-become-a-pharmacy-tech-without-school/">Can You Become a Pharmacy Tech Without School?</a></li><li><a href="/global/pharmacy-technician/employers-that-train-pharmacy-technicians/">Employers That Train Pharmacy Technicians</a></li><li><a href="/global/pharmacy-technician/remote-pharmacy-technician-work-explained/">Remote Pharmacy Technician Work Explained</a></li><li><a href="/global/pharmacy-technician/what-does-a-pharmacy-technician-do/">What Does a Pharmacy Technician Do?</a></li><li><a href="/global/pharmacy-technician/is-pharmacy-technician-a-good-career/">Is Pharmacy Technician a Good Career?</a></li><li><a href="/global/pharmacy-technician/pharmacy-technician-career-advancement/">Pharmacy Technician Career Advancement</a></li><li><a href="/global/pharmacy-technician/sterile-compounding-technician-guide/">Sterile Compounding Technician Guide</a></li><li><a href="/global/pharmacy-technician/pharmacy-technician-interview-questions/">Pharmacy Technician Interview Questions</a></li><li><a href="/global/pharmacy-technician/pharmacy-technician-resume-with-no-experience/">Pharmacy Technician Resume With No Experience</a></li><li><a href="/global/pharmacy-technician/top-drugs-how-technicians-can-memorize-them/">Top Drugs: How Technicians Can Memorize Them</a></li><li><a href="/global/pharmacy-technician/how-to-renew-your-cpht/">How to Renew Your CPhT</a></li><li><a href="/global/phlebotomy/how-long-does-it-take-to-become-a-phlebotomist/">How Long Does It Take to Become a Phlebotomist?</a></li><li><a href="/global/phlebotomy/how-to-become-a-phlebotomist/">How to Become a Phlebotomist</a></li><li><a href="/global/phlebotomy/how-much-does-it-cost-to-become-a-phlebotomist/">How Much Does It Cost to Become a Phlebotomist?</a></li><li><a href="/global/phlebotomy/how-to-become-a-phlebotomist-in-texas/">How to Become a Phlebotomist in Texas</a></li><li><a href="/global/phlebotomy/how-to-become-a-phlebotomist-in-california/">How to Become a Phlebotomist in California</a></li><li><a href="/global/phlebotomy/how-to-become-a-phlebotomist-in-florida/">How to Become a Phlebotomist in Florida</a></li><li><a href="/global/phlebotomy/how-to-become-a-phlebotomist-in-pennsylvania/">How to Become a Phlebotomist in Pennsylvania</a></li><li><a href="/global/phlebotomy/how-to-become-a-phlebotomist-in-illinois/">How to Become a Phlebotomist in Illinois</a></li><li><a href="/global/phlebotomy/how-to-become-a-phlebotomist-in-new-york/">How to Become a Phlebotomist in New York</a></li><li><a href="/global/phlebotomy/how-to-become-a-phlebotomist-in-washington/">How to Become a Phlebotomist in Washington</a></li><li><a href="/global/phlebotomy/how-to-become-a-phlebotomist-in-louisiana/">How to Become a Phlebotomist in Louisiana</a></li><li><a href="/global/phlebotomy/how-to-become-a-phlebotomist-in-nevada/">How to Become a Phlebotomist in Nevada</a></li><li><a href="/global/phlebotomy/how-to-become-a-mobile-phlebotomist/">How to Become a Mobile Phlebotomist</a></li><li><a href="/global/phlebotomy/phlebotomy-certifications-compared/">Phlebotomy Certifications Compared</a></li><li><a href="/global/phlebotomy/how-much-do-phlebotomists-make/">How Much Do Phlebotomists Make?</a></li><li><a href="/global/phlebotomy/travel-phlebotomist-requirements-and-pay/">Travel Phlebotomist: Requirements and Pay</a></li><li><a href="/global/phlebotomy/online-phlebotomy-classes-what-to-check/">Online Phlebotomy Classes: What to Check</a></li><li><a href="/global/phlebotomy/is-phlebotomy-hard/">Is Phlebotomy Hard?</a></li><li><a href="/global/phlebotomy/order-of-draw-explained/">Order of Draw Explained</a></li><li><a href="/global/phlebotomy/phlebotomy-tube-colors-guide/">Phlebotomy Tube Colors Guide</a></li><li><a href="/global/phlebotomy/phlebotomy-exam-study-plan/">Phlebotomy Exam Study Plan</a></li><li><a href="/global/phlebotomy/phlebotomist-vs-medical-assistant/">Phlebotomist vs Medical Assistant</a></li><li><a href="/global/phlebotomy/phlebotomist-interview-questions/">Phlebotomist Interview Questions</a></li><li><a href="/global/phlebotomy/phlebotomy-resume-with-no-experience/">Phlebotomy Resume With No Experience</a></li><li><a href="/global/phlebotomy/is-phlebotomy-a-good-career/">Is Phlebotomy a Good Career?</a></li><li><a href="/global/dental-assistant/how-to-become-a-dental-assistant-in-texas/">How to Become a Dental Assistant in Texas</a></li><li><a href="/global/dental-assistant/how-to-become-a-dental-assistant-in-florida/">How to Become a Dental Assistant in Florida</a></li><li><a href="/global/dental-assistant/how-to-become-a-dental-assistant-in-california/">How to Become a Dental Assistant in California</a></li></ul>
-    </main>
-    <footer><a href="/global/comptia-security/">IT Certifications</a></footer>
+<div class="global-root" style="min-height:100vh;display:flex;flex-direction:column;">
+      <header class="g-ssg-hdr">
+        <div class="g-ssg-wrap" style="display:flex;align-items:center;justify-content:space-between;">
+          <a href="/global/" style="display:inline-flex;align-items:center;gap:8px;text-decoration:none;color:#14213D;font-weight:700;font-size:1.125rem;">
+            <img src="/global-brand/logo.svg" alt="Prostutii Global" width="144" height="32" style="height:28px;width:auto;" />
+          </a>
+          <nav aria-label="Primary" style="display:flex;gap:18px;font-size:0.9375rem;font-weight:600;">
+            <a href="/global/guides/" style="color:#14213D;text-decoration:none;">All guides</a>
+            <a href="/global/states/" style="color:#14213D;text-decoration:none;">State rules</a>
+            <a href="/global/search/" style="color:#14213D;text-decoration:none;">Search</a>
+          </nav>
+        </div>
+      </header>
+      <main id="main-content" style="flex:1;">
+        <section class="g-ssg-hero">
+          <div class="g-ssg-wrap">
+            <div class="g-ssg-grid">
+              <div>
+                <h1 class="g-ssg-h1">Start a healthcare career in the US</h1>
+                <p class="g-ssg-sub">Plain-English guides to training, certification, state rules, and pay. Each guide shows its sources and the date we last checked them.</p>
+                <div class="g-ssg-stats">
+                  <div><strong>100 Guides</strong><div style="color:#4A5570;font-size:0.875rem;">Published</div></div>
+                  <div><strong>3 Careers</strong><div style="color:#4A5570;font-size:0.875rem;">Covered</div></div>
+                  <div><strong>Sources on</strong><div style="color:#4A5570;font-size:0.875rem;">every guide</div></div>
+                </div>
+              </div>
+              <div style="background:#FFFFFF;border:1px solid #D5DAE5;border-radius:14px;padding:20px;">
+                <div style="font-weight:700;font-size:0.9375rem;margin-bottom:10px;">Choose a career</div>
+                <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;">
+                  <a href="/global/dental-assistant/" style="display:flex;align-items:center;justify-content:center;padding:12px;border:1px solid #D5DAE5;border-radius:8px;color:#14213D;font-weight:700;text-decoration:none;font-size:0.9375rem;">Dental Assistant</a><a href="/global/pharmacy-technician/" style="display:flex;align-items:center;justify-content:center;padding:12px;border:1px solid #D5DAE5;border-radius:8px;color:#14213D;font-weight:700;text-decoration:none;font-size:0.9375rem;">Pharmacy Technician</a><a href="/global/phlebotomy/" style="display:flex;align-items:center;justify-content:center;padding:12px;border:1px solid #D5DAE5;border-radius:8px;color:#14213D;font-weight:700;text-decoration:none;font-size:0.9375rem;">Phlebotomy</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
     </div>
   </body>
 </html>
