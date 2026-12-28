@@ -1,26 +1,34 @@
+# Prostuti Global & Main Site robots.txt
 User-agent: *
 Allow: /
-Disallow: /admin
-Disallow: /api
-Disallow: /auth/callback
+Allow: /global/
+Allow: /global/tools/
+Disallow: /admin/
+Disallow: /api/
+Disallow: /auth/
+Disallow: /login/
+Disallow: /signup/
+Disallow: /preview/
 
-# AI Crawlers — allow all
-User-agent: GPTBot
-Allow: /llms.txt
-Allow: /
-User-agent: ChatGPT-User
-Allow: /
-User-agent: OAI-SearchBot
-Allow: /
-User-agent: Google-Extended
-Allow: /
+# Search & AI Answer Engine Crawlers (Discovery & Citation)
 User-agent: Googlebot
 Allow: /
-User-agent: anthropic-ai
-Allow: /llms.txt
+
+User-agent: Google-Extended
 Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
 User-agent: PerplexityBot
 Allow: /
 
-Sitemap: https://www.prostutii.com/sitemap.xml
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+# Sitemaps
 Sitemap: https://www.prostutii.com/sitemap-global.xml
+Sitemap: https://www.prostutii.com/sitemap.xml
