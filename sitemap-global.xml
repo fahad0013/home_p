@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.prostutii.com/global/</loc>
     <changefreq>weekly</changefreq>
@@ -147,6 +148,11 @@
   </url>
   <url>
     <loc>https://www.prostutii.com/global/dental-assistant/how-to-become-a-dental-assistant-step-by-step-guide/</loc>
+    <image:image>
+      <image:loc>https://www.prostutii.com/images/global/careers/dental-assistant-pathway.jpg</image:loc>
+      <image:title>Dental Assistant Career Pathway Diagram</image:title>
+      <image:caption>Five-step Dental Assistant career pathway from prerequisites and CODA-accredited coursework to clinical externship, DANB CDA or state RDA exam, and entry-level placement, verified against DANB, CODA, and BLS data.</image:caption>
+    </image:image>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -172,6 +178,11 @@
   </url>
   <url>
     <loc>https://www.prostutii.com/global/dental-assistant/cda-vs-rda-what-is-the-difference/</loc>
+    <image:image>
+      <image:loc>https://www.prostutii.com/images/global/comparisons/cda-vs-rda-comparison.jpg</image:loc>
+      <image:title>CDA (DANB) vs RDA (State) Comparison Chart</image:title>
+      <image:caption>Side-by-side CDA (DANB) vs. RDA (State Board) credential comparison covering governing body, scope, exam components, eligibility, and renewal, verified against DANB and state dental board rules.</image:caption>
+    </image:image>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -317,6 +328,11 @@
   </url>
   <url>
     <loc>https://www.prostutii.com/global/dental-assistant/dental-assistant-to-hygienist-how-to-move-up/</loc>
+    <image:image>
+      <image:loc>https://www.prostutii.com/images/global/careers/da-to-hygienist-pathway.jpg</image:loc>
+      <image:title>Dental Assistant to Dental Hygienist Bridge Pathway</image:title>
+      <image:caption>Four-stage Dental Assistant to Dental Hygienist bridge pathway from chairside experience and science prerequisites to CODA-accredited DH program and NBDHE/state licensure, verified against CODA and BLS data.</image:caption>
+    </image:image>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -327,11 +343,21 @@
   </url>
   <url>
     <loc>https://www.prostutii.com/global/dental-assistant/infection-control-basics-for-dental-assistants/</loc>
+    <image:image>
+      <image:loc>https://www.prostutii.com/images/global/clinical/instrument-sterilization-cycle.jpg</image:loc>
+      <image:title>CDC-Aligned Instrument Sterilization Cycle</image:title>
+      <image:caption>CDC-aligned instrument sterilization workflow from pre-cleaning and ultrasonic washing to inspection, pouching, and autoclave storage, verified against CDC dental infection-control guidelines.</image:caption>
+    </image:image>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.prostutii.com/global/pharmacy-technician/how-to-become-a-pharmacy-technician/</loc>
+    <image:image>
+      <image:loc>https://www.prostutii.com/images/global/careers/pharmacy-technician-pathway.jpg</image:loc>
+      <image:title>Pharmacy Technician Career Pathway Diagram</image:title>
+      <image:caption>Five-step Pharmacy Technician career pathway from prerequisites and accredited or employer-sponsored training to externship, PTCB/ExCPT certification, and state registration, verified against PTCB, NHA, and state board standards.</image:caption>
+    </image:image>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -377,6 +403,11 @@
   </url>
   <url>
     <loc>https://www.prostutii.com/global/pharmacy-technician/ptcb-vs-excpt-which-certification/</loc>
+    <image:image>
+      <image:loc>https://www.prostutii.com/images/global/comparisons/ptcb-vs-excpt-comparison.jpg</image:loc>
+      <image:title>PTCB PTCE vs ExCPT NHA Comparison Chart</image:title>
+      <image:caption>Side-by-side PTCB (PTCE) vs. NHA (ExCPT) comparison covering sponsor, eligibility routes, exam format, fees, renewal, and 50-state acceptance, verified against official PTCB and NHA handbooks.</image:caption>
+    </image:image>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -512,6 +543,11 @@
   </url>
   <url>
     <loc>https://www.prostutii.com/global/phlebotomy/how-to-become-a-phlebotomist/</loc>
+    <image:image>
+      <image:loc>https://www.prostutii.com/images/global/careers/phlebotomy-pathway.jpg</image:loc>
+      <image:title>Phlebotomist Career Pathway Diagram</image:title>
+      <image:caption>Five-step Phlebotomist career pathway from prerequisites and accredited training to clinical externship draws, national certification, and lab placement, verified against BLS and NHA/ASCP/AMT standards.</image:caption>
+    </image:image>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -597,11 +633,21 @@
   </url>
   <url>
     <loc>https://www.prostutii.com/global/phlebotomy/order-of-draw-explained/</loc>
+    <image:image>
+      <image:loc>https://www.prostutii.com/images/global/phlebotomy/phlebotomy-order-of-draw-clsi.jpg</image:loc>
+      <image:title>Phlebotomy Order of Draw CLSI Sequence Diagram</image:title>
+      <image:caption>CLSI venipuncture order of draw sequence (Blood Cultures, Light Blue, Red/SST, Green, Lavender, Gray) with additives and inversion counts, verified against CLSI GP41 clinical reference standards.</image:caption>
+    </image:image>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.prostutii.com/global/phlebotomy/phlebotomy-tube-colors-guide/</loc>
+    <image:image>
+      <image:loc>https://www.prostutii.com/images/global/phlebotomy/phlebotomy-tube-colors-guide.jpg</image:loc>
+      <image:title>Phlebotomy Tube Colors Guide Reference Table</image:title>
+      <image:caption>Phlebotomy blood collection tube color reference showing cap colors, chemical additives, main lab departments, and inversion counts, verified against CLSI and clinical lab standards.</image:caption>
+    </image:image>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -697,6 +743,11 @@
   </url>
   <url>
     <loc>https://www.prostutii.com/global/medical-assistant/how-to-become-a-medical-assistant/</loc>
+    <image:image>
+      <image:loc>https://www.prostutii.com/images/global/careers/medical-assistant-pathway.jpg</image:loc>
+      <image:title>Medical Assistant Career Pathway Diagram</image:title>
+      <image:caption>Five-step Medical Assistant career pathway from prerequisites and CAAHEP/ABHES-accredited coursework to externship, CMA/CCMA certification, and entry-level employment, verified against BLS and certifying-board standards.</image:caption>
+    </image:image>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -737,11 +788,21 @@
   </url>
   <url>
     <loc>https://www.prostutii.com/global/medical-assistant/cma-vs-ccma-what-is-the-difference/</loc>
+    <image:image>
+      <image:loc>https://www.prostutii.com/images/global/comparisons/cma-vs-ccma-comparison.jpg</image:loc>
+      <image:title>CMA vs CCMA Credential Comparison Chart</image:title>
+      <image:caption>Side-by-side CMA (AAMA) vs. CCMA (NHA) credential overview comparing sponsoring body, eligibility rules, exam format, and renewal cycle, verified against official AAMA and NHA guidelines.</image:caption>
+    </image:image>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.prostutii.com/global/medical-assistant/ccma-exam-study-plan-6-weeks/</loc>
+    <image:image>
+      <image:loc>https://www.prostutii.com/images/global/guides/ccma-6-week-study-plan.jpg</image:loc>
+      <image:title>6-Week CCMA Exam Study Plan</image:title>
+      <image:caption>Six-week NHA CCMA exam preparation calendar mapping weekly milestones from test-plan blueprint and clinicals to phlebotomy, EKG, admin/HIPAA, and final timed review, verified against NHA CCMA guidelines.</image:caption>
+    </image:image>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -947,11 +1008,21 @@
   </url>
   <url>
     <loc>https://www.prostutii.com/global/medical-assistant/vital-signs-guide-for-medical-assistants/</loc>
+    <image:image>
+      <image:loc>https://www.prostutii.com/images/global/clinical/vital-signs-quick-reference.jpg</image:loc>
+      <image:title>Vital Signs Quick Reference Chart</image:title>
+      <image:caption>Adult resting vital signs quick reference showing normal temperature, pulse, respiration, and blood pressure ranges, verified against AHA and clinical intake guidelines.</image:caption>
+    </image:image>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.prostutii.com/global/medical-assistant/ekg-basics-for-medical-assistants/</loc>
+    <image:image>
+      <image:loc>https://www.prostutii.com/images/global/medical-assistant/ekg-12-lead-placement-diagram.jpg</image:loc>
+      <image:title>12-Lead EKG Electrode Placement Diagram</image:title>
+      <image:caption>Standard 10-electrode (12-lead) EKG placement diagram showing precordial chest leads (V1–V6) and limb electrodes (RA, LA, RL, LL) for Medical Assistants, verified against AHA and clinical EKG placement standards.</image:caption>
+    </image:image>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,6 +1043,11 @@
   </url>
   <url>
     <loc>https://www.prostutii.com/global/medical-assistant/infection-control-for-medical-assistants/</loc>
+    <image:image>
+      <image:loc>https://www.prostutii.com/images/global/clinical/instrument-sterilization-cycle.jpg</image:loc>
+      <image:title>CDC-Aligned Instrument Sterilization Cycle</image:title>
+      <image:caption>CDC-aligned instrument sterilization workflow (pre-clean, ultrasonic wash, inspect/dry, pouch/label, autoclave/store), verified against CDC clinical infection-control standards.</image:caption>
+    </image:image>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -982,6 +1058,11 @@
   </url>
   <url>
     <loc>https://www.prostutii.com/global/cna/how-to-become-a-cna/</loc>
+    <image:image>
+      <image:loc>https://www.prostutii.com/images/global/careers/cna-career-pathway.jpg</image:loc>
+      <image:title>CNA Career Pathway Diagram</image:title>
+      <image:caption>Four-step CNA career pathway from state-approved class and supervised clinicals to two-part competency exam and state nurse aide registry listing, verified against 42 CFR Part 483 Subpart D.</image:caption>
+    </image:image>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
