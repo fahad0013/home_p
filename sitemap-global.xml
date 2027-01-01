@@ -418,6 +418,11 @@
   </url>
   <url>
     <loc>https://www.prostutii.com/global/pharmacy-technician/ptce-study-plan-8-weeks/</loc>
+    <image:image>
+      <image:loc>https://www.prostutii.com/images/global/guides/ptce-8-week-study-plan.jpg</image:loc>
+      <image:title>8-Week PTCE Exam Study Plan</image:title>
+      <image:caption>Eight-week PTCB PTCE study schedule mapping weekly milestones from blueprint review and Top 200 medications to pharmacy math, federal law, USP compounding, and mock exams.</image:caption>
+    </image:image>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -658,6 +663,11 @@
   </url>
   <url>
     <loc>https://www.prostutii.com/global/phlebotomy/phlebotomist-vs-medical-assistant/</loc>
+    <image:image>
+      <image:loc>https://www.prostutii.com/images/global/comparisons/phlebotomist-vs-ma-comparison.jpg</image:loc>
+      <image:title>Phlebotomist vs Medical Assistant Comparison</image:title>
+      <image:caption>Side-by-side comparison of phlebotomist and medical assistant scope of practice, training length, work settings, and national credentials (NHA, ASCP, AAMA, AMT) aligned with BLS data.</image:caption>
+    </image:image>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -753,6 +763,11 @@
   </url>
   <url>
     <loc>https://www.prostutii.com/global/medical-assistant/how-long-does-it-take-to-become-a-medical-assistant/</loc>
+    <image:image>
+      <image:loc>https://www.prostutii.com/images/global/guides/medical-assistant-timeline.jpg</image:loc>
+      <image:title>How Long Does It Take to Become a Medical Assistant Timeline</image:title>
+      <image:caption>Medical assistant training duration comparison covering certificate, diploma, and associate degree routes based on BLS Occupational Outlook Handbook and CAAHEP/ABHES program benchmarks.</image:caption>
+    </image:image>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -978,6 +993,11 @@
   </url>
   <url>
     <loc>https://www.prostutii.com/global/medical-assistant/medical-assistant-vs-cna/</loc>
+    <image:image>
+      <image:loc>https://www.prostutii.com/images/global/comparisons/ma-vs-cna-comparison.jpg</image:loc>
+      <image:title>Medical Assistant vs CNA Comparison</image:title>
+      <image:caption>Clinical role comparison between medical assistants and certified nursing assistants covering care settings, daily duties, supervision, training length, and credentials per BLS OOH data.</image:caption>
+    </image:image>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1068,6 +1088,11 @@
   </url>
   <url>
     <loc>https://www.prostutii.com/global/cna/how-long-does-it-take-to-become-a-cna/</loc>
+    <image:image>
+      <image:loc>https://www.prostutii.com/images/global/guides/cna-timeline.jpg</image:loc>
+      <image:title>How Long Does It Take to Become a CNA Timeline</image:title>
+      <image:caption>CNA training and certification timeline comparing accelerated, standard community college, and vocational semester routes under 42 CFR § 483.152 and state nurse aide registry rules.</image:caption>
+    </image:image>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1163,6 +1188,11 @@
   </url>
   <url>
     <loc>https://www.prostutii.com/global/cna/how-to-become-a-cna-in-florida/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.prostutii.com/global/cna/how-to-become-a-cna-in-georgia/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
