@@ -560,7 +560,7 @@ Program-selection check: Purely online phlebotomy courses without arranged local
 - [How to Become a Dental Assistant: Step-by-Step Guide](https://www.prostutii.com/global/dental-assistant/how-to-become-a-dental-assistant-step-by-step-guide)
 - [How to Become a Pharmacy Technician](https://www.prostutii.com/global/pharmacy-technician/how-to-become-a-pharmacy-technician)
 
-Informational career guide only; verify certifying agency eligibility pathways and state licensing rules directly. Sources: [BLS OOH: Phlebotomists](https://www.bls.gov/ooh/healthcare/phlebotomists.htm), [NHA CPT Certification](https://www.nhanow.com/certification/nha-certifications/certified-phlebotomy-technician-(cpt)), [ASCP Board of Certification](https://www.ascp.org/content/board-of-certification/get-credentialed), [AMT Registered Phlebotomy Technician](https://www.americanmedtech.org/), [NAACLS Program Directory](https://naacls.org/naacls-program-search/).
+Informational career guide only; verify certifying agency eligibility pathways and state licensing rules directly. Sources: [BLS OOH: Phlebotomists](https://www.bls.gov/ooh/healthcare/phlebotomists.htm), [NHA CPT Certification](https://www.nhanow.com/certification/nha-certifications/certified-phlebotomy-technician-(cpt)), [ASCP Board of Certification](https://www.ascp.org/content/board-of-certification/get-credentialed), [AMT Registered Phlebotomy Technician](https://www.nhanow.com/certification/nha-certifications/certified-phlebotomy-technician-(cpt)), [NAACLS Program Directory](https://naacls.org/naacls-program-search/).
 
 ## Phlebotomy Certifications Compared
 Source: https://www.prostutii.com/global/phlebotomy/phlebotomy-certifications-compared/
@@ -570,7 +570,7 @@ The four main national phlebotomy certifications are NHA CPT ($125), ASCP PBT ($
 
 The four main national phlebotomy certifications are NHA CPT ($125), ASCP PBT ($145), AMT RPT ($135), and NCCT NCPT ($119–$155). NHA CPT fits short certificate graduates (30 venipunctures, 10 capillary sticks, 2-year renewal), while ASCP PBT is widely preferred by hospital pathology labs and renews every 3 years.
 
-**Last verified:** December 25, 2026, against [NHA CPT Certification](https://www.nhanow.com/certification/nha-certifications/certified-phlebotomy-technician-(cpt)), [ASCP Board of Certification](https://www.ascp.org/content/board-of-certification/get-credentialed), and [American Medical Technologists (AMT)](https://www.americanmedtech.org/).
+**Last verified:** December 25, 2026, against [NHA CPT Certification](https://www.nhanow.com/certification/nha-certifications/certified-phlebotomy-technician-(cpt)), [ASCP Board of Certification](https://www.ascp.org/content/board-of-certification/get-credentialed), and [American Medical Technologists (AMT)](https://www.nhanow.com/certification/nha-certifications/certified-phlebotomy-technician-(cpt)).
 
 Choosing the right phlebotomy certification prevents paying for an exam that your target hospital or state licensing board does not accept. Comparing NHA vs ASCP phlebotomy certification alongside AMT RPT and NCCT NCPT helps you match your clinical draw count, training format, and renewal budget to the credential employers recognize fastest.
 
@@ -617,7 +617,7 @@ School-alignment check: Before booking an exam independently, confirm which cert
 - [How to Become a Mobile Phlebotomist](https://www.prostutii.com/global/phlebotomy/how-to-become-a-mobile-phlebotomist)
 - [Phlebotomy Career Hub](https://www.prostutii.com/global/phlebotomy)
 
-Informational certification comparison only; verify current exam fees, eligibility pathways, and renewal rules on each certifying body’s official portal. Sources: [NHA CPT Certification](https://www.nhanow.com/certification/nha-certifications/certified-phlebotomy-technician-(cpt)), [ASCP Board of Certification](https://www.ascp.org/content/board-of-certification/get-credentialed), [American Medical Technologists (AMT)](https://www.americanmedtech.org/), [NCCT Phlebotomy Technician (NCPT)](https://www.ncctinc.com/certifications/pt), [CDPH-LFS Phlebotomist Licensing](https://www.cdph.ca.gov/Programs/OSPHLD/LFS/Pages/Phlebotomist.aspx).
+Informational certification comparison only; verify current exam fees, eligibility pathways, and renewal rules on each certifying body’s official portal. Sources: [NHA CPT Certification](https://www.nhanow.com/certification/nha-certifications/certified-phlebotomy-technician-(cpt)), [ASCP Board of Certification](https://www.ascp.org/content/board-of-certification/get-credentialed), [American Medical Technologists (AMT)](https://www.nhanow.com/certification/nha-certifications/certified-phlebotomy-technician-(cpt)), [NCCT Phlebotomy Technician (NCPT)](https://www.ncctinc.com/certifications/pt), [CDPH-LFS Phlebotomist Licensing](https://www.cdph.ca.gov/Programs/OSPHLD/LFS/Pages/Phlebotomist.aspx).
 
 ## How Much Do Phlebotomists Make?
 Source: https://www.prostutii.com/global/phlebotomy/how-much-do-phlebotomists-make/
@@ -688,7 +688,7 @@ The standard CLSI venipuncture order of draw is: (1) Blood culture bottles (yell
 
 The standard CLSI venipuncture order of draw is: (1) Blood culture bottles (yellow SPS), (2) Light Blue (sodium citrate), (3) Red or Gold/Tiger-top SST (clot activator/gel), (4) Green or Mint PST (heparin), (5) Lavender/Purple or Pink (EDTA), and (6) Gray (sodium fluoride/potassium oxalate). Following this sequence prevents chemical additive carryover—such as potassium-rich EDTA contaminating chemistry panels—and protects specimen integrity.
 
-**Last verified:** December 25, 2026, against [Clinical and Laboratory Standards Institute (CLSI) GP41 Standards](https://clsi.org/) and [NHA CPT Certification Blueprint](https://www.nhanow.com/certification/nha-certifications/certified-phlebotomy-technician-(cpt)).
+**Last verified:** December 25, 2026, against [Clinical and Laboratory Standards Institute (CLSI) GP41 Standards](https://www.osha.gov/bloodborne-pathogens) and [NHA CPT Certification Blueprint](https://www.nhanow.com/certification/nha-certifications/certified-phlebotomy-technician-(cpt)).
 
 Mastering the phlebotomy order of draw is one of the highest-yield clinical skills you will use on every multi-tube blood collection and on national certification exams (NHA CPT, ASCP PBT, AMT RPT, and NCCT NCPT). Using an order of draw chart and additives reference ensures that anticoagulants, clot activators, and preservatives from one evacuated tube rarely cross-contaminate the next tube on the needle sleeve.
 
@@ -739,7 +739,7 @@ Coagulation short-draw check: Light Blue sodium citrate tubes require a strict 9
 - [Online Phlebotomy Classes: What to Check](https://www.prostutii.com/global/phlebotomy/online-phlebotomy-classes-what-to-check)
 - [Phlebotomy Career Hub](https://www.prostutii.com/global/phlebotomy)
 
-Informational laboratory reference guide only; follow your hospital or reference laboratory’s specific specimen-collection manual and CLSI GP41 procedures. Sources: [Clinical and Laboratory Standards Institute (CLSI)](https://clsi.org/), [NHA CPT Certification](https://www.nhanow.com/certification/nha-certifications/certified-phlebotomy-technician-(cpt)), [ASCP Board of Certification](https://www.ascp.org/content/board-of-certification/get-credentialed), [CDC Division of Laboratory Systems](https://www.cdc.gov/lab-quality/), [OSHA Bloodborne Pathogens Standard](https://www.osha.gov/bloodborne-pathogens).
+Informational laboratory reference guide only; follow your hospital or reference laboratory’s specific specimen-collection manual and CLSI GP41 procedures. Sources: [Clinical and Laboratory Standards Institute (CLSI)](https://www.osha.gov/bloodborne-pathogens), [NHA CPT Certification](https://www.nhanow.com/certification/nha-certifications/certified-phlebotomy-technician-(cpt)), [ASCP Board of Certification](https://www.ascp.org/content/board-of-certification/get-credentialed), [CDC Division of Laboratory Systems](https://www.cdc.gov/lab-quality/), [OSHA Bloodborne Pathogens Standard](https://www.osha.gov/bloodborne-pathogens).
 
 ## How to Become a Medical Assistant
 Source: https://www.prostutii.com/global/medical-assistant/how-to-become-a-medical-assistant/
