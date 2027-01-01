@@ -57,7 +57,51 @@
     </noscript>
 
     <!-- Schema.org JSON-LD -->
-    
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://www.prostutii.com/#website",
+          "name": "প্রস্তুতি (Prostuti)",
+          "alternateName": ["প্রস্তুতি", "Prostuti", "Prostutii"],
+          "url": "https://www.prostutii.com",
+          "inLanguage": "bn-BD",
+          "description": "Bangladesh's leading free government job exam preparation platform",
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": { "@type": "EntryPoint", "urlTemplate": "https://www.prostutii.com/exam?q={query}" },
+            "query-input": "required name=query"
+          }
+        },
+        {
+          "@type": "EducationalOrganization",
+          "@id": "https://www.prostutii.com/#org",
+          "name": "প্রস্তুতি (Prostuti)",
+          "alternateName": ["প্রস্তুতি", "Prostuti", "Prostutii"],
+          "url": "https://www.prostutii.com",
+          "logo": "https://www.prostutii.com/logo.png",
+          "description": "বাংলাদেশের সরকারি চাকরির পরীক্ষা প্রস্তুতির জন্য AI-চালিত প্ল্যাটফর্ম — BCS, প্রাইমারি শিক্ষক, ব্যাংক জব ও NTRCA।",
+          "sameAs": [
+            "https://play.google.com/store/apps/details?id=com.arstudio.prostuti",
+            "https://www.facebook.com/jobprostuti",
+            "https://www.instagram.com/job_prostuti/"
+          ],
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "contactType": "customer support",
+            "email": "support.prostuti@gmail.com",
+            "areaServed": "BD",
+            "availableLanguage": ["bn", "en"]
+          },
+          "inLanguage": "bn-BD",
+          "teaches": ["BCS Exam", "Primary Teacher Exam", "Bank Job Exam", "NTRCA Exam"],
+          "offers": { "@type": "Offer", "price": "0", "priceCurrency": "BDT" }
+        }
+      ]
+    }
+    </script>
 
     <!-- Deferred GA4 & Meta Pixel (queues early events, loads scripts after load/idle) -->
     <script>
@@ -92,11 +136,14 @@
           g.src = 'https://www.googletagmanager.com/gtag/js?id=G-MJQ71SDNW3';
           document.head.appendChild(g);
 
-          var ads = document.createElement('script');
-          ads.async = true;
-          ads.crossOrigin = 'anonymous';
-          ads.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2866629348676696';
-          document.head.appendChild(ads);
+          var isPolicyPath = /^\/(about|contact|privacy-policy|terms|disclaimer)(\/|$)/.test(window.location.pathname);
+          if (!isPolicyPath) {
+            var ads = document.createElement('script');
+            ads.async = true;
+            ads.crossOrigin = 'anonymous';
+            ads.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2866629348676696';
+            document.head.appendChild(ads);
+          }
 
           if (!isGlobalPath) {
             var f = document.createElement('script');
@@ -122,7 +169,7 @@
 
     <!-- Google AdSense -->
     <meta name="google-adsense-account" content="ca-pub-2866629348676696">
-    <script type="module" crossorigin src="/assets/index-BSGpFFmd.js"></script>
+    <script type="module" crossorigin src="/assets/index-B67r2uUG.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/react-core-Cb8mft03.js">
     <link rel="preload" as="font" type="font/woff2" href="/assets/bricolage-grotesque-latin-700-normal-gtcctNPv.woff2" crossorigin />
     <link rel="preload" as="font" type="font/woff2" href="/assets/bricolage-grotesque-latin-600-normal-nxTgbNFE.woff2" crossorigin />
